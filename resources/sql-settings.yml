@@ -1,0 +1,24 @@
+# Gameplay data backend. Configuration/menu/item definitions stay in their normal config files.
+backend: sqlite
+sqlite:
+  # Existing SQLite filenames are preserved. Files are resolved inside this directory.
+  directory: "."
+  # Optional logical-dataset filename overrides; normally leave empty.
+  files: {}
+mysql:
+  host: 127.0.0.1
+  port: 3306
+  database: bruhfunclan
+  username: ""
+  password: ""
+  ssl-mode: DISABLED
+  # Each logical dataset gets an additional stable hash-isolated prefix.
+  table-prefix: bruhfunclan_
+pool:
+  maximum-size: 4
+  connection-timeout-ms: 10000
+  idle-timeout-ms: 600000
+  maximum-lifetime-ms: 1800000
+migration:
+  # Import legacy data only when that SQL document does not exist; deletions are tombstoned.
+  import-legacy: true

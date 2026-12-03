@@ -1,0 +1,344 @@
+command:
+  clan:
+    help:
+      title: "%bruhfunsettings_theme_danger_or_ff5555%[⚔] %bruhfunsettings_theme_text_or_ffffff%Помощь по %bruhfunsettings_theme_accent_or_00aaaa%Кланам%bruhfunsettings_theme_muted_or_aaaaaa%:"
+      create: " %bruhfunsettings_theme_danger_or_ff5555%/clan create %bruhfunsettings_theme_text_or_ffffff%- создать клан (%bruhfunsettings_theme_highlight_or_ffff55%$%create_price%%bruhfunsettings_theme_text_or_ffffff%)"
+      top: " %bruhfunsettings_theme_danger_or_ff5555%/clan top %bruhfunsettings_theme_text_or_ffffff%- ТОП кланов по уровню"
+      menu: " %bruhfunsettings_theme_danger_or_ff5555%/clan menu %bruhfunsettings_theme_text_or_ffffff%- открыть меню клана"
+      leave: " %bruhfunsettings_theme_danger_or_ff5555%/clan leave %bruhfunsettings_theme_text_or_ffffff%- покинуть клан"
+      money: " %bruhfunsettings_theme_danger_or_ff5555%/clan money %bruhfunsettings_theme_text_or_ffffff%- посмотреть клановый баланс"
+      invest: " %bruhfunsettings_theme_danger_or_ff5555%/clan invest Сумма %bruhfunsettings_theme_text_or_ffffff%- вложить деньги"
+      withdraw: " %bruhfunsettings_theme_danger_or_ff5555%/clan withdraw Сумма %bruhfunsettings_theme_text_or_ffffff%- снять деньги"
+      pvp: " %bruhfunsettings_theme_danger_or_ff5555%/clan pvp %bruhfunsettings_theme_text_or_ffffff%- переключение PVP-режима"
+      storage: " %bruhfunsettings_theme_danger_or_ff5555%/clan storage %bruhfunsettings_theme_text_or_ffffff%- хранилище клана"
+      home: " %bruhfunsettings_theme_danger_or_ff5555%/clan home Название %bruhfunsettings_theme_text_or_ffffff%- телепортация в дом клана"
+      set-home: " %bruhfunsettings_theme_danger_or_ff5555%/clan sethome Название %bruhfunsettings_theme_text_or_ffffff%- установить дом клана"
+      del-home: " %bruhfunsettings_theme_danger_or_ff5555%/clan delhome Название %bruhfunsettings_theme_text_or_ffffff%- удалить дом клана"
+      invite: " %bruhfunsettings_theme_danger_or_ff5555%/clan invite %bruhfunsettings_theme_text_or_ffffff%- пригласить игрока в клан"
+      kick: " %bruhfunsettings_theme_danger_or_ff5555%/clan kick %bruhfunsettings_theme_text_or_ffffff%- кикнуть игрока из клана"
+      prefix: " %bruhfunsettings_theme_danger_or_ff5555%/clan prefix Ник Название %bruhfunsettings_theme_text_or_ffffff%- изменить префикс"
+      rename: " %bruhfunsettings_theme_danger_or_ff5555%/clan rename %bruhfunsettings_theme_text_or_ffffff%- переименовать"
+      disband: " %bruhfunsettings_theme_danger_or_ff5555%/clan disband %bruhfunsettings_theme_text_or_ffffff%- расформировать клан"
+      locate: " %bruhfunsettings_theme_danger_or_ff5555%/clan locate %bruhfunsettings_theme_text_or_ffffff%- передать свои координаты"
+      clan-chat: " %bruhfunsettings_theme_danger_or_ff5555%/cc сообщение %bruhfunsettings_theme_text_or_ffffff%- клановый чат"
+    create:
+      success: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_success_or_00ff00%Супер! %bruhfunsettings_theme_text_or_ffffe6%Вы успешно создали клан: %bruhfunsettings_theme_highlight_or_ffff00%%clan_name%"
+      with-clan: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Вы не можете создавать клан, т.к. в находитесь в клане"
+      disabled: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Эта функция отключена"
+      not-enough-money: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Вам не хватает денег для создания клана"
+      name-is-short: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка, %bruhfunsettings_theme_text_or_ffffe6%минимальная длина — %bruhfunsettings_theme_highlight_or_ffff00%%min_name_length% %bruhfunsettings_theme_text_or_ffffe6%символа!"
+      name-is-long: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка, %bruhfunsettings_theme_text_or_ffffe6%максимальная длина названия — %bruhfunsettings_theme_highlight_or_ffff00%%max_name_length% %bruhfunsettings_theme_text_or_ffffe6%символов!"
+      already-exists: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Клан с именем %clan_name% &rуже существует"
+      help: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Помощь: %bruhfunsettings_theme_text_or_ffffe6%/clan create <название>"
+    menu:
+      without-clan: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Вы не можете открыть меню т.к. у вас нет клана"
+    disband:
+      without-clan: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Вы не состоите в клане"
+      not-owner: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Вы не являетесь основателем клана"
+      disabled: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Эта функция отключена"
+      success: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Кланы: Вы успешно удалили свой клан!"
+      clan-message: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Кланы: %bruhfunsettings_theme_text_or_ffffe6%Ваш клан был расформирован"
+      abort: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Кланы: Вы отменили удаление клана!"
+      confirm: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Кланы: Внимание! %bruhfunsettings_theme_text_or_ffffe6%Вы уверены, что хотите удалить клан?"
+      help: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Помощь: %bruhfunsettings_theme_text_or_ffffe6%/clan disband"
+      clickable:
+        '1': '   '
+        '2': ''
+        '3': ''
+        accept: "%bruhfunsettings_theme_success_or_00ff00%[ДА, Удалить клан]"
+        deny: "%bruhfunsettings_theme_primary_or_ff0000%[НЕТ, Не удалять]"
+    set-home:
+      without-clan: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%У вас нет клана"
+      no-perm: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%У вас нет прав"
+      disabled: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Эта функция отключена"
+      out-of-homes: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%У клана максимальное кол-во точек дома"
+      clan-message: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Клан: %bruhfunsettings_theme_text_or_ffffe6%Установлена новая точка базы клана — %bruhfunsettings_theme_highlight_or_ffff00%%home_name%"
+      old-location: 'Прошлые координаты: %x% %y% %z%'
+      already-exists: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Дом %home_name% уже существует"
+      not-region-member: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Здесь нельзя установить дом, т.к. вы не участник региона"
+      help: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Помощь: %bruhfunsettings_theme_text_or_ffffe6%/clan sethome <название>"
+    del-home:
+      without-clan: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%У вас нет клана"
+      no-perm: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%У вас нет прав"
+      disabled: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Эта функция отключена"
+      success: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Кланы: %bruhfunsettings_theme_text_or_ffffe6%Вы успешно удалили дом %home_name%"
+      not-exists: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Дом %home_name% не существует"
+      help: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Помощь: %bruhfunsettings_theme_text_or_ffffe6%/clan delhome <название>"
+    storage:
+      help: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Помощь: %bruhfunsettings_theme_text_or_ffffe6%/clan storage"
+      without-clan: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%У вас нет клана"
+      no-perm: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%У вас нет прав"
+      disabled: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Эта функция отключена"
+    home:
+      without-clan: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%У вас нет клана"
+      no-perm: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%У вас нет прав"
+      success: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_success_or_00ff00%Супер! %bruhfunsettings_theme_text_or_ffffe6%Вы телепортировались на точку базы %bruhfunsettings_theme_highlight_or_ffff00%%home_name%"
+      not-exists: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Точка базы %bruhfunsettings_theme_highlight_or_ffff00%%home_name% %bruhfunsettings_theme_text_or_ffffe6%не существует"
+      disabled: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Эта функция отключена"
+      help: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Помощь: %bruhfunsettings_theme_text_or_ffffe6%/clan home <название>"
+    money:
+      without-clan: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%У вас нет клана"
+      no-perm: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%У вас нет прав"
+      success: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_text_or_ffffe6%Баланс клана: %bruhfunsettings_theme_highlight_or_ffff00%%balance%"
+      max-balance: ''
+      help: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Помощь: %bruhfunsettings_theme_text_or_ffffe6%/clan money"
+    locate:
+      without-clan: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%У вас нет клана"
+      success: "<hover:show_text:'%bruhfunsettings_theme_accent_or_ffaa00%%world%</gold>, %bruhfunsettings_theme_highlight_or_ffff55%%x%</yellow>, %bruhfunsettings_theme_highlight_or_ffff55%%y%</yellow>, %bruhfunsettings_theme_highlight_or_ffff55%%z%</yellow>'>%bruhfunsettings_theme_danger_or_ff5555%[⚔]</red> %bruhfunsettings_theme_text_or_ffffff%Игрок %bruhfunsettings_theme_highlight_or_ffff55%%player_name%</yellow> передал локацию.</white> %bruhfunsettings_theme_muted_or_aaaaaa%(Наведите для просмотра)</gray></hover>"
+      help: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Помощь: %bruhfunsettings_theme_text_or_ffffe6%/clan locate"
+    invest:
+      without-clan: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%У вас нет клана"
+      no-perm: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%У вас нет прав"
+      disabled: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Эта функция отключена"
+      argument-is-not-number: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Указанное вами значение %invest% не является числом"
+      argument-mast-be-positive: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Указанное вами значение должно быть выше нуля"
+      not-enough-money: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Указанное вами значение %invest% превышает ваш баланс"
+      out-of-balance-limit: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Лимит казны клана превышен."
+      max-balance: "%bruhfunsettings_theme_danger_or_ff5555%|| Максимальный баланс клана: %bruhfunsettings_theme_accent_or_ffaa00%%max_balance%"
+      clan-message: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Кланы: %player_name% %bruhfunsettings_theme_text_or_ffffe6%пополнил баланс казны"
+      balance-message: "%bruhfunsettings_theme_primary_or_ff0000%|| %bruhfunsettings_theme_text_or_ffffe6%Баланс казны: %bruhfunsettings_theme_highlight_or_ffff00%%balance%"
+      help: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Помощь: %bruhfunsettings_theme_text_or_ffffe6%/clan invest <сумма>"
+    withdraw:
+      without-clan: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%У вас нет клана"
+      no-perm: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%У вас нет прав"
+      disabled: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Эта функция отключена"
+      argument-is-not-number: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Указанное вами значение %withdraw% не является числом"
+      argument-mast-be-positive: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Указанное вами значение должно быть выше нуля"
+      not-enough-money: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Баланс казны меньше веденной суммы!"
+      clan-message: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_text_or_ffffe6%Игрок %bruhfunsettings_theme_highlight_or_ffff00%%player_name% %bruhfunsettings_theme_text_or_ffffe6%снял %bruhfunsettings_theme_highlight_or_ffff00%$%withdraw% %bruhfunsettings_theme_text_or_ffffe6%из казны клана!"
+      balance-message: ''
+      help: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Помощь: %bruhfunsettings_theme_text_or_ffffe6%/clan withdraw <сумма>"
+    pvp:
+      without-clan: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%У вас нет клана"
+      no-perm: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%У вас нет прав"
+      disabled: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Кланы: PVP-Режим %bruhfunsettings_theme_text_or_ffffe6%в Клане теперь %bruhfunsettings_theme_primary_or_ff0000%отключён%bruhfunsettings_theme_text_or_ffffe6%!"
+      enabled: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Кланы: PVP-Режим %bruhfunsettings_theme_text_or_ffffe6%в Клане теперь %bruhfunsettings_theme_success_or_00ff00%включён%bruhfunsettings_theme_text_or_ffffe6%!"
+      help: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Помощь: %bruhfunsettings_theme_text_or_ffffe6%/clan pvp"
+    rename:
+      without-clan: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%У вас нет клана"
+      no-perm: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%У вас нет прав"
+      disabled: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Эта функция отключена"
+      out-of-rename-length: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка, %bruhfunsettings_theme_text_or_ffffe6%максимальная длина названия — %bruhfunsettings_theme_highlight_or_ffff00%%rename_length% %bruhfunsettings_theme_text_or_ffffe6%символов!"
+      unavailable-colors: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Вы не можете использовать эти цвета - %unavailable_colors%"
+      clan-message: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Кланы: %player_name% %bruhfunsettings_theme_text_or_ffffe6%переименовал клан в %clan_name%"
+      success: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Кланы: %bruhfunsettings_theme_text_or_ffffe6%Название клана изменено."
+      already-exists: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Клан с именем %clan_name% уже существует"
+      help: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Помощь: %bruhfunsettings_theme_text_or_ffffe6%/clan rename <имя>"
+    kick:
+      without-clan: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%У вас нет клана"
+      no-perm: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%У вас нет прав"
+      disabled: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Эта функция отключена"
+      player-not-founded: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Игрок не состоит в клане!"
+      player-is-not-member: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Игрок не состоит в клане!"
+      cant-kick-owner: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Нельзя кикнуть создателя клана"
+      message-to-kicked: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Кланы: %bruhfunsettings_theme_text_or_ffffe6%Вас выгнали из клана"
+      message-to-clan: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Кланы: %bruhfunsettings_theme_text_or_ffffe6%Игрок %player_name% был кикнут из клана"
+      help: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Помощь: %bruhfunsettings_theme_text_or_ffffe6%/clan kick <имя>"
+    invite:
+      without-clan: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%У вас нет клана"
+      no-perm: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%У вас нет прав"
+      disabled: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Эта функция отключена"
+      player-not-founded: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Игрок %player_name% не найден"
+      player-has-clan: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Игрок состоит в другом клане!"
+      message-to-inviter: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_success_or_00ff00%Супер! %bruhfunsettings_theme_text_or_ffffe6%Вы пригласили %player_name% в клан"
+      message-to-invited: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Кланы: %bruhfunsettings_theme_text_or_ffffe6%Игрок %inviter_name% пригласил вас в клан %clan_name%"
+      clickable:
+        '1': '     '
+        '2': '     '
+        '3': '     '
+        accept: "<b><u>%bruhfunsettings_theme_muted_or_aaaaaa%[</gray>%bruhfunsettings_theme_success_or_55ff55%Принять приглашение</green>%bruhfunsettings_theme_muted_or_aaaaaa%]</gray></u></b>"
+        deny: "<b><u>%bruhfunsettings_theme_muted_or_aaaaaa%[</gray>%bruhfunsettings_theme_danger_or_ff5555%Отклонить приглашение</red>%bruhfunsettings_theme_muted_or_aaaaaa%]</gray></u></b>"
+      help: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Помощь: %bruhfunsettings_theme_text_or_ffffe6%/clan invite <имя>"
+    leave:
+      without-clan: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%У вас нет клана"
+      is-clan-owner: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Кланы: %bruhfunsettings_theme_text_or_ffffe6%Вы не можете покинуть клан, так как Вы его Лидер"
+      is-clan-owner-solution: "%bruhfunsettings_theme_primary_or_ff0000%|| %bruhfunsettings_theme_text_or_ffffe6%Решение: удалить клан %bruhfunsettings_theme_highlight_or_ffff00%/clan disband"
+      disabled: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Эта функция отключена"
+      clan-message: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Кланы: %bruhfunsettings_theme_text_or_ffffe6%Игрок %player_name% покинул клан"
+      success: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Кланы: %bruhfunsettings_theme_text_or_ffffe6%Вы покинули клан"
+      confirm: "%bruhfunsettings_theme_danger_or_ff5555%[⚔] %bruhfunsettings_theme_highlight_or_ffff55%Внимание! %bruhfunsettings_theme_text_or_ffffff%Вы уверены что хотите покинуть клан?"
+      abort: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Кланы: %bruhfunsettings_theme_text_or_ffffe6%Вы отменили выход из клана"
+      help: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Помощь: %bruhfunsettings_theme_text_or_ffffe6%/clan leave"
+      clickable:
+        '1': '     '
+        '2': '     '
+        '3': '     '
+        accept: "<b><u>%bruhfunsettings_theme_success_or_55ff55%[Да. Выйти из клана]</green></u></b>"
+        deny: "<b><u>%bruhfunsettings_theme_danger_or_ff5555%[НЕТ, Не выходить]</red></u></b>"
+    glow:
+      without-clan: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%У вас нет клана"
+      is-not-accessible: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Прокачайте клан, чтобы открыть окраску брони."
+      enabled: "%bruhfunsettings_theme_danger_or_ff5555%[⚔] %bruhfunsettings_theme_accent_or_ffaa00%Кланы: Индикация %bruhfunsettings_theme_text_or_ffffff%союзников клана теперь %bruhfunsettings_theme_success_or_55ff55%Включена%bruhfunsettings_theme_text_or_ffffff%!"
+      disabled: "%bruhfunsettings_theme_danger_or_ff5555%[⚔] %bruhfunsettings_theme_accent_or_ffaa00%Кланы: Индикация %bruhfunsettings_theme_text_or_ffffff%союзников клана теперь %bruhfunsettings_theme_danger_or_ff5555%Выключена%bruhfunsettings_theme_text_or_ffffff%!"
+      feature-disabled: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Эта функция отключена"
+      help: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Помощь: %bruhfunsettings_theme_text_or_ffffe6%/clan glow"
+    top:
+      help: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Помощь: %bruhfunsettings_theme_text_or_ffffe6%/clan top"
+      disabled: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Эта функция отключена"
+      lines:
+      - "%bruhfunsettings_theme_danger_or_ff5555%[⚔] %bruhfunsettings_theme_text_or_ffffff%Помощь по %bruhfunsettings_theme_accent_or_00aaaa%Кланам%bruhfunsettings_theme_muted_or_aaaaaa%:"
+      - "%bruhfunsettings_theme_danger_or_ff5555%[⚔] %bruhfunsettings_theme_text_or_ffffff%ТОП по Уровню %bruhfunsettings_theme_danger_or_ff5555%Кланов%bruhfunsettings_theme_text_or_ffffff%:"
+      - ' '
+      - '%top%'
+      top-lines:
+      - "%bruhfunsettings_theme_success_or_55ff55%① [%clan_name%%bruhfunsettings_theme_success_or_55ff55%]%bruhfunsettings_theme_text_or_ffffff%, лидер: %bruhfunsettings_theme_danger_or_ff5555%%owner_name%%bruhfunsettings_theme_text_or_ffffff%, %bruhfunsettings_theme_highlight_or_5555ff%%total_exp% XP"
+      - "%bruhfunsettings_theme_highlight_or_ffff55%② [%clan_name%%bruhfunsettings_theme_highlight_or_ffff55%]%bruhfunsettings_theme_text_or_ffffff%, лидер: %bruhfunsettings_theme_danger_or_ff5555%%owner_name%%bruhfunsettings_theme_text_or_ffffff%, %bruhfunsettings_theme_highlight_or_5555ff%%total_exp% XP"
+      - "%bruhfunsettings_theme_accent_or_ffaa00%③ [%clan_name%%bruhfunsettings_theme_accent_or_ffaa00%]%bruhfunsettings_theme_text_or_ffffff%, лидер: %bruhfunsettings_theme_danger_or_ff5555%%owner_name%%bruhfunsettings_theme_text_or_ffffff%, %bruhfunsettings_theme_highlight_or_5555ff%%total_exp% XP"
+      - "%bruhfunsettings_theme_danger_or_ff5555%④ [%clan_name%%bruhfunsettings_theme_danger_or_ff5555%]%bruhfunsettings_theme_text_or_ffffff%, лидер: %bruhfunsettings_theme_danger_or_ff5555%%owner_name%%bruhfunsettings_theme_text_or_ffffff%, %bruhfunsettings_theme_highlight_or_5555ff%%total_exp% XP"
+      - "%bruhfunsettings_theme_danger_or_ff5555%⑤ [%clan_name%%bruhfunsettings_theme_danger_or_ff5555%]%bruhfunsettings_theme_text_or_ffffff%, лидер: %bruhfunsettings_theme_danger_or_ff5555%%owner_name%%bruhfunsettings_theme_text_or_ffffff%, %bruhfunsettings_theme_highlight_or_5555ff%%total_exp% XP"
+      - "%bruhfunsettings_theme_danger_or_ff5555%⑥ [%clan_name%%bruhfunsettings_theme_danger_or_ff5555%]%bruhfunsettings_theme_text_or_ffffff%, лидер: %bruhfunsettings_theme_danger_or_ff5555%%owner_name%%bruhfunsettings_theme_text_or_ffffff%, %bruhfunsettings_theme_highlight_or_5555ff%%total_exp% XP"
+      - "%bruhfunsettings_theme_danger_or_ff5555%⑦ [%clan_name%%bruhfunsettings_theme_danger_or_ff5555%]%bruhfunsettings_theme_text_or_ffffff%, лидер: %bruhfunsettings_theme_danger_or_ff5555%%owner_name%%bruhfunsettings_theme_text_or_ffffff%, %bruhfunsettings_theme_highlight_or_5555ff%%total_exp% XP"
+      - "%bruhfunsettings_theme_danger_or_ff5555%⑧ [%clan_name%%bruhfunsettings_theme_danger_or_ff5555%]%bruhfunsettings_theme_text_or_ffffff%, лидер: %bruhfunsettings_theme_danger_or_ff5555%%owner_name%%bruhfunsettings_theme_text_or_ffffff%, %bruhfunsettings_theme_highlight_or_5555ff%%total_exp% XP"
+      - "%bruhfunsettings_theme_danger_or_ff5555%⑨ [%clan_name%%bruhfunsettings_theme_danger_or_ff5555%]%bruhfunsettings_theme_text_or_ffffff%, лидер: %bruhfunsettings_theme_danger_or_ff5555%%owner_name%%bruhfunsettings_theme_text_or_ffffff%, %bruhfunsettings_theme_highlight_or_5555ff%%total_exp% XP"
+    info:
+      without-clan: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%У вас нет клана"
+      lines:
+      - "%bruhfunsettings_theme_accent_or_ffaa00%#\"%clan_name%\" #%clan_top_place%"
+      - "%bruhfunsettings_theme_muted_or_aaaaaa%Уровень: %bruhfunsettings_theme_text_or_ffffff%%clan_lvl%"
+      - "%bruhfunsettings_theme_muted_or_aaaaaa%Лидер: %bruhfunsettings_theme_text_or_ffffff%%clan_owner%"
+      - "%bruhfunsettings_theme_muted_or_aaaaaa%Опыт: %bruhfunsettings_theme_text_or_ffffff%%clan_exp%"
+      - "%bruhfunsettings_theme_muted_or_aaaaaa%Участники: %bruhfunsettings_theme_text_or_ffffff%%clan_members%"
+      help: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Помощь: %bruhfunsettings_theme_text_or_ffffe6%/clan info"
+    prefix:
+      without-clan: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%У вас нет клана"
+      no-perm: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%У вас нет прав"
+      disabled: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Эта функция отключена"
+      player-not-founded: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Игрок %player_name% не найден"
+      success: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_text_or_ffffe6%Игроку %bruhfunsettings_theme_highlight_or_ffff00%%player_name% %bruhfunsettings_theme_text_or_ffffe6%установлен префикс %bruhfunsettings_theme_highlight_or_ffff00%%prefix%"
+      help: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Помощь: %bruhfunsettings_theme_text_or_ffffe6%/clan prefix <игрок> <префикс>"
+  clan-chat:
+    perm-error: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Вам не доступен клановый чат"
+    help: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Помощь: %bruhfunsettings_theme_text_or_ffffe6%/cc <текст>"
+    without-clan: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Вы не состоите в клане"
+    format: "%bruhfunsettings_theme_primary_or_ff0000%[Клан] %bruhfunsettings_theme_accent_or_ff6600%%player%%bruhfunsettings_theme_primary_or_ff0000% » %bruhfunsettings_theme_highlight_or_ffff00%%message%"
+invite:
+  has-clan: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Вы не можете принять запрос т.к. находитесь в клане"
+  clan-is-deleted: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Вы не можете принять запрос т.к. клан был расформирован"
+  is-max-members: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Вы не можете принять запрос т.к. клан переполнен"
+  accept-clan-message: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Кланы: %bruhfunsettings_theme_text_or_ffffe6%Игрок %player_name% присоединился к клану"
+  accept-player-message: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_success_or_00ff00%Супер! %bruhfunsettings_theme_text_or_ffffe6%Вы присоединились к клану %clan_name%"
+  deny: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Кланы: %bruhfunsettings_theme_text_or_ffffe6%Приглашение отклонено"
+  not-valid: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Кланы: %bruhfunsettings_theme_text_or_ffffe6%Приглашение не действительно"
+  already-invited: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Этот игрок уже приглашен"
+  accept-help: "%bruhfunsettings_theme_danger_or_ff5555%Использование: /clan inviteaccept <ник>"
+  player-not-found: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Игрок %player_name% не найден"
+  error: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Произошла ошибка при обработке запроса"
+clan:
+  prefix:
+    default-value: '&eУчастник'
+    default-owner-value: '&6Владелец'
+menu:
+  trade-resource:
+    lack-of-resources: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%У вас нет подходящих ресурсов"
+  buy-lvl:
+    not-enough-money: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%У вас нехватает %bruhfunsettings_theme_success_or_55ff55%Токенов%bruhfunsettings_theme_text_or_ffffff%!"
+    success: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_success_or_00ff00%Супер! %bruhfunsettings_theme_text_or_ffffe6%Успешная покупка!"
+  main:
+    color-line: " %bruhfunsettings_theme_muted_or_aaaaaa%- %colors%"
+    'yes': "%bruhfunsettings_theme_success_or_55ff55%Да"
+    'no': "%bruhfunsettings_theme_danger_or_ff5555%Нет"
+  storage:
+    cant-use-this-item: "%bruhfunsettings_theme_accent_or_ffaa00%Кланы: %bruhfunsettings_theme_text_or_ffffff%Вы не можете положить этот предмет в хранилище"
+misc:
+  format:
+    decimal: '#,###'
+  expansion:
+    top-lines:
+      '1': '1. %clan_place%, [%clan_name%], лидер: %clan_owner%, %clan_exp%'
+      '2': '2. %clan_place%, [%clan_name%], лидер: %clan_owner%, %clan_exp%'
+      '3': '3. %clan_place%, [%clan_name%], лидер: %clan_owner%, %clan_exp%'
+    player-clan-name:
+      default: Нет клана
+clan-admin:
+  help:
+  - "%bruhfunsettings_theme_danger_or_ff5555%[⚔] %bruhfunsettings_theme_text_or_ffffff%Помощь по %bruhfunsettings_theme_accent_or_00aaaa%Кланам%bruhfunsettings_theme_muted_or_aaaaaa%:"
+  - " %bruhfunsettings_theme_danger_or_ff5555%/clan-admin control Клан Аргументы %bruhfunsettings_theme_text_or_ffffff%- управление кланами"
+  - " %bruhfunsettings_theme_danger_or_ff5555%/clan-admin reload %bruhfunsettings_theme_text_or_ffffff%- перезагрузка плагина"
+  control-usage: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Помощь: %bruhfunsettings_theme_text_or_ffffe6%/clan-admin control <клан> <аргументы>"
+  reload-usage: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Помощь: %bruhfunsettings_theme_text_or_ffffe6%/clan-admin reload"
+  reloaded: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_success_or_00ff00%Супер! %bruhfunsettings_theme_text_or_ffffe6%Плагин перезагружен"
+  clan-not-found: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Клан не найден"
+  menu:
+    help: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Помощь: %bruhfunsettings_theme_text_or_ffffe6%/clan-admin <клан> menu"
+  storage:
+    help: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Помощь: %bruhfunsettings_theme_text_or_ffffe6%/clan-admin <клан> storage"
+  invest:
+    argument-is-not-number: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Указанное вами значение %invest% не является числом"
+    argument-mast-be-positive: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Указанное вами значение должно быть выше нуля"
+    not-enough-money: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Указанное вами значение %invest% превышает ваш баланс"
+    out-of-balance-limit: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Лимит казны клана превышен."
+    max-balance: "%bruhfunsettings_theme_danger_or_ff5555%|| Максимальный баланс клана: %bruhfunsettings_theme_accent_or_ffaa00%%max_balance%"
+    clan-message: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Кланы: %bruhfunsettings_theme_text_or_ffffe6%Игрок %player_name% внес в казну клана %invest%"
+    balance-message: "%bruhfunsettings_theme_danger_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Баланс казны: %bruhfunsettings_theme_highlight_or_ffff55%%balance%"
+    help: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Помощь: %bruhfunsettings_theme_text_or_ffffe6%/clan-admin <клан> invest <сумма>"
+  withdraw:
+    argument-is-not-number: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Указанное вами значение %withdraw% не является числом"
+    argument-mast-be-positive: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Указанное вами значение должно быть выше нуля"
+    not-enough-money: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Указанное вами значение %withdraw% превышает баланс клана"
+    clan-message: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Кланы: %bruhfunsettings_theme_text_or_ffffe6%Игрок %player_name% списал с казны клана %withdraw%"
+    balance-message: "%bruhfunsettings_theme_danger_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Баланс казны: %bruhfunsettings_theme_highlight_or_ffff55%%balance%"
+    help: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Помощь: %bruhfunsettings_theme_text_or_ffffe6%/clan-admin <клан> withdraw <сумма>"
+  home:
+    success: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_success_or_00ff00%Супер! %bruhfunsettings_theme_text_or_ffffe6%Вы успешно телепортировались на точку дома %home_name%"
+    not-exists: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Дом %home_name% не существует"
+    help: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Помощь: %bruhfunsettings_theme_text_or_ffffe6%/clan-admin <клан> home <название>"
+  set-home:
+    out-of-homes: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%У клана максимальное кол-во точек дома"
+    clan-message: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Кланы: %bruhfunsettings_theme_text_or_ffffe6%Установлена новая точка дома - %home_name%"
+    old-location: 'Прошлые координаты: %x% %y% %z%'
+    already-exists: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Дом %home_name% уже существует"
+    not-region-member: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Здесь нельзя установить дом, т.к. вы не участник региона"
+    help: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Помощь: %bruhfunsettings_theme_text_or_ffffe6%/clan-admin <клан> sethome <название>"
+  del-home:
+    success: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Кланы: %bruhfunsettings_theme_text_or_ffffe6%Вы успешно удалили дом %home_name%"
+    not-exists: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Дом %home_name% не существует"
+    help: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Помощь: %bruhfunsettings_theme_text_or_ffffe6%/clan-admin <клан> delhome <название>"
+  kick:
+    player-not-founded: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Игрок %player_name% не найден"
+    player-is-not-member: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Игрок %player_name% не является участником клана"
+    cant-kick-owner: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Нельзя кикнуть создателя клана"
+    message-to-kicked: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Кланы: %bruhfunsettings_theme_text_or_ffffe6%Вас выгнали из клана"
+    message-to-clan: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Кланы: %bruhfunsettings_theme_text_or_ffffe6%Игрок %player_name% был кикнут из клана"
+    help: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Помощь: %bruhfunsettings_theme_text_or_ffffe6%/clan-admin <клан> kick <имя>"
+  prefix:
+    player-not-founded: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Игрок %player_name% не найден"
+    success: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Кланы: %bruhfunsettings_theme_text_or_ffffe6%Игроку %player_name% установлен префикс %prefix%"
+    help: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Помощь: %bruhfunsettings_theme_text_or_ffffe6%/clan-admin <клан> prefix <игрок> <префикс>"
+  disband:
+    success: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Кланы: %bruhfunsettings_theme_text_or_ffffe6%Вы расформировали клан"
+    clan-message: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Кланы: %bruhfunsettings_theme_text_or_ffffe6%Ваш клан был расформирован"
+    help: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Помощь: %bruhfunsettings_theme_text_or_ffffe6%/clan-admin <клан> disband"
+  rename:
+    out-of-rename-length: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Вы превысили максимальную длину имени %rename_length%"
+    unavailable-colors: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Вы не можете использовать эти цвета - %unavailable_colors%"
+    clan-message: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Кланы: %bruhfunsettings_theme_text_or_ffffe6%У клана новое имя: %clan_name%"
+    success: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_success_or_00ff00%Супер! %bruhfunsettings_theme_text_or_ffffe6%Вы успешно сменили имя на: %clan_name%"
+    already-exists: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Клан с именем %clan_name% уже существует"
+    name-is-short: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%%name% - короткое имя, минимум %min_name_length%"
+    name-is-long: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%%name% - длинное имя, максимум %max_name_length%"
+    help: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Помощь: %bruhfunsettings_theme_text_or_ffffe6%/clan-admin <клан> rename <имя>"
+  glow:
+    enabled: "%bruhfunsettings_theme_danger_or_ff5555%[⚔] %bruhfunsettings_theme_accent_or_ffaa00%Кланы: Индикация %bruhfunsettings_theme_text_or_ffffff%союзников клана теперь %bruhfunsettings_theme_success_or_55ff55%Включена%bruhfunsettings_theme_text_or_ffffff%!"
+    disabled: "%bruhfunsettings_theme_danger_or_ff5555%[⚔] %bruhfunsettings_theme_accent_or_ffaa00%Кланы: Индикация %bruhfunsettings_theme_text_or_ffffff%союзников клана теперь %bruhfunsettings_theme_danger_or_ff5555%Выключена%bruhfunsettings_theme_text_or_ffffff%!"
+    help: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Помощь: %bruhfunsettings_theme_text_or_ffffe6%/clan-admin <клан> glow"
+  info:
+    lines:
+    - "%bruhfunsettings_theme_accent_or_ffaa00%#\"%clan_name%\" #%clan_top_place%"
+    - "%bruhfunsettings_theme_muted_or_aaaaaa%Уровень: %bruhfunsettings_theme_text_or_ffffff%%clan_lvl%"
+    - "%bruhfunsettings_theme_muted_or_aaaaaa%Лидер: %bruhfunsettings_theme_text_or_ffffff%%clan_owner%"
+    - "%bruhfunsettings_theme_muted_or_aaaaaa%Опыт: %bruhfunsettings_theme_text_or_ffffff%%clan_exp%"
+    - "%bruhfunsettings_theme_muted_or_aaaaaa%Участники: %bruhfunsettings_theme_text_or_ffffff%%clan_members%"
+    help: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Помощь: %bruhfunsettings_theme_text_or_ffffe6%/clan-admin <клан> info"
+  pvp:
+    enabled: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Кланы: %bruhfunsettings_theme_text_or_ffffe6%Урон по участникам клана включен"
+    disabled: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Кланы: %bruhfunsettings_theme_text_or_ffffe6%Урон по участникам клана выключен"
+    help: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Помощь: %bruhfunsettings_theme_text_or_ffffe6%/clan-admin <клан> pvp"
+  invite:
+    max-members: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Клан переполнен"
+    player-not-founded: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Игрок %player_name% не найден"
+    player-has-clan: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] Ошибка: %bruhfunsettings_theme_text_or_ffffe6%Этот игрок уже состоит в клане"
+    help: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Помощь: %bruhfunsettings_theme_text_or_ffffe6%/clan-admin <клан> invite <имя>"
+  money:
+    success: "%bruhfunsettings_theme_danger_or_ff5555%[⚔] %bruhfunsettings_theme_text_or_ffffff%Баланс клана: %bruhfunsettings_theme_highlight_or_ffff55%%balance%"
+    max-balance: "%bruhfunsettings_theme_danger_or_ff5555%|| %bruhfunsettings_theme_text_or_ffffff%Макс. баланс: %bruhfunsettings_theme_accent_or_ffaa00%%max_balance%"
+    help: "%bruhfunsettings_theme_primary_or_ff0000%[⚔] %bruhfunsettings_theme_highlight_or_ffff00%Помощь: %bruhfunsettings_theme_text_or_ffffe6%/clan-admin <клан> money"

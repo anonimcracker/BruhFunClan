@@ -1,0 +1,168 @@
+inventory-items:
+  X:
+    material: AIR
+    action: NONE
+  T:
+    material: AIR
+    action: TOGGLE_STATE
+  S:
+    material: PAPER
+    cmd: 379
+    name: '%bruhfunsettings_theme_danger_or_ff0000%[⛨]%bruhfunsettings_theme_accent_or_ff6600% Участники'
+    lore:
+    - ''
+    - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы настроить'
+    - '%bruhfunsettings_theme_text_or_ffffe6%цвет для каждого'
+    action: OPEN_PLAYER_SELECTOR
+  D:
+    material: LEATHER_CHESTPLATE
+    name: '%bruhfunsettings_theme_danger_or_ff0000%[⛨]%bruhfunsettings_theme_accent_or_ff6600% Сбросить цвет'
+    lore:
+    - ''
+    - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы вернуть'
+    - '%bruhfunsettings_theme_text_or_ffffe6%цвет по умолчанию'
+    armor-color:
+      r: 160
+      g: 101
+      b: 64
+    click-sound: UI_BUTTON_CLICK
+    action: DROP_COLOR
+    flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_DYE
+  R:
+    material: PAPER
+    name: '%bruhfunsettings_theme_primary_or_ffaa00%[⟲]%bruhfunsettings_theme_accent_or_ffd84a% Вернуться...'
+    lore: []
+    cmd: 371.0
+    flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+    - HIDE_UNBREAKABLE
+    - HIDE_DYE
+    action: RETURN
+    click-sound: UI_BUTTON_CLICK
+  B:
+    material: AIR
+    action: BACK
+  N:
+    material: AIR
+    action: NEXT
+pages:
+  next:
+    exist:
+      material: AIR
+    not-exist:
+      material: AIR
+  previous:
+    exist:
+      material: AIR
+    not-exist:
+      material: AIR
+colors:
+  '0':
+    r: 255
+    g: 0
+    b: 0
+  '1':
+    r: 255
+    g: 102
+    b: 0
+  '2':
+    r: 255
+    g: 255
+    b: 0
+  '3':
+    r: 153
+    g: 255
+    b: 102
+  '4':
+    r: 0
+    g: 255
+    b: 0
+  '5':
+    r: 0
+    g: 255
+    b: 255
+  '6':
+    r: 0
+    g: 153
+    b: 255
+  '7':
+    r: 0
+    g: 0
+    b: 255
+  '8':
+    r: 102
+    g: 0
+    b: 255
+  '9':
+    r: 204
+    g: 0
+    b: 255
+  '10':
+    r: 255
+    g: 255
+    b: 255
+  '11':
+    r: 179
+    g: 179
+    b: 179
+  '12':
+    r: 77
+    g: 77
+    b: 77
+  '13':
+    r: 0
+    g: 0
+    b: 0
+menu-title: Цвет брони клана
+inventory:
+- X X X X X X X X X
+- X X X X X X X X X
+- X O O O O O O O X
+- X O O O O O O O X
+- X X X T X X X X X
+- X X X X R X X X X
+glow-switcher:
+  enabled:
+    material: PAPER
+    name: '%bruhfunsettings_theme_primary_or_ffaa00%[⏻]%bruhfunsettings_theme_accent_or_ffd84a% Окраска'
+    lore:
+    - ' %bruhfunsettings_theme_primary_or_ffaa00%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы переключить'
+    - ''
+    - '%bruhfunsettings_theme_text_or_ffffe6%Красить ли броню'
+    - '%bruhfunsettings_theme_text_or_ffffe6%в выбранный цвет.'
+    - ''
+    - '%bruhfunsettings_theme_primary_or_ffaa00%◆%bruhfunsettings_theme_text_or_ffffe6% Статус: %bruhfunsettings_theme_success_or_00ff00%[Включена]'
+    cmd: 391.0
+    flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+    - HIDE_UNBREAKABLE
+    - HIDE_DYE
+  disabled:
+    material: PAPER
+    name: '%bruhfunsettings_theme_primary_or_ffaa00%[⏻]%bruhfunsettings_theme_accent_or_ffd84a% Окраска'
+    lore:
+    - ' %bruhfunsettings_theme_primary_or_ffaa00%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы переключить'
+    - ''
+    - '%bruhfunsettings_theme_text_or_ffffe6%Красить ли броню'
+    - '%bruhfunsettings_theme_text_or_ffffe6%в выбранный цвет.'
+    - ''
+    - '%bruhfunsettings_theme_primary_or_ffaa00%◆%bruhfunsettings_theme_text_or_ffffe6% Статус: %bruhfunsettings_theme_danger_or_ff0000%[Выключена]'
+    cmd: 390.0
+    flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+    - HIDE_UNBREAKABLE
+    - HIDE_DYE
+color-icon-name:
+  base: '%bruhfunsettings_theme_primary_or_ffaa00%[■]%bruhfunsettings_theme_accent_or_ffd84a% Цвет'
+  selected: '%bruhfunsettings_theme_primary_or_ffaa00%[■]%bruhfunsettings_theme_accent_or_ffd84a% Цвет'
+color-icon-lore:
+  base:
+  - ' %bruhfunsettings_theme_primary_or_ffaa00%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы выбрать'
+  selected:
+  - ''
+  - '%bruhfunsettings_theme_primary_or_ffaa00%◆%bruhfunsettings_theme_text_or_ffffe6% Статус: %bruhfunsettings_theme_success_or_00ff00%[Выбран]'

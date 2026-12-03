@@ -1,0 +1,39 @@
+name: BruhFunClan
+version: 1.4.12
+main: t.me.bruhstudio.bruhfunclan.ClansPlugin
+api-version: 1.21
+depend:
+- BMenu
+- Vault
+- PlayerPoints
+- WorldEdit
+- WorldGuard
+- packetevents
+- BruhFunSettings
+softdepend:
+- PlaceholderAPI
+- BruhFunCharges
+- BruhFunCraftUtil
+commands:
+  clan:
+    usage: /clan
+  clan-admin:
+    usage: /clan-admin
+    permission: clans.admin
+  clan-chat:
+    usage: /clan-chat [message]
+    aliases:
+    - cc
+  clanchattoggle:
+    usage: /clanchattoggle
+  clantptoggle:
+    usage: /clantptoggle
+  cs:
+    usage: /cs
+    description: Клановое хранилище
+  cshop:
+    usage: /cshop
+    description: Магазин бонусных чарджей
+authors:
+- Lapsha
+website: https://t.me/bruhstudio

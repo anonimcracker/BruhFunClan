@@ -1,0 +1,22 @@
+{
+  "artifacts": [
+    {
+      "name": "sqlite-jdbc",
+      "sha256": "5c8609d2ca341deb8c6f71778974b5ba4995c7d32d7c7c89d9392a3e72c39291",
+      "version": "3.49.1.0"
+    },
+    {
+      "name": "mysql-connector-j",
+      "sha256": "7e9941bbdcca244d878ea95bfff788fd9ba6a65af757f24be6c632930d61c7ed",
+      "version": "9.2.0"
+    }
+  ],
+  "format": 1,
+  "legal_hashes": {
+    "META-INF/licenses/sql-drivers/mysql-connector-j-9.2.0/LICENSE": "a4a7ee30d923fcdb80a5ae30509dd7bbeb827fd42296ae8f68835fe7e71bb1fc",
+    "META-INF/licenses/sql-drivers/mysql-connector-j-9.2.0/com/mysql/cj/protocol/x/Notice.class": "a9fa8d35a5272db7c773f9b3455d2b9bff9ea4827198f4fc1e53e78734e74420",
+    "META-INF/licenses/sql-drivers/sqlite-jdbc-3.49.1.0/META-INF/maven/org.xerial/sqlite-jdbc/LICENSE": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5",
+    "META-INF/licenses/sql-drivers/sqlite-jdbc-3.49.1.0/META-INF/maven/org.xerial/sqlite-jdbc/LICENSE.zentus": "89167dab92289c7e5e2b65b044f0856b703d05e5d5e35c3548e73d9c7d2f5048"
+  },
+  "native_image_metadata": []
+}

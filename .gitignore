@@ -1,0 +1,8 @@
+build/
+lifted_classes/
+*.jar
+*.class
+*.log
+.idea/
+*.iml
+start.bat

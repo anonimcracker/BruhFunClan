@@ -1,0 +1,21 @@
+inventory-items:
+  A:
+    material: LIME_STAINED_GLASS_PANE
+    name: '%bruhfunsettings_theme_success_or_00ff00%[✔] Исключить'
+    click-sound: UI_BUTTON_CLICK
+    action: ACCEPT
+  X:
+    material: BLACK_STAINED_GLASS_PANE
+    name: ' '
+    click-sound: UI_BUTTON_CLICK
+    action: NONE
+  D:
+    material: RED_STAINED_GLASS_PANE
+    name: '%bruhfunsettings_theme_danger_or_ff0000%[✘] Отмена'
+    click-sound: UI_BUTTON_CLICK
+    action: DENY
+menu-title: '%bruhfunsettings_theme_accent_or_ffff55%Подтверждение кика %bruhfunsettings_theme_primary_or_ffaa00%%player_name%'
+inventory:
+- A A A X X X D D D
+- A A A X X X D D D
+- A A A X X X D D D
