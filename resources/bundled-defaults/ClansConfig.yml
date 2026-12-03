@@ -1,0 +1,34 @@
+create:
+  price: 10000
+  min-name-length: 3
+  max-name-length: 5
+menu-item:
+  click-sound: UI_BUTTON_CLICK
+clan:
+  default-glow-color:
+    r: 255
+    g: 255
+    b: 255
+features:
+  clan-chat: true
+  clan-locate: true
+  clan-storage: true
+  clan-create: true
+  clan-disband: true
+  clan-invest: true
+  clan-withdraw: true
+  clan-invite: true
+  clan-leave: true
+  clan-kick: true
+  clan-glow: true
+  clan-pvp: true
+  clan-rename: true
+  clan-prefix: true
+  clan-sethome: true
+  clan-home: true
+  clan-delhome: true
+  clan-top: true
+  place-block-exp: false
+  break-block-exp: false
+  kill-entity-exp: true
+auto-reload: true

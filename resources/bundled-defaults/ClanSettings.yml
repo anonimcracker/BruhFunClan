@@ -1,0 +1,1083 @@
+settings:
+  '0':
+    exp: 0
+    balance-limit: 250000
+    members-count: 5
+    homes-count: 1
+    storage-size: 5
+    rename-name-length: 5
+    available-colors: []
+    message:
+    - §6Стартовый уровень
+    glow: false
+    pass-price: 0
+    charges-each: 0
+    xp-boost: 0
+  '1':
+    exp: 200
+    balance-limit: 2500000
+    members-count: 5
+    homes-count: 1
+    storage-size: 6
+    rename-name-length: 5
+    available-colors: []
+    message:
+    - '§6⛁ Награда:'
+    - ' §e+ §fЛимит казны: §e$2,500,000'
+    - ' §e+ §fЕщё §6х1 §fячейка хранилища'
+    glow: false
+    pass-price: 990
+    charges-each: 0
+    xp-boost: 0
+  '2':
+    exp: 600
+    balance-limit: 5000000
+    members-count: 5
+    homes-count: 2
+    storage-size: 6
+    rename-name-length: 6
+    available-colors: []
+    message:
+    - '§6⛁ Награда:'
+    - ' §e+ §fЛимит казны: §e$5,000,000'
+    - ' §e+ §fЕщё одна точка §9базы'
+    - ' §e+ §fЕщё §a1 §fзнак в названии (макс. 6)'
+    glow: false
+    pass-price: 1490
+    charges-each: 0
+    xp-boost: 0
+  '3':
+    exp: 1200
+    balance-limit: 10000000
+    members-count: 5
+    homes-count: 2
+    storage-size: 7
+    rename-name-length: 6
+    available-colors: []
+    message:
+    - '§6⛁ Награда:'
+    - ' §e+ §fЛимит казны: §e$10,000,000'
+    - ' §e+ §fЕщё §6х1 §fячейка хранилища'
+    - ' §e+ §fОкраска брони клана'
+    glow: true
+    pass-price: 2490
+    charges-each: 0
+    xp-boost: 0
+  '4':
+    exp: 2000
+    balance-limit: 20000000
+    members-count: 5
+    homes-count: 2
+    storage-size: 8
+    rename-name-length: 6
+    available-colors:
+    - '&7'
+    - '&8'
+    message:
+    - '§6⛁ Награда:'
+    - ' §e+ §fЛимит казны: §e$20,000,000'
+    - ' §e+ §fЕщё §6х1 §fячейка хранилища'
+    - ' §e+ §fЦвета названия: §f&7 &8'
+    glow: true
+    pass-price: 4900
+    charges-each: 0
+    xp-boost: 0
+  '5':
+    exp: 3000
+    balance-limit: 35000000
+    members-count: 5
+    homes-count: 3
+    storage-size: 9
+    rename-name-length: 6
+    available-colors:
+    - '&7'
+    - '&8'
+    message:
+    - '§6⛁ Награда:'
+    - ' §e+ §fЛимит казны: §e$35,000,000'
+    - ' §e+ §fЕщё одна точка §9базы'
+    - ' §e+ §fЕщё §6х1 §fячейка хранилища'
+    glow: true
+    pass-price: 7900
+    charges-each: 0
+    xp-boost: 0
+  '6':
+    exp: 4200
+    balance-limit: 50000000
+    members-count: 5
+    homes-count: 3
+    storage-size: 10
+    rename-name-length: 6
+    available-colors:
+    - '&7'
+    - '&8'
+    message:
+    - '§6⛁ Награда:'
+    - ' §e+ §fЛимит казны: §e$50,000,000'
+    - ' §e+ §fЕщё §6х1 §fячейка хранилища'
+    - ' §e+ §fОпыт §e×1.5 §fна сутки'
+    glow: true
+    pass-price: 9900
+    charges-each: 0
+    xp-boost: 1.5
+  '7':
+    exp: 5600
+    balance-limit: 75000000
+    members-count: 5
+    homes-count: 3
+    storage-size: 11
+    rename-name-length: 6
+    available-colors:
+    - '&7'
+    - '&8'
+    - '&9'
+    - '&1'
+    message:
+    - '§6⛁ Награда:'
+    - ' §e+ §fЛимит казны: §e$75,000,000'
+    - ' §e+ §fЕщё §6х1 §fячейка хранилища'
+    - ' §e+ §fЦвета названия: §f&9 &1'
+    glow: true
+    pass-price: 12900
+    charges-each: 0
+    xp-boost: 0
+  '8':
+    exp: 7200
+    balance-limit: 100000000
+    members-count: 5
+    homes-count: 3
+    storage-size: 12
+    rename-name-length: 7
+    available-colors:
+    - '&7'
+    - '&8'
+    - '&9'
+    - '&1'
+    message:
+    - '§6⛁ Награда:'
+    - ' §e+ §fЛимит казны: §e$100,000,000'
+    - ' §e+ §fЕщё §6х1 §fячейка хранилища'
+    - ' §e+ §fЕщё §a1 §fзнак в названии (макс. 7)'
+    glow: true
+    pass-price: 14900
+    charges-each: 0
+    xp-boost: 0
+  '9':
+    exp: 9000
+    balance-limit: 150000000
+    members-count: 5
+    homes-count: 4
+    storage-size: 12
+    rename-name-length: 7
+    available-colors:
+    - '&7'
+    - '&8'
+    - '&9'
+    - '&1'
+    message:
+    - '§6⛁ Награда:'
+    - ' §e+ §fЛимит казны: §e$150,000,000'
+    - ' §e+ §fЕщё одна точка §9базы'
+    glow: true
+    pass-price: 17900
+    charges-each: 0
+    xp-boost: 0
+  '10':
+    exp: 11000
+    balance-limit: 250000000
+    members-count: 5
+    homes-count: 4
+    storage-size: 13
+    rename-name-length: 7
+    available-colors:
+    - '&7'
+    - '&8'
+    - '&9'
+    - '&1'
+    - '&b'
+    - '&3'
+    message:
+    - '§6⛁ Награда:'
+    - ' §e+ §fЛимит казны: §e$250,000,000'
+    - ' §e+ §fЕщё §6х1 §fячейка хранилища'
+    - ' §e+ §fЦвета названия: §f&b &3'
+    - ' §e+ §fОпыт §e×1.5 §fна сутки'
+    glow: true
+    pass-price: 21900
+    charges-each: 0
+    xp-boost: 1.5
+  '11':
+    exp: 13400
+    balance-limit: 350000000
+    members-count: 5
+    homes-count: 4
+    storage-size: 14
+    rename-name-length: 7
+    available-colors:
+    - '&7'
+    - '&8'
+    - '&9'
+    - '&1'
+    - '&b'
+    - '&3'
+    message:
+    - '§6⛁ Награда:'
+    - ' §e+ §fЛимит казны: §e$350,000,000'
+    - ' §e+ §fЕщё §6х1 §fячейка хранилища'
+    - ' §e+ §e5 §fчарджей каждому'
+    glow: true
+    pass-price: 24900
+    charges-each: 5
+    xp-boost: 0
+  '12':
+    exp: 16200
+    balance-limit: 500000000
+    members-count: 5
+    homes-count: 4
+    storage-size: 14
+    rename-name-length: 8
+    available-colors:
+    - '&7'
+    - '&8'
+    - '&9'
+    - '&1'
+    - '&b'
+    - '&3'
+    message:
+    - '§6⛁ Награда:'
+    - ' §e+ §fЛимит казны: §e$500,000,000'
+    - ' §e+ §fЕщё §a1 §fзнак в названии (макс. 8)'
+    - ' §e+ §e5 §fчарджей каждому'
+    glow: true
+    pass-price: 27900
+    charges-each: 5
+    xp-boost: 0
+  '13':
+    exp: 19400
+    balance-limit: 750000000
+    members-count: 5
+    homes-count: 4
+    storage-size: 15
+    rename-name-length: 8
+    available-colors:
+    - '&7'
+    - '&8'
+    - '&9'
+    - '&1'
+    - '&b'
+    - '&3'
+    - '&d'
+    - '&5'
+    message:
+    - '§6⛁ Награда:'
+    - ' §e+ §fЛимит казны: §e$750,000,000'
+    - ' §e+ §fЕщё §6х1 §fячейка хранилища'
+    - ' §e+ §fЦвета названия: §f&d &5'
+    - ' §e+ §e5 §fчарджей каждому'
+    glow: true
+    pass-price: 29900
+    charges-each: 5
+    xp-boost: 0
+  '14':
+    exp: 23000
+    balance-limit: 1000000000
+    members-count: 5
+    homes-count: 5
+    storage-size: 16
+    rename-name-length: 8
+    available-colors:
+    - '&7'
+    - '&8'
+    - '&9'
+    - '&1'
+    - '&b'
+    - '&3'
+    - '&d'
+    - '&5'
+    message:
+    - '§6⛁ Награда:'
+    - ' §e+ §fЛимит казны: §e$1,000,000,000'
+    - ' §e+ §fЕщё одна точка §9базы'
+    - ' §e+ §fЕщё §6х1 §fячейка хранилища'
+    - ' §e+ §e5 §fчарджей каждому'
+    glow: true
+    pass-price: 30900
+    charges-each: 5
+    xp-boost: 0
+  '15':
+    exp: 27000
+    balance-limit: 1500000000
+    members-count: 5
+    homes-count: 5
+    storage-size: 16
+    rename-name-length: 8
+    available-colors:
+    - '&7'
+    - '&8'
+    - '&9'
+    - '&1'
+    - '&b'
+    - '&3'
+    - '&d'
+    - '&5'
+    message:
+    - '§6⛁ Награда:'
+    - ' §e+ §fЛимит казны: §e$1,500,000,000'
+    - ' §e+ §fОпыт §e×1.5 §fна сутки'
+    - ' §e+ §e20 §fчарджей каждому'
+    glow: true
+    pass-price: 31900
+    charges-each: 20
+    xp-boost: 1.5
+  '16':
+    exp: 31400
+    balance-limit: 2000000000
+    members-count: 5
+    homes-count: 5
+    storage-size: 17
+    rename-name-length: 9
+    available-colors:
+    - '&7'
+    - '&8'
+    - '&9'
+    - '&1'
+    - '&b'
+    - '&3'
+    - '&d'
+    - '&5'
+    message:
+    - '§6⛁ Награда:'
+    - ' §e+ §fЛимит казны: §e$2,000,000,000'
+    - ' §e+ §fЕщё §6х1 §fячейка хранилища'
+    - ' §e+ §fЕщё §a1 §fзнак в названии (макс. 9)'
+    - ' §e+ §e5 §fчарджей каждому'
+    glow: true
+    pass-price: 32900
+    charges-each: 5
+    xp-boost: 0
+  '17':
+    exp: 36200
+    balance-limit: 2500000000
+    members-count: 5
+    homes-count: 5
+    storage-size: 17
+    rename-name-length: 9
+    available-colors:
+    - '&7'
+    - '&8'
+    - '&9'
+    - '&1'
+    - '&b'
+    - '&3'
+    - '&d'
+    - '&5'
+    message:
+    - '§6⛁ Награда:'
+    - ' §e+ §fЛимит казны: §e$2,500,000,000'
+    - ' §e+ §e5 §fчарджей каждому'
+    glow: true
+    pass-price: 33900
+    charges-each: 5
+    xp-boost: 0
+  '18':
+    exp: 41400
+    balance-limit: 3000000000
+    members-count: 5
+    homes-count: 5
+    storage-size: 18
+    rename-name-length: 9
+    available-colors:
+    - '&7'
+    - '&8'
+    - '&9'
+    - '&1'
+    - '&b'
+    - '&3'
+    - '&d'
+    - '&5'
+    - '&a'
+    - '&2'
+    message:
+    - '§6⛁ Награда:'
+    - ' §e+ §fЛимит казны: §e$3,000,000,000'
+    - ' §e+ §fЕщё §6х1 §fячейка хранилища'
+    - ' §e+ §fЦвета названия: §f&a &2'
+    - ' §e+ §e5 §fчарджей каждому'
+    glow: true
+    pass-price: 34900
+    charges-each: 5
+    xp-boost: 0
+  '19':
+    exp: 47000
+    balance-limit: 4000000000
+    members-count: 5
+    homes-count: 6
+    storage-size: 19
+    rename-name-length: 9
+    available-colors:
+    - '&7'
+    - '&8'
+    - '&9'
+    - '&1'
+    - '&b'
+    - '&3'
+    - '&d'
+    - '&5'
+    - '&a'
+    - '&2'
+    message:
+    - '§6⛁ Награда:'
+    - ' §e+ §fЛимит казны: §e$4,000,000,000'
+    - ' §e+ §fЕщё одна точка §9базы'
+    - ' §e+ §fЕщё §6х1 §fячейка хранилища'
+    - ' §e+ §e5 §fчарджей каждому'
+    glow: true
+    pass-price: 35900
+    charges-each: 5
+    xp-boost: 0
+  '20':
+    exp: 53000
+    balance-limit: 5000000000
+    members-count: 5
+    homes-count: 6
+    storage-size: 19
+    rename-name-length: 9
+    available-colors:
+    - '&7'
+    - '&8'
+    - '&9'
+    - '&1'
+    - '&b'
+    - '&3'
+    - '&d'
+    - '&5'
+    - '&a'
+    - '&2'
+    message:
+    - '§6⛁ Награда:'
+    - ' §e+ §fЛимит казны: §e$5,000,000,000'
+    - ' §e+ §fОпыт §e×2 §fна сутки'
+    - ' §e+ §e25 §fчарджей каждому'
+    glow: true
+    pass-price: 36900
+    charges-each: 25
+    xp-boost: 2
+  '21':
+    exp: 59800
+    balance-limit: 6000000000
+    members-count: 5
+    homes-count: 6
+    storage-size: 20
+    rename-name-length: 10
+    available-colors:
+    - '&7'
+    - '&8'
+    - '&9'
+    - '&1'
+    - '&b'
+    - '&3'
+    - '&d'
+    - '&5'
+    - '&a'
+    - '&2'
+    message:
+    - '§6⛁ Награда:'
+    - ' §e+ §fЛимит казны: §e$6,000,000,000'
+    - ' §e+ §fЕщё §6х1 §fячейка хранилища'
+    - ' §e+ §fЕщё §a1 §fзнак в названии (макс. 10)'
+    - ' §e+ §e8 §fчарджей каждому'
+    glow: true
+    pass-price: 37900
+    charges-each: 8
+    xp-boost: 0
+  '22':
+    exp: 67400
+    balance-limit: 7000000000
+    members-count: 5
+    homes-count: 6
+    storage-size: 20
+    rename-name-length: 10
+    available-colors:
+    - '&7'
+    - '&8'
+    - '&9'
+    - '&1'
+    - '&b'
+    - '&3'
+    - '&d'
+    - '&5'
+    - '&a'
+    - '&2'
+    message:
+    - '§6⛁ Награда:'
+    - ' §e+ §fЛимит казны: §e$7,000,000,000'
+    - ' §e+ §e8 §fчарджей каждому'
+    glow: true
+    pass-price: 38900
+    charges-each: 8
+    xp-boost: 0
+  '23':
+    exp: 75800
+    balance-limit: 8000000000
+    members-count: 5
+    homes-count: 6
+    storage-size: 21
+    rename-name-length: 10
+    available-colors:
+    - '&7'
+    - '&8'
+    - '&9'
+    - '&1'
+    - '&b'
+    - '&3'
+    - '&d'
+    - '&5'
+    - '&a'
+    - '&2'
+    - '&e'
+    - '&6'
+    message:
+    - '§6⛁ Награда:'
+    - ' §e+ §fЛимит казны: §e$8,000,000,000'
+    - ' §e+ §fЕщё §6х1 §fячейка хранилища'
+    - ' §e+ §fЦвета названия: §f&e &6'
+    - ' §e+ §e8 §fчарджей каждому'
+    glow: true
+    pass-price: 39900
+    charges-each: 8
+    xp-boost: 0
+  '24':
+    exp: 85000
+    balance-limit: 9000000000
+    members-count: 5
+    homes-count: 7
+    storage-size: 22
+    rename-name-length: 10
+    available-colors:
+    - '&7'
+    - '&8'
+    - '&9'
+    - '&1'
+    - '&b'
+    - '&3'
+    - '&d'
+    - '&5'
+    - '&a'
+    - '&2'
+    - '&e'
+    - '&6'
+    message:
+    - '§6⛁ Награда:'
+    - ' §e+ §fЛимит казны: §e$9,000,000,000'
+    - ' §e+ §fЕщё одна точка §9базы'
+    - ' §e+ §fЕщё §6х1 §fячейка хранилища'
+    - ' §e+ §e8 §fчарджей каждому'
+    glow: true
+    pass-price: 40900
+    charges-each: 8
+    xp-boost: 0
+  '25':
+    exp: 95000
+    balance-limit: 10000000000
+    members-count: 5
+    homes-count: 7
+    storage-size: 22
+    rename-name-length: 10
+    available-colors:
+    - '&7'
+    - '&8'
+    - '&9'
+    - '&1'
+    - '&b'
+    - '&3'
+    - '&d'
+    - '&5'
+    - '&a'
+    - '&2'
+    - '&e'
+    - '&6'
+    message:
+    - '§6⛁ Награда:'
+    - ' §e+ §fЛимит казны: §e$10,000,000,000'
+    - ' §e+ §fОпыт §e×1.5 §fна сутки'
+    - ' §e+ §e30 §fчарджей каждому'
+    glow: true
+    pass-price: 41900
+    charges-each: 30
+    xp-boost: 1.5
+  '26':
+    exp: 105800
+    balance-limit: 12000000000
+    members-count: 5
+    homes-count: 7
+    storage-size: 23
+    rename-name-length: 11
+    available-colors:
+    - '&7'
+    - '&8'
+    - '&9'
+    - '&1'
+    - '&b'
+    - '&3'
+    - '&d'
+    - '&5'
+    - '&a'
+    - '&2'
+    - '&e'
+    - '&6'
+    message:
+    - '§6⛁ Награда:'
+    - ' §e+ §fЛимит казны: §e$12,000,000,000'
+    - ' §e+ §fЕщё §6х1 §fячейка хранилища'
+    - ' §e+ §fЕщё §a1 §fзнак в названии (макс. 11)'
+    - ' §e+ §e8 §fчарджей каждому'
+    glow: true
+    pass-price: 42900
+    charges-each: 8
+    xp-boost: 0
+  '27':
+    exp: 117400
+    balance-limit: 14000000000
+    members-count: 5
+    homes-count: 7
+    storage-size: 23
+    rename-name-length: 11
+    available-colors:
+    - '&7'
+    - '&8'
+    - '&9'
+    - '&1'
+    - '&b'
+    - '&3'
+    - '&d'
+    - '&5'
+    - '&a'
+    - '&2'
+    - '&e'
+    - '&6'
+    message:
+    - '§6⛁ Награда:'
+    - ' §e+ §fЛимит казны: §e$14,000,000,000'
+    - ' §e+ §e8 §fчарджей каждому'
+    glow: true
+    pass-price: 43900
+    charges-each: 8
+    xp-boost: 0
+  '28':
+    exp: 129800
+    balance-limit: 16000000000
+    members-count: 5
+    homes-count: 7
+    storage-size: 24
+    rename-name-length: 11
+    available-colors:
+    - '&7'
+    - '&8'
+    - '&9'
+    - '&1'
+    - '&b'
+    - '&3'
+    - '&d'
+    - '&5'
+    - '&a'
+    - '&2'
+    - '&e'
+    - '&6'
+    - '&c'
+    - '&4'
+    message:
+    - '§6⛁ Награда:'
+    - ' §e+ §fЛимит казны: §e$16,000,000,000'
+    - ' §e+ §fЕщё §6х1 §fячейка хранилища'
+    - ' §e+ §fЦвета названия: §f&c &4'
+    - ' §e+ §e8 §fчарджей каждому'
+    glow: true
+    pass-price: 44900
+    charges-each: 8
+    xp-boost: 0
+  '29':
+    exp: 143000
+    balance-limit: 18000000000
+    members-count: 5
+    homes-count: 8
+    storage-size: 25
+    rename-name-length: 11
+    available-colors:
+    - '&7'
+    - '&8'
+    - '&9'
+    - '&1'
+    - '&b'
+    - '&3'
+    - '&d'
+    - '&5'
+    - '&a'
+    - '&2'
+    - '&e'
+    - '&6'
+    - '&c'
+    - '&4'
+    message:
+    - '§6⛁ Награда:'
+    - ' §e+ §fЛимит казны: §e$18,000,000,000'
+    - ' §e+ §fЕщё одна точка §9базы'
+    - ' §e+ §fЕщё §6х1 §fячейка хранилища'
+    - ' §e+ §e8 §fчарджей каждому'
+    glow: true
+    pass-price: 45900
+    charges-each: 8
+    xp-boost: 0
+  '30':
+    exp: 157000
+    balance-limit: 20000000000
+    members-count: 5
+    homes-count: 8
+    storage-size: 25
+    rename-name-length: 11
+    available-colors:
+    - '&7'
+    - '&8'
+    - '&9'
+    - '&1'
+    - '&b'
+    - '&3'
+    - '&d'
+    - '&5'
+    - '&a'
+    - '&2'
+    - '&e'
+    - '&6'
+    - '&c'
+    - '&4'
+    message:
+    - '§6⛁ Награда:'
+    - ' §e+ §fЛимит казны: §e$20,000,000,000'
+    - ' §e+ §fОпыт §e×2 §fна сутки'
+    - ' §e+ §e40 §fчарджей каждому'
+    glow: true
+    pass-price: 46900
+    charges-each: 40
+    xp-boost: 2
+  '31':
+    exp: 172200
+    balance-limit: 25000000000
+    members-count: 5
+    homes-count: 8
+    storage-size: 25
+    rename-name-length: 12
+    available-colors:
+    - '&7'
+    - '&8'
+    - '&9'
+    - '&1'
+    - '&b'
+    - '&3'
+    - '&d'
+    - '&5'
+    - '&a'
+    - '&2'
+    - '&e'
+    - '&6'
+    - '&c'
+    - '&4'
+    message:
+    - '§6⛁ Награда:'
+    - ' §e+ §fЛимит казны: §e$25,000,000,000'
+    - ' §e+ §fЕщё §a1 §fзнак в названии (макс. 12)'
+    - ' §e+ §e10 §fчарджей каждому'
+    glow: true
+    pass-price: 47900
+    charges-each: 10
+    xp-boost: 0
+  '32':
+    exp: 188600
+    balance-limit: 30000000000
+    members-count: 5
+    homes-count: 8
+    storage-size: 25
+    rename-name-length: 12
+    available-colors:
+    - '&7'
+    - '&8'
+    - '&9'
+    - '&1'
+    - '&b'
+    - '&3'
+    - '&d'
+    - '&5'
+    - '&a'
+    - '&2'
+    - '&e'
+    - '&6'
+    - '&c'
+    - '&4'
+    message:
+    - '§6⛁ Награда:'
+    - ' §e+ §fЛимит казны: §e$30,000,000,000'
+    - ' §e+ §fОпыт §e×1.5 §fна сутки'
+    - ' §e+ §e10 §fчарджей каждому'
+    glow: true
+    pass-price: 48900
+    charges-each: 10
+    xp-boost: 1.5
+  '33':
+    exp: 206200
+    balance-limit: 35000000000
+    members-count: 5
+    homes-count: 8
+    storage-size: 25
+    rename-name-length: 12
+    available-colors:
+    - '&7'
+    - '&8'
+    - '&9'
+    - '&1'
+    - '&b'
+    - '&3'
+    - '&d'
+    - '&5'
+    - '&a'
+    - '&2'
+    - '&e'
+    - '&6'
+    - '&c'
+    - '&4'
+    - '&0'
+    - '&f'
+    message:
+    - '§6⛁ Награда:'
+    - ' §e+ §fЛимит казны: §e$35,000,000,000'
+    - ' §e+ §fЦвета названия: §f&0 &f'
+    - ' §e+ §e10 §fчарджей каждому'
+    glow: true
+    pass-price: 49900
+    charges-each: 10
+    xp-boost: 0
+  '34':
+    exp: 225000
+    balance-limit: 40000000000
+    members-count: 5
+    homes-count: 9
+    storage-size: 25
+    rename-name-length: 12
+    available-colors:
+    - '&7'
+    - '&8'
+    - '&9'
+    - '&1'
+    - '&b'
+    - '&3'
+    - '&d'
+    - '&5'
+    - '&a'
+    - '&2'
+    - '&e'
+    - '&6'
+    - '&c'
+    - '&4'
+    - '&0'
+    - '&f'
+    message:
+    - '§6⛁ Награда:'
+    - ' §e+ §fЛимит казны: §e$40,000,000,000'
+    - ' §e+ §fЕщё одна точка §9базы'
+    - ' §e+ §fОпыт §e×1.5 §fна сутки'
+    - ' §e+ §e10 §fчарджей каждому'
+    glow: true
+    pass-price: 50900
+    charges-each: 10
+    xp-boost: 1.5
+  '35':
+    exp: 245000
+    balance-limit: 50000000000
+    members-count: 5
+    homes-count: 9
+    storage-size: 25
+    rename-name-length: 12
+    available-colors:
+    - '&7'
+    - '&8'
+    - '&9'
+    - '&1'
+    - '&b'
+    - '&3'
+    - '&d'
+    - '&5'
+    - '&a'
+    - '&2'
+    - '&e'
+    - '&6'
+    - '&c'
+    - '&4'
+    - '&0'
+    - '&f'
+    - RGB
+    message:
+    - '§6⛁ Награда:'
+    - ' §e+ §fЛимит казны: §e$50,000,000,000'
+    - ' §e+ §fЛюбой цвет названия'
+    - ' §e+ §fОпыт §e×2 §fна сутки'
+    - ' §e+ §e50 §fчарджей каждому'
+    glow: true
+    pass-price: 51900
+    charges-each: 50
+    xp-boost: 2
+  '36':
+    exp: 266200
+    balance-limit: 60000000000
+    members-count: 5
+    homes-count: 9
+    storage-size: 25
+    rename-name-length: 12
+    available-colors:
+    - '&7'
+    - '&8'
+    - '&9'
+    - '&1'
+    - '&b'
+    - '&3'
+    - '&d'
+    - '&5'
+    - '&a'
+    - '&2'
+    - '&e'
+    - '&6'
+    - '&c'
+    - '&4'
+    - '&0'
+    - '&f'
+    - RGB
+    message:
+    - '§6⛁ Награда:'
+    - ' §e+ §fЛимит казны: §e$60,000,000,000'
+    - ' §e+ §fОпыт §e×1.5 §fна сутки'
+    - ' §e+ §e10 §fчарджей каждому'
+    glow: true
+    pass-price: 52900
+    charges-each: 10
+    xp-boost: 1.5
+  '37':
+    exp: 288600
+    balance-limit: 70000000000
+    members-count: 5
+    homes-count: 9
+    storage-size: 25
+    rename-name-length: 12
+    available-colors:
+    - '&7'
+    - '&8'
+    - '&9'
+    - '&1'
+    - '&b'
+    - '&3'
+    - '&d'
+    - '&5'
+    - '&a'
+    - '&2'
+    - '&e'
+    - '&6'
+    - '&c'
+    - '&4'
+    - '&0'
+    - '&f'
+    - RGB
+    message:
+    - '§6⛁ Награда:'
+    - ' §e+ §fЛимит казны: §e$70,000,000,000'
+    - ' §e+ §fОпыт §e×1.5 §fна сутки'
+    - ' §e+ §e10 §fчарджей каждому'
+    glow: true
+    pass-price: 53900
+    charges-each: 10
+    xp-boost: 1.5
+  '38':
+    exp: 312200
+    balance-limit: 80000000000
+    members-count: 5
+    homes-count: 10
+    storage-size: 25
+    rename-name-length: 12
+    available-colors:
+    - '&7'
+    - '&8'
+    - '&9'
+    - '&1'
+    - '&b'
+    - '&3'
+    - '&d'
+    - '&5'
+    - '&a'
+    - '&2'
+    - '&e'
+    - '&6'
+    - '&c'
+    - '&4'
+    - '&0'
+    - '&f'
+    - RGB
+    message:
+    - '§6⛁ Награда:'
+    - ' §e+ §fЛимит казны: §e$80,000,000,000'
+    - ' §e+ §fЕщё одна точка §9базы'
+    - ' §e+ §fОпыт §e×1.5 §fна сутки'
+    - ' §e+ §e10 §fчарджей каждому'
+    glow: true
+    pass-price: 54900
+    charges-each: 10
+    xp-boost: 1.5
+  '39':
+    exp: 337000
+    balance-limit: 100000000000
+    members-count: 5
+    homes-count: 10
+    storage-size: 25
+    rename-name-length: 12
+    available-colors:
+    - '&7'
+    - '&8'
+    - '&9'
+    - '&1'
+    - '&b'
+    - '&3'
+    - '&d'
+    - '&5'
+    - '&a'
+    - '&2'
+    - '&e'
+    - '&6'
+    - '&c'
+    - '&4'
+    - '&0'
+    - '&f'
+    - RGB
+    message:
+    - '§6⛁ Награда:'
+    - ' §e+ §fЛимит казны: §e$100,000,000,000'
+    - ' §e+ §e100 §fчарджей каждому'
+    glow: true
+    pass-price: 55900
+    charges-each: 100
+    xp-boost: 0
+color-order:
+- '&7'
+- '&8'
+- '&9'
+- '&1'
+- '&b'
+- '&3'
+- '&d'
+- '&5'
+- '&a'
+- '&2'
+- '&e'
+- '&6'
+- '&c'
+- '&4'
+- '&0'
+- '&f'
+- RGB
+sound:
+  name: ENTITY_PLAYER_LEVELUP
+  volume: 1.0
+  pitch: 1.0
+lvl-up-message: §6[⚔] §fУровень клана повышен!

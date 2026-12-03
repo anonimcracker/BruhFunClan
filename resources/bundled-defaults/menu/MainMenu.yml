@@ -1,0 +1,114 @@
+inventory-items:
+  X:
+    material: RED_STAINED_GLASS_PANE
+    name: ' '
+    click-sound: UI_BUTTON_CLICK
+    action: NONE
+  I:
+    material: KNOWLEDGE_BOOK
+    name: '&c🔥 &6Информация'
+    lore:
+    - ' &fКлан: &e%clan_name%'
+    - ' &fУчастников: &c%current_members_count%/50'
+    - ' &fУровень: &d%clan_lvl% &8(&9%clan_exp% XP&8)'
+    - ' &fБаланс: &6$%clan_balance%'
+    - ' '
+    - ' &fPVP-Режим: &c%ally_damage%'
+    - ' &fМакс. символов: &e%rename_name_max_length%'
+    - ' &fЛимит казны: &e%clan_balance_limit%'
+    - ' &fЛимит хранилища: &e%inventory_size%'
+    click-sound: UI_BUTTON_CLICK
+    action: NONE
+  M:
+    material: TOTEM_OF_UNDYING
+    name: '&6Список участников'
+    lore:
+    - '&fУчастников: &e%current_members_count%/50'
+    - ' '
+    - '&fПокажет всех участников'
+    - '&fклана и поможет настроить'
+    - '&fих права и возможности'
+    click-sound: UI_BUTTON_CLICK
+    action: OPEN_MEMBERS_MENU
+  C:
+    material: LEATHER_CHESTPLATE
+    name: '&cЦвет брони'
+    lore:
+    - '&fИгроки вашего клана'
+    - '&fбудут изображены'
+    - '&fцветной бронёй'
+    - '&fвместо обычной'
+    armor-color:
+      r: 0
+      g: 255
+      b: 0
+    click-sound: UI_BUTTON_CLICK
+    action: OPEN_ARMOR_COLOR_MENU
+  L:
+    material: DIAMOND
+    name: '&6Уровень клана'
+    lore:
+    - '&fВаш уровень: &e%clan_lvl% &8(&9%clan_exp% XP&8)'
+    - ' '
+    - '&fПрокачивайте клан, чтобы'
+    - '&fполучать новые возможности,'
+    - '&fповышать лимиты, быть круче'
+    click-sound: UI_BUTTON_CLICK
+    action: OPEN_CLAN_LVL_MENU
+  N:
+    material: NAME_TAG
+    name: '&6Дизайн клана'
+    lore:
+    - ' &fДоступные цвета:'
+    - '%available_colors%'
+    - ' &cНЕ &fдоступные цвета:'
+    - '%not_available_colors%'
+    click-sound: UI_BUTTON_CLICK
+    action: NONE
+  T:
+    material: ENCHANTED_GOLDEN_APPLE
+    name: '&6Топ кланов'
+    lore:
+    - '&fВы на &e%clan_top_place% месте &fв топе'
+    - ' '
+    - '&c[⚔] &fТОП по Уровню &cКланов&f:'
+    - '%bruhfunclan_top%'
+    click-sound: UI_BUTTON_CLICK
+    action: NONE
+  S:
+    material: ENDER_CHEST
+    name: '&6Хранилище ресурсов'
+    lore:
+    - '&fЛимит хранилища: &e%inventory_size%'
+    - ' '
+    - '&fПри помощи хранилища можно'
+    - '&fсоздавать общий клановый'
+    - '&fсундук для хранения вещей.'
+    click-sound: UI_BUTTON_CLICK
+    action: OPEN_STORAGE
+top-lines:
+  '1': '&a① [%clan_name%&a]&f, лидер: &c%owner_name%&f, &9%total_exp% XP'
+  '2': '&e② [%clan_name%&e]&f, лидер: &c%owner_name%&f, &9%total_exp% XP'
+  '3': '&6③ [%clan_name%&6]&f, лидер: &c%owner_name%&f, &9%total_exp% XP'
+  '4': '&c④ [%clan_name%&c]&f, лидер: &c%owner_name%&f, &9%total_exp% XP'
+  '5': '&c⑤ [%clan_name%&c]&f, лидер: &c%owner_name%&f, &9%total_exp% XP'
+  '6': '&c⑥ [%clan_name%&c]&f, лидер: &c%owner_name%&f, &9%total_exp% XP'
+  '7': '&c⑦ [%clan_name%&c]&f, лидер: &c%owner_name%&f, &9%total_exp% XP'
+  '8': '&c⑧ [%clan_name%&c]&f, лидер: &c%owner_name%&f, &9%total_exp% XP'
+  '9': '&c⑨ [%clan_name%&c]&f, лидер: &c%owner_name%&f, &9%total_exp% XP'
+  '10': '&c⑩ [%clan_name%&c]&f, лидер: &c%owner_name%&f, &9%total_exp% XP'
+info:
+  available-item-click-actions:
+  - NONE
+  - OPEN_MEMBERS_MENU
+  - OPEN_CLAN_LVL_MENU
+  - OPEN_ARMOR_COLOR_MENU
+  - OPEN_STORAGE
+  - CLOSE
+menu-title: 'Клан: %clan_name%'
+inventory:
+- X X X X X X X X X
+- X I M L T O O O X
+- X C O O O O O O X
+- X N O O O O O S X
+- X X X X X X X X X

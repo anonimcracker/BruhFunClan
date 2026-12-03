@@ -1,0 +1,516 @@
+titles:
+  main: '<font:minecraft:clan><white>0B<white>2z<font:minecraft:default>{shift}<font:minecraft:title>Клан: {name}</font></font></font>'
+  members: <font:minecraft:clan><white>0B1C2z2G</font>
+  member: <font:minecraft:clan><white>0B<white>1F2z<font:minecraft:default>{shift}<font:minecraft:title>{name}</font></font></font>
+  levels-1: <font:minecraft:clan><white>0B1D2z2E</font>
+  levels-2: <font:minecraft:clan><white>0B1X2z2E</font>
+  levels-3: <font:minecraft:clan><white>0B1Y2z2E</font>
+  homes: <font:minecraft:clan><white>0B1C2z2N</font>
+  errands: <font:minecraft:clan><white>0B1C2z2J</font>
+  challenges: <font:minecraft:clan><white>0B1C2z2O</font>
+  storage: <font:minecraft:clan><white>0B1H2z2I</font>
+  top: <font:minecraft:clan><white>0B1K2z2L</font>
+  glow: <font:minecraft:clan><white>0B<white>1M2z<font:minecraft:default>{shift}<font:minecraft:title>Окраска брони</font></font></font>
+  glow-member: '<font:minecraft:clan><white>0B<white>1M2z<font:minecraft:default>{shift}<font:minecraft:title>Цвет: {name}</font></font></font>'
+  perms-1: <font:minecraft:clan><white>0B<white>1P1T2z2S</white></font>
+  perms-2: <font:minecraft:clan><white>0B<white>1Q1U2z2S</white></font>
+  perms-3: <font:minecraft:clan><white>0B<white>1Q1V2z2S</white></font>
+  perms-4: <font:minecraft:clan><white>0B<white>1R1W2z2S</white></font>
+  rent-confirm: <gold>[⛨] <#FFD84A>Аренда ячейки
+  level-confirm: <gold>[⛨] <#FFD84A>Уровень {level}
+  kick-confirm: <gold>[⛨] <#FFD84A>Исключить {player}?
+title-shift:
+  base: 102
+  per-char: 2
+  overrides:
+    main: 103
+    member: 104
+common:
+  filler:
+    name: ' '
+    lore: []
+    material: paper
+    cmd: 1.0
+  back:
+    name: '%bruhfunsettings_theme_primary_or_ffaa00%[⟲]%bruhfunsettings_theme_accent_or_ffd84a% Вернуться...'
+    lore: []
+    material: paper
+    cmd: 371.0
+  confirm-accept:
+    material: lime_stained_glass_pane
+    name: '%bruhfunsettings_theme_success_or_00ff00%[✔] Подтвердить'
+    lore:
+    - ' %bruhfunsettings_theme_primary_or_ffaa00%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы подтвердить'
+  confirm-neutral:
+    material: black_stained_glass_pane
+    name: ' '
+  confirm-deny:
+    material: red_stained_glass_pane
+    name: '%bruhfunsettings_theme_danger_or_ff0000%[⟲] Вернуться...'
+    lore:
+    - ' %bruhfunsettings_theme_primary_or_ffaa00%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы вернуться'
+main:
+  info:
+    slot: 13
+    material: paper
+    cmd: 375.0
+    name: '%bruhfunsettings_theme_primary_or_ffaa00%[⛨]%bruhfunsettings_theme_accent_or_ffd84a% Клан «{clan}»'
+    lore:
+    - ''
+    - '%bruhfunsettings_theme_danger_or_ff5c5c%☠%bruhfunsettings_theme_text_or_ffffe6% Лидер: %bruhfunsettings_theme_danger_or_ff8c8c%{leader}'
+    - '%bruhfunsettings_theme_accent_or_ff9466%⛄%bruhfunsettings_theme_text_or_ffffe6% Участники: %bruhfunsettings_theme_highlight_or_ffbfa3%{members}%bruhfunsettings_theme_muted_or_8c8c8c%/%bruhfunsettings_theme_highlight_or_ffbfa3%{maxmembers}'
+    - '%bruhfunsettings_theme_highlight_or_ffe14d%★%bruhfunsettings_theme_text_or_ffffe6% Уровень: %bruhfunsettings_theme_highlight_or_ffe14d%{level}'
+    - '%bruhfunsettings_theme_highlight_or_d4ff4d%⚗%bruhfunsettings_theme_text_or_ffffe6% Опыт: %bruhfunsettings_theme_highlight_or_d4ff4d%{exp}%bruhfunsettings_theme_muted_or_8c8c8c%/%bruhfunsettings_theme_highlight_or_d4ff4d%{need}'
+    - ''
+    - '%bruhfunsettings_theme_primary_or_ffaa00%⛁%bruhfunsettings_theme_text_or_ffffe6% Казна: %bruhfunsettings_theme_accent_or_ffcc33%${balance}'
+    - '%bruhfunsettings_theme_accent_or_ffcc33%◎%bruhfunsettings_theme_text_or_ffffe6% Лимит казны: %bruhfunsettings_theme_highlight_or_ffe080%${limit}'
+    - ''
+    - '%bruhfunsettings_theme_muted_or_a6a6a6%✎%bruhfunsettings_theme_text_or_ffffe6% История: %bruhfunsettings_theme_muted_or_a6a6a6%/clan history'
+    - ''
+    - '%bruhfunsettings_theme_muted_or_8c8c8c%Клан общий для'
+    - '%bruhfunsettings_theme_muted_or_8c8c8c%всех %bruhfunsettings_theme_muted_or_4d4d4d%x5%bruhfunsettings_theme_muted_or_8c8c8c% анархий'
+  members:
+    slot: 20
+    material: paper
+    cmd: 379.0
+    name: '%bruhfunsettings_theme_primary_or_ffaa00%[⛨]%bruhfunsettings_theme_accent_or_ffd84a% Участники'
+    lore: ' %bruhfunsettings_theme_primary_or_ffaa00%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы открыть'
+  levels:
+    slot: 21
+    material: paper
+    cmd: 376.0
+    name: '%bruhfunsettings_theme_primary_or_ffaa00%[⛨]%bruhfunsettings_theme_accent_or_ffd84a% Уровень'
+    lore:
+    - ' %bruhfunsettings_theme_primary_or_ffaa00%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы открыть'
+    - ''
+    - '%bruhfunsettings_theme_text_or_ffffe6%Растёт за %bruhfunsettings_theme_highlight_or_c6f578%поручения%bruhfunsettings_theme_text_or_ffffe6% и %bruhfunsettings_theme_highlight_or_c6f578%испытания%bruhfunsettings_theme_text_or_ffffe6%.'
+    - '%bruhfunsettings_theme_text_or_ffffe6%Каждый уровень даёт награду'
+    - '%bruhfunsettings_theme_text_or_ffffe6%и новые возможности клану.'
+  top:
+    slot: 22
+    material: paper
+    cmd: 388.0
+    name: '%bruhfunsettings_theme_primary_or_ffaa00%[⛨]%bruhfunsettings_theme_accent_or_ffd84a% Топ кланов'
+    lore:
+    - ' %bruhfunsettings_theme_primary_or_ffaa00%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы открыть'
+    - ''
+    - '%bruhfunsettings_theme_text_or_ffffe6%Рейтинг кланов по сумме'
+    - '%bruhfunsettings_theme_text_or_ffffe6%в %bruhfunsettings_theme_highlight_or_c6f578%казне%bruhfunsettings_theme_text_or_ffffe6% клана.'
+    - ''
+    - '%bruhfunsettings_theme_primary_or_ffaa00%⭐%bruhfunsettings_theme_text_or_ffffe6% Ваше место: %bruhfunsettings_theme_highlight_or_c6f578%{place}'
+    - '{next-place}'
+    next-place-line: ' %bruhfunsettings_theme_primary_or_ffaa00%➥%bruhfunsettings_theme_text_or_ffffe6% До следующего: %bruhfunsettings_theme_highlight_or_c6f578%${gap}'
+  homes:
+    slot: 31
+    material: paper
+    cmd: 372.0
+    name: '%bruhfunsettings_theme_primary_or_ffaa00%[⛨]%bruhfunsettings_theme_accent_or_ffd84a% Точки баз'
+    lore:
+    - ' %bruhfunsettings_theme_primary_or_ffaa00%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы открыть'
+    - ''
+    - '%bruhfunsettings_theme_text_or_ffffe6%Общие точки телепорта.'
+    - '%bruhfunsettings_theme_text_or_ffffe6%Поставить: %bruhfunsettings_theme_highlight_or_c6f578%/clan sethome <имя>'
+  errands:
+    slot: 24
+    material: paper
+    cmd: 385.0
+    name: '%bruhfunsettings_theme_primary_or_ffaa00%[⛨]%bruhfunsettings_theme_accent_or_ffd84a% Поручения'
+    lore:
+    - ' %bruhfunsettings_theme_primary_or_ffaa00%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы открыть'
+    - ''
+    - '%bruhfunsettings_theme_highlight_or_c6f578%Личные%bruhfunsettings_theme_text_or_ffffe6% задания участника'
+    - '%bruhfunsettings_theme_text_or_ffffe6%на неделю. Опыт — клану,'
+    - '%bruhfunsettings_theme_text_or_ffffe6%награда — вам.'
+  armor:
+    slot: 30
+    material: leather_horse_armor
+    cmd: 3.0
+    name: '%bruhfunsettings_theme_primary_or_ffaa00%[⛨]%bruhfunsettings_theme_accent_or_ffd84a% Цвет брони'
+    lore-locked:
+    - ''
+    - '%bruhfunsettings_theme_text_or_ffffe6%Сокланы видят броню'
+    - '%bruhfunsettings_theme_text_or_ffffe6%друг друга %bruhfunsettings_theme_highlight_or_c6f578%цветной%bruhfunsettings_theme_text_or_ffffe6%.'
+    - ''
+    - '%bruhfunsettings_theme_primary_or_ffaa00%◆%bruhfunsettings_theme_text_or_ffffe6% Статус: %bruhfunsettings_theme_danger_or_ff0000%[Не открыто]'
+    - ' %bruhfunsettings_theme_primary_or_ffaa00%➥%bruhfunsettings_theme_text_or_ffffe6% Откроется с %bruhfunsettings_theme_highlight_or_c6f578%уровнем%bruhfunsettings_theme_text_or_ffffe6% клана.'
+    lore-open:
+    - ' %bruhfunsettings_theme_primary_or_ffaa00%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы настроить'
+    - ''
+    - '%bruhfunsettings_theme_text_or_ffffe6%Сокланы видят броню'
+    - '%bruhfunsettings_theme_text_or_ffffe6%друг друга %bruhfunsettings_theme_highlight_or_c6f578%цветной%bruhfunsettings_theme_text_or_ffffe6%.'
+    - ''
+    - '%bruhfunsettings_theme_primary_or_ffaa00%◆%bruhfunsettings_theme_text_or_ffffe6% Статус: %bruhfunsettings_theme_success_or_00ff00%[Открыто]'
+    color: '#00FF00'
+  challenges:
+    slot: 23
+    material: paper
+    cmd: 374.0
+    name: '%bruhfunsettings_theme_primary_or_ffaa00%[⛨]%bruhfunsettings_theme_accent_or_ffd84a% Испытания'
+    lore:
+    - ' %bruhfunsettings_theme_primary_or_ffaa00%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы открыть'
+    - ''
+    - '%bruhfunsettings_theme_highlight_or_c6f578%Общие%bruhfunsettings_theme_text_or_ffffe6% задания всего клана.'
+    - '%bruhfunsettings_theme_text_or_ffffe6%Опыт — клану, награды —'
+    - '%bruhfunsettings_theme_text_or_ffffe6%всем по вкладу.'
+  storage:
+    slot: 32
+    material: paper
+    cmd: 384.0
+    name: '%bruhfunsettings_theme_primary_or_ffaa00%[⛨]%bruhfunsettings_theme_accent_or_ffd84a% Хранилище'
+    lore:
+    - ' %bruhfunsettings_theme_primary_or_ffaa00%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы открыть'
+    - ''
+    - '%bruhfunsettings_theme_text_or_ffffe6%Общий сундук клана.'
+    - '%bruhfunsettings_theme_text_or_ffffe6%Ячеек больше с %bruhfunsettings_theme_highlight_or_c6f578%уровнем%bruhfunsettings_theme_text_or_ffffe6%.'
+  pvp-on: '%bruhfunsettings_theme_success_or_00ff00%[Включён]'
+  pvp-off: '%bruhfunsettings_theme_primary_or_ff0000%[Выключен]'
+top:
+  entry:
+    material: paper
+    name: '{color}[⛨]%bruhfunsettings_theme_accent_or_ffd84a% {clan}'
+    lore:
+    - ' %bruhfunsettings_theme_primary_or_ffaa00%➥%bruhfunsettings_theme_text_or_ffffe6% Место в топе: %bruhfunsettings_theme_highlight_or_c6f578%{place}'
+    - ''
+    - '%bruhfunsettings_theme_danger_or_ff5c5c%☠%bruhfunsettings_theme_text_or_ffffe6% Лидер: %bruhfunsettings_theme_danger_or_ff8c8c%{leader}'
+    - '%bruhfunsettings_theme_accent_or_ff9466%⛄%bruhfunsettings_theme_text_or_ffffe6% Участники: %bruhfunsettings_theme_highlight_or_ffbfa3%{members}'
+    - '%bruhfunsettings_theme_highlight_or_ffe14d%★%bruhfunsettings_theme_text_or_ffffe6% Уровень: %bruhfunsettings_theme_highlight_or_ffe14d%{level}'
+    - '%bruhfunsettings_theme_primary_or_ffaa00%⛁%bruhfunsettings_theme_text_or_ffffe6% Казна: %bruhfunsettings_theme_accent_or_ffcc33%${balance}'
+  cmd:
+    1: 388
+    2: 392
+    3: 389
+  toggle:
+    slot: 17
+    material: paper
+    cmd: 391.0
+    name: '%bruhfunsettings_theme_primary_or_ffaa00%[⏻]%bruhfunsettings_theme_accent_or_ffd84a% Показ в топе'
+    lore-visible:
+    - ' %bruhfunsettings_theme_primary_or_ffaa00%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы скрыть клан'
+    - ''
+    - '%bruhfunsettings_theme_text_or_ffffe6%Скрытый клан никто'
+    - '%bruhfunsettings_theme_text_or_ffffe6%не видит в топе.'
+    - ''
+    - '%bruhfunsettings_theme_primary_or_ffaa00%◆%bruhfunsettings_theme_text_or_ffffe6% Статус: %bruhfunsettings_theme_success_or_00ff00%[Виден]'
+    lore-hidden:
+    - ' %bruhfunsettings_theme_primary_or_ffaa00%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы показать клан'
+    - ''
+    - '%bruhfunsettings_theme_text_or_ffffe6%Скрытый клан никто'
+    - '%bruhfunsettings_theme_text_or_ffffe6%не видит в топе.'
+    - ''
+    - '%bruhfunsettings_theme_primary_or_ffaa00%◆%bruhfunsettings_theme_text_or_ffffe6% Статус: %bruhfunsettings_theme_danger_or_ff0000%[Скрыт]'
+  back-slot: 49
+members:
+  head:
+    name: '%bruhfunsettings_theme_primary_or_ffaa00%[{role}]%bruhfunsettings_theme_accent_or_ffd84a% {player}'
+    lore:
+    - ' %bruhfunsettings_theme_primary_or_ffaa00%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы открыть'
+    - ''
+    - '{owner}'
+    owner-line: '%bruhfunsettings_theme_primary_or_ffaa00%☠%bruhfunsettings_theme_text_or_ffffe6% Лидер клана'
+    role-leader: Лидер
+    role-member: Участник
+    material: player_head
+    cmd: 3.0
+  back-slot: 49
+member:
+  head:
+    slot: 22
+    name: '%bruhfunsettings_theme_primary_or_ffaa00%[{role}]%bruhfunsettings_theme_accent_or_ffd84a% {player}'
+    lore:
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff9466%⌛%bruhfunsettings_theme_text_or_ffffe6% В клане: %bruhfunsettings_theme_highlight_or_ffbfa3%{played}'
+    - '%bruhfunsettings_theme_danger_or_ff5c5c%⚔%bruhfunsettings_theme_text_or_ffffe6% Убийств: %bruhfunsettings_theme_danger_or_ff8c8c%{kills}'
+    - '%bruhfunsettings_theme_muted_or_a6a6a6%☠%bruhfunsettings_theme_text_or_ffffe6% Смертей: %bruhfunsettings_theme_muted_or_cccccc%{deaths}'
+    - ''
+    - '%bruhfunsettings_theme_primary_or_ffaa00%▲%bruhfunsettings_theme_text_or_ffffe6% Вложил: %bruhfunsettings_theme_accent_or_ffcc33%${invested}'
+    - '%bruhfunsettings_theme_accent_or_ffcc33%▼%bruhfunsettings_theme_text_or_ffffe6% Снял: %bruhfunsettings_theme_highlight_or_ffe080%${withdrawn}'
+    - ''
+    - '%bruhfunsettings_theme_primary_or_ffaa00%✔%bruhfunsettings_theme_text_or_ffffe6% Права:'
+    - '{rights}'
+    right-line: '  %bruhfunsettings_theme_primary_or_ffaa00%●%bruhfunsettings_theme_text_or_ffffe6% {right}'
+    rights:
+      INVITE_MEMBERS: Приглашать
+      KICK_MEMBERS: Исключать
+      USE_INVENTORY: Хранилище
+      TOGGLE_MEMBER_PERMISSION: Менять права
+      CHANGE_PREFIX: Звания сокланов
+      CHECK_BALANCE: Просматривать баланс
+      DEPOSIT_MONEY: Вкладывать деньги
+      WITHDRAW_MONEY: Снимать деньги
+      TOGGLE_PVP_MODE: Переключать PvP
+      LEVEL_REWARDS: Забирать награды уровня
+      ADD_HOME_POINT: Ставить точки баз
+      REMOVE_HOME_POINT: Удалять точки баз
+      CHANGE_CLAN_NAME: Менять название
+    material: player_head
+    cmd: 3.0
+  color:
+    slot: 31
+    material: leather_horse_armor
+    cmd: 3.0
+    name: '%bruhfunsettings_theme_primary_or_ffaa00%[⛨]%bruhfunsettings_theme_accent_or_ffd84a% Цвет брони'
+    lore-locked:
+    - ''
+    - '%bruhfunsettings_theme_primary_or_ffaa00%◆%bruhfunsettings_theme_text_or_ffffe6% Статус: %bruhfunsettings_theme_danger_or_ff0000%[Не открыто]'
+    - ' %bruhfunsettings_theme_primary_or_ffaa00%➥%bruhfunsettings_theme_text_or_ffffe6% Откроется с %bruhfunsettings_theme_highlight_or_c6f578%уровнем%bruhfunsettings_theme_text_or_ffffe6% клана.'
+    lore-open:
+    - ' %bruhfunsettings_theme_primary_or_ffaa00%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы настроить'
+    - ''
+    - '%bruhfunsettings_theme_primary_or_ffaa00%◆%bruhfunsettings_theme_text_or_ffffe6% Статус: %bruhfunsettings_theme_success_or_00ff00%[Открыто]'
+    color: '#00FF00'
+  back-slot: 49
+  perms:
+    slot: 30
+    material: paper
+    cmd: 382
+    name: '%bruhfunsettings_theme_primary_or_ffaa00%[⛨]%bruhfunsettings_theme_accent_or_ffd84a% Разрешения'
+    lore: ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы настроить'
+  kick:
+    slot: 32
+    material: paper
+    cmd: 381
+    name: '%bruhfunsettings_theme_primary_or_ffaa00%[⛨]%bruhfunsettings_theme_accent_or_ffd84a% Исключить'
+    lore: ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы исключить из клана'
+levels:
+  info:
+    slot: 13
+    material: paper
+    cmd: 376.0
+    name: '%bruhfunsettings_theme_primary_or_ffaa00%[⛨]%bruhfunsettings_theme_accent_or_ffd84a% Уровень клана'
+    lore:
+    - ''
+    - '%bruhfunsettings_theme_text_or_ffffe6%Растёт за %bruhfunsettings_theme_highlight_or_c6f578%поручения%bruhfunsettings_theme_text_or_ffffe6% и %bruhfunsettings_theme_highlight_or_c6f578%испытания%bruhfunsettings_theme_text_or_ffffe6%.'
+    - '%bruhfunsettings_theme_text_or_ffffe6%Каждый уровень даёт награду'
+    - '%bruhfunsettings_theme_text_or_ffffe6%и новые возможности клану.'
+    - ''
+    - '%bruhfunsettings_theme_highlight_or_ffe14d%★%bruhfunsettings_theme_text_or_ffffe6% Уровень: %bruhfunsettings_theme_highlight_or_ffe14d%{level}'
+    - '%bruhfunsettings_theme_primary_or_ffaa00%⚗%bruhfunsettings_theme_text_or_ffffe6% Опыт: %bruhfunsettings_theme_accent_or_ffd84a%{exp}%bruhfunsettings_theme_muted_or_8c8c8c%/%bruhfunsettings_theme_primary_or_ffaa00%{need}'
+    - '{bar}'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ffcc33%◎%bruhfunsettings_theme_text_or_ffffe6% Лимит казны: %bruhfunsettings_theme_highlight_or_ffe080%${limit}'
+  next:
+    slot: 52
+    material: paper
+    cmd: 415.0
+    name: '%bruhfunsettings_theme_primary_or_ffaa00%[→]%bruhfunsettings_theme_accent_or_ffd84a% Следующие уровни'
+    lore: ' %bruhfunsettings_theme_primary_or_ffaa00%➥%bruhfunsettings_theme_text_or_ffffe6% Страница %bruhfunsettings_theme_accent_or_ffd84a%{page}%bruhfunsettings_theme_muted_or_8c8c8c%/%bruhfunsettings_theme_primary_or_ffaa00%{pages}'
+  prev:
+    slot: 46
+    material: paper
+    cmd: 416.0
+    name: '%bruhfunsettings_theme_primary_or_ffaa00%[←]%bruhfunsettings_theme_accent_or_ffd84a% Предыдущие уровни'
+    lore: ' %bruhfunsettings_theme_primary_or_ffaa00%➥%bruhfunsettings_theme_text_or_ffffe6% Страница %bruhfunsettings_theme_accent_or_ffd84a%{page}%bruhfunsettings_theme_muted_or_8c8c8c%/%bruhfunsettings_theme_primary_or_ffaa00%{pages}'
+  back-slot: 49
+  level-name: '%bruhfunsettings_theme_primary_or_ffaa00%[⛨]%bruhfunsettings_theme_accent_or_ffd84a% Уровень {n}'
+  level-name-done: '%bruhfunsettings_theme_success_or_00ff00%[⛨]%bruhfunsettings_theme_accent_or_ffd84a% Уровень {n}'
+  level-cmd: 394
+  level-cmd-next: 395
+  lines:
+    exp-next: '%bruhfunsettings_theme_primary_or_ffaa00%⚗%bruhfunsettings_theme_text_or_ffffe6% Опыт: %bruhfunsettings_theme_accent_or_ffd84a%{exp}%bruhfunsettings_theme_muted_or_8c8c8c%/%bruhfunsettings_theme_primary_or_ffaa00%{need}'
+    exp-future: '%bruhfunsettings_theme_primary_or_ffaa00%⚗%bruhfunsettings_theme_text_or_ffffe6% Опыт: %bruhfunsettings_theme_accent_or_ffd84a%{exp}%bruhfunsettings_theme_muted_or_8c8c8c%/%bruhfunsettings_theme_primary_or_ffaa00%{need}'
+    treasury: '  %bruhfunsettings_theme_success_or_00ff00%+ %bruhfunsettings_theme_text_or_ffffe6%Лимит казны: %bruhfunsettings_theme_highlight_or_ffff00%${limit}'
+    storage: '  %bruhfunsettings_theme_success_or_00ff00%+ %bruhfunsettings_theme_text_or_ffffe6%1 ячейка хранилища'
+    home: '  %bruhfunsettings_theme_success_or_00ff00%+ %bruhfunsettings_theme_text_or_ffffe6%1 точка базы'
+    namechar: '  %bruhfunsettings_theme_success_or_00ff00%+ %bruhfunsettings_theme_text_or_ffffe6%1 знак в названии'
+    armor: '  %bruhfunsettings_theme_success_or_00ff00%+ %bruhfunsettings_theme_text_or_ffffe6%Окраска брони клана'
+    colors: '  %bruhfunsettings_theme_success_or_00ff00%+ %bruhfunsettings_theme_text_or_ffffe6%Цвета названия: {colors}'
+    anycolor: '  %bruhfunsettings_theme_success_or_00ff00%+ %bruhfunsettings_theme_text_or_ffffe6%Любой цвет названия'
+    booster: '  %bruhfunsettings_theme_success_or_00ff00%+ %bruhfunsettings_theme_text_or_ffffe6%Опыт %bruhfunsettings_theme_highlight_or_ffff00%×{mult} %bruhfunsettings_theme_text_or_ffffe6%на сутки'
+    charges: '  %bruhfunsettings_theme_success_or_00ff00%+ %bruhfunsettings_theme_text_or_ffffe6%%bruhfunsettings_theme_highlight_or_ffff00%{n} %bruhfunsettings_theme_text_or_ffffe6%чарджей каждому'
+    price: '%bruhfunsettings_theme_success_or_009933%◎%bruhfunsettings_theme_text_or_ffffe6% Пройти быстрее: %bruhfunsettings_theme_success_or_00ff00%{price} ТК'
+    buy: ' %bruhfunsettings_theme_primary_or_ffaa00%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы купить уровень'
+    done: '%bruhfunsettings_theme_success_or_00ff00%✔%bruhfunsettings_theme_text_or_ffffe6% Уровень получен'
+    rewards: '%bruhfunsettings_theme_primary_or_ffaa00%⭐%bruhfunsettings_theme_text_or_ffffe6% Награды:'
+  color-names:
+    '&7': <#aaaaaa>&7
+    '&8': <#555555>&8
+    '&9': <#5555ff>&9
+    '&1': <#0000aa>&1
+    '&b': <#55ffff>&b
+    '&3': <#00aaaa>&3
+    '&d': <#ff55ff>&d
+    '&5': <#aa00aa>&5
+    '&a': <#55ff55>&a
+    '&2': <#00aa00>&2
+    '&e': <#ffff55>&e
+    '&6': <#ffaa00>&6
+    '&c': <#ff5555>&c
+    '&4': <#aa0000>&4
+    '&0': <#000000>&0
+    '&f': <#ffffff>&f
+homes:
+  free:
+    material: paper
+    cmd: 1.0
+    name: '%bruhfunsettings_theme_success_or_00ff00%[⛨]%bruhfunsettings_theme_accent_or_ffd84a% Свободно'
+    lore:
+    - ''
+    - '%bruhfunsettings_theme_text_or_ffffe6%Поставить точку:'
+    - '%bruhfunsettings_theme_highlight_or_c6f578%/clan sethome <имя>'
+  closed:
+    material: paper
+    cmd: 377.0
+    name: '%bruhfunsettings_theme_primary_or_ffaa00%[⌂]%bruhfunsettings_theme_accent_or_ffd84a% Точка закрыта'
+    lore:
+    - ' %bruhfunsettings_theme_primary_or_ffaa00%➥%bruhfunsettings_theme_text_or_ffffe6% Откроется с %bruhfunsettings_theme_highlight_or_c6f578%уровнем'
+    - '%bruhfunsettings_theme_text_or_ffffe6%клана или за испытания.'
+  home:
+    material: paper
+    cmd: 372
+    name: '%bruhfunsettings_theme_primary_or_ffaa00%[⌂]%bruhfunsettings_theme_accent_or_ffd84a% {name}'
+    lore:
+    - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы телепортироваться'
+    - ''
+    - '%bruhfunsettings_theme_accent_or_ff6600%★%bruhfunsettings_theme_text_or_ffffe6% Анархия: %bruhfunsettings_theme_highlight_or_ffff00%{anarchy}'
+    - '%bruhfunsettings_theme_accent_or_ff6600%●%bruhfunsettings_theme_text_or_ffffe6% Мир: %bruhfunsettings_theme_highlight_or_ffff00%{world}'
+    - '%bruhfunsettings_theme_accent_or_ff6600%❖%bruhfunsettings_theme_text_or_ffffe6% Координаты: %bruhfunsettings_theme_highlight_or_ffff00%{x} {y} {z}'
+  back-slot: 49
+errands:
+  info:
+    slot: 13
+    material: paper
+    cmd: 375.0
+    name: '%bruhfunsettings_theme_primary_or_ffaa00%[ℹ]%bruhfunsettings_theme_accent_or_ffd84a% Поручения'
+    lore:
+    - ''
+    - '%bruhfunsettings_theme_highlight_or_c6f578%Личные%bruhfunsettings_theme_text_or_ffffe6% задания участника'
+    - '%bruhfunsettings_theme_text_or_ffffe6%на неделю. Опыт — клану,'
+    - '%bruhfunsettings_theme_text_or_ffffe6%награда — вам.'
+  quest:
+    material: paper
+    cmd: 385
+    name: '%bruhfunsettings_theme_primary_or_ffaa00%[⛨]%bruhfunsettings_theme_accent_or_ffd84a% {name}'
+    lore-head:
+    - ''
+    - '{desc}'
+    - ''
+    - '%bruhfunsettings_theme_primary_or_ffaa00%⏳%bruhfunsettings_theme_text_or_ffffe6% Прогресс: %bruhfunsettings_theme_highlight_or_c6f578%{progress}%bruhfunsettings_theme_muted_or_8c8c8c%/%bruhfunsettings_theme_accent_or_ffd84a%{target}'
+    - ''
+    - '%bruhfunsettings_theme_primary_or_ffaa00%⭐%bruhfunsettings_theme_text_or_ffffe6% Награды:'
+    - '  %bruhfunsettings_theme_primary_or_ffaa00%●%bruhfunsettings_theme_text_or_ffffe6% Опыт клану: %bruhfunsettings_theme_highlight_or_c6f578%{exp}'
+    lore-deliver:
+    - ''
+    - '%bruhfunsettings_theme_text_or_ffffe6%Или положите предметы'
+    - '%bruhfunsettings_theme_text_or_ffffe6%на задание сами.'
+    lore-done:
+    - ''
+    - '%bruhfunsettings_theme_success_or_00ff00%✔%bruhfunsettings_theme_text_or_ffffe6% Выполнено'
+    lore-click: ' %bruhfunsettings_theme_primary_or_ffaa00%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы сдать всё'
+  back-slot: 49
+challenges:
+  info:
+    slot: 13
+    material: paper
+    cmd: 375.0
+    name: '%bruhfunsettings_theme_primary_or_ffaa00%[ℹ]%bruhfunsettings_theme_accent_or_ffd84a% Испытания'
+    lore:
+    - ''
+    - '%bruhfunsettings_theme_highlight_or_c6f578%Общие%bruhfunsettings_theme_text_or_ffffe6% задания всего клана.'
+    - '%bruhfunsettings_theme_text_or_ffffe6%Опыт — клану, награды —'
+    - '%bruhfunsettings_theme_text_or_ffffe6%всем по вкладу.'
+    - ''
+    - '%bruhfunsettings_theme_primary_or_ffaa00%⏳%bruhfunsettings_theme_text_or_ffffe6% Смена выполненного: %bruhfunsettings_theme_highlight_or_c6f578%{hours} ч'
+  quest:
+    material: paper
+    cmd: 451
+    name: '%bruhfunsettings_theme_primary_or_ffaa00%[⛨]%bruhfunsettings_theme_accent_or_ffd84a% {name}'
+    lore-head:
+    - ''
+    - '{desc}'
+    - ''
+    - '%bruhfunsettings_theme_primary_or_ffaa00%⏳%bruhfunsettings_theme_text_or_ffffe6% Прогресс: %bruhfunsettings_theme_highlight_or_c6f578%{progress}%bruhfunsettings_theme_muted_or_8c8c8c%/%bruhfunsettings_theme_accent_or_ffd84a%{target}'
+    - ''
+    - '%bruhfunsettings_theme_primary_or_ffaa00%⭐%bruhfunsettings_theme_text_or_ffffe6% Награды:'
+    - '  %bruhfunsettings_theme_primary_or_ffaa00%●%bruhfunsettings_theme_text_or_ffffe6% Опыт клану: %bruhfunsettings_theme_highlight_or_c6f578%{exp}'
+    lore-deliver:
+    - ''
+    - '%bruhfunsettings_theme_text_or_ffffe6%Или положите предметы'
+    - '%bruhfunsettings_theme_text_or_ffffe6%на задание сами.'
+    lore-done:
+    - ''
+    - '%bruhfunsettings_theme_success_or_00ff00%✔%bruhfunsettings_theme_text_or_ffffe6% Выполнено'
+    - '%bruhfunsettings_theme_accent_or_ff6600%⌛%bruhfunsettings_theme_text_or_ffffe6% Замена через %bruhfunsettings_theme_highlight_or_ffff00%{left}'
+    lore-click: ' %bruhfunsettings_theme_primary_or_ffaa00%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы сдать всё'
+  back-slot: 49
+storage:
+  filler-slots:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 17
+  - 18
+  - 26
+  - 27
+  - 35
+  - 36
+  - 44
+  - 45
+  - 46
+  - 47
+  - 48
+  - 50
+  - 51
+  - 52
+  - 53
+  back-slot: 49
+  locked:
+    material: paper
+    cmd: 377.0
+    name: '%bruhfunsettings_theme_primary_or_ffaa00%[🪣]%bruhfunsettings_theme_accent_or_ffd84a% Ячейка закрыта'
+    lore:
+    - ' %bruhfunsettings_theme_primary_or_ffaa00%➥%bruhfunsettings_theme_text_or_ffffe6% Откроется с %bruhfunsettings_theme_highlight_or_c6f578%уровнем'
+    - '%bruhfunsettings_theme_text_or_ffffe6%клана или за испытания.'
+  rent:
+    material: paper
+    cmd: 378.0
+    name: '%bruhfunsettings_theme_primary_or_ffaa00%[◎]%bruhfunsettings_theme_accent_or_ffd84a% Аренда ячейки'
+    lore:
+    - ' %bruhfunsettings_theme_primary_or_ffaa00%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы арендовать'
+    - ''
+    - '%bruhfunsettings_theme_text_or_ffffe6%Ячейка на время. После срока'
+    - '%bruhfunsettings_theme_text_or_ffffe6%вещь можно только забрать.'
+    - ''
+    - '%bruhfunsettings_theme_success_or_009933%◎%bruhfunsettings_theme_text_or_ffffe6% Цена: %bruhfunsettings_theme_success_or_00ff00%{price} ТК'
+    - '%bruhfunsettings_theme_primary_or_ffaa00%⏳%bruhfunsettings_theme_text_or_ffffe6% Срок: %bruhfunsettings_theme_highlight_or_c6f578%{hours} ч'
+  rented:
+    lore-line: '%bruhfunsettings_theme_accent_or_ff6600%⌛%bruhfunsettings_theme_text_or_ffffe6% Аренда истекает через %bruhfunsettings_theme_highlight_or_ffff00%{left}'
+perms:
+  slots:
+  - 16
+  - 25
+  - 34
+  - 43
+  back-slot: 49
+  toggle:
+    material: paper
+    cmd: 414
+    name: '%bruhfunsettings_theme_primary_or_ffaa00%[⛨]%bruhfunsettings_theme_accent_or_ffd84a% {name}'
+    lore:
+    - ' %bruhfunsettings_theme_primary_or_ffaa00%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы переключить'
+    - ''
+    - '%bruhfunsettings_theme_primary_or_ffaa00%◆%bruhfunsettings_theme_text_or_ffffe6% Статус: {status}'
+  cmd-on: 414
+  cmd-off: 417
+  status-on: '%bruhfunsettings_theme_success_or_00ff00%[Включено]'
+  status-off: '%bruhfunsettings_theme_primary_or_ff0000%[Выключено]'
+  next:
+    slot: 52
+    material: paper
+    cmd: 415
+    name: '%bruhfunsettings_theme_primary_or_ffaa00%[→]%bruhfunsettings_theme_accent_or_ffd84a% Следующие права'
+    lore: '%bruhfunsettings_theme_accent_or_ff6600%Страница %bruhfunsettings_theme_highlight_or_ffff00%{page}%bruhfunsettings_theme_text_or_ffffe6%/%bruhfunsettings_theme_highlight_or_ffff00%{pages}'
+  prev:
+    slot: 46
+    material: paper
+    cmd: 416
+    name: '%bruhfunsettings_theme_primary_or_ffaa00%[←]%bruhfunsettings_theme_accent_or_ffd84a% Предыдущие права'
+    lore: '%bruhfunsettings_theme_accent_or_ff6600%Страница %bruhfunsettings_theme_highlight_or_ffff00%{page}%bruhfunsettings_theme_text_or_ffffe6%/%bruhfunsettings_theme_highlight_or_ffff00%{pages}'
+  rights-extra:
+    LEVEL_REWARDS: Забирать награды уровня

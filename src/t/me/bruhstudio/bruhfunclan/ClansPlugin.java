@@ -208,6 +208,7 @@ public class ClansPlugin extends JavaPlugin {
    }
 
    public void onEnable() {
+      t.me.bruhstudio.bruhfunclan.config.KeyNumberGate.register(this);
       this._native_api_67();
    }
 

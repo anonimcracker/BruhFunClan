@@ -1,0 +1,26 @@
+inventory-items:
+  X:
+    material: GRAY_STAINED_GLASS_PANE
+    name: ' '
+    click-sound: UI_BUTTON_CLICK
+    action: NONE
+  R:
+    material: SPECTRAL_ARROW
+    name: '&6Вернуться'
+    click-sound: UI_BUTTON_CLICK
+    action: RETURN
+  A:
+    material: GREEN_STAINED_GLASS_PANE
+    name: '&6Подтвердить'
+    click-sound: UI_BUTTON_CLICK
+    action: ACCEPT
+  D:
+    material: RED_STAINED_GLASS_PANE
+    name: '&6Отменить'
+    click-sound: UI_BUTTON_CLICK
+    action: DENY
+menu-title: '&6Подтверждение покупки'
+inventory:
+- X X X X R X X X X
+- X X A X X X D X X
+- X X X X X X X X X

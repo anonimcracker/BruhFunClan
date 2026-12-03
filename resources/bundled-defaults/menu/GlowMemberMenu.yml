@@ -1,0 +1,160 @@
+inventory-items:
+  X:
+    material: AIR
+    click-sound: UI_BUTTON_CLICK
+    action: NONE
+  T:
+    material: AIR
+    click-sound: UI_BUTTON_CLICK
+    action: TOGGLE_STATE
+  H:
+    material: AIR
+    click-sound: UI_BUTTON_CLICK
+    action: PLAYER_HEAD
+    name: '%bruhfunsettings_theme_accent_or_ff6600%%player_name%'
+    lore:
+    - ''
+    - '%bruhfunsettings_theme_text_or_ffffe6%Цвет игрока'
+  D:
+    material: LEATHER_CHESTPLATE
+    name: '%bruhfunsettings_theme_danger_or_ff0000%[⛨]%bruhfunsettings_theme_accent_or_ff6600%
+      Сбросить цвет'
+    lore:
+    - ''
+    - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%,
+      чтобы вернуть'
+    - '%bruhfunsettings_theme_text_or_ffffe6%цвет по умолчанию'
+    armor-color:
+      r: 160
+      g: 101
+      b: 64
+    click-sound: UI_BUTTON_CLICK
+    action: DROP_COLOR
+    flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_DYE
+  R:
+    material: PAPER
+    cmd: 371
+    name: '%bruhfunsettings_theme_danger_or_ff0000%[⟲]%bruhfunsettings_theme_accent_or_ff6600%
+      Вернуться...'
+    click-sound: UI_BUTTON_CLICK
+    action: RETURN
+  B:
+    material: AIR
+    action: BACK
+  N:
+    material: AIR
+    action: NEXT
+pages:
+  next:
+    exist:
+      material: AIR
+    not-exist:
+      material: AIR
+  previous:
+    exist:
+      material: AIR
+    not-exist:
+      material: AIR
+colors:
+  '0':
+    r: 255
+    g: 0
+    b: 0
+  '1':
+    r: 255
+    g: 102
+    b: 0
+  '2':
+    r: 235
+    g: 255
+    b: 0
+  '3':
+    r: 153
+    g: 255
+    b: 0
+  '4':
+    r: 0
+    g: 255
+    b: 0
+  '5':
+    r: 0
+    g: 255
+    b: 255
+  '6':
+    r: 0
+    g: 153
+    b: 255
+  '7':
+    r: 0
+    g: 0
+    b: 255
+  '8':
+    r: 102
+    g: 0
+    b: 255
+  '9':
+    r: 204
+    g: 0
+    b: 255
+  '10':
+    r: 255
+    g: 255
+    b: 255
+  '11':
+    r: 179
+    g: 179
+    b: 179
+  '12':
+    r: 77
+    g: 77
+    b: 77
+  '13':
+    r: 0
+    g: 0
+    b: 0
+menu-title: '%bruhfunsettings_theme_accent_or_ffff55%Выбор цвета для %bruhfunsettings_theme_primary_or_ffaa00%%player_name%'
+inventory:
+- X X X X X X X X X
+- X X T X D X H X X
+- X O O O O O O O X
+- X O O O O O O O X
+- X X X X X X X X X
+- X X X X R X X X X
+glow-switcher:
+  enabled:
+    material: LIME_DYE
+    name: '%bruhfunsettings_theme_success_or_00ff00%[✔]%bruhfunsettings_theme_accent_or_ff6600%
+      Окраска брони: %bruhfunsettings_theme_success_or_00ff00%включена'
+    lore:
+    - ''
+    - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%,
+      чтобы выключить'
+  disabled:
+    material: RED_DYE
+    name: '%bruhfunsettings_theme_danger_or_ff0000%[✘]%bruhfunsettings_theme_accent_or_ff6600%
+      Окраска брони: %bruhfunsettings_theme_danger_or_ff0000%выключена'
+    lore:
+    - ''
+    - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%,
+      чтобы включить'
+color-icon-name:
+  base: '%bruhfunsettings_theme_danger_or_ff0000%[⛨]%bruhfunsettings_theme_accent_or_ff6600%
+    Выбрать цвет'
+  selected: '%bruhfunsettings_theme_success_or_00ff00%[⛨]%bruhfunsettings_theme_accent_or_ff6600%
+    Ваш цвет'
+color-icon-lore:
+  base:
+  - ''
+  - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%,
+    чтобы выбрать'
+  selected:
+  - ''
+  - '%bruhfunsettings_theme_success_or_00ff00%✔%bruhfunsettings_theme_text_or_ffffe6%
+    Выбрано'
+player-item:
+  name: '%bruhfunsettings_theme_accent_or_ffff55%Игрок%bruhfunsettings_theme_text_or_ffffff%:
+    %bruhfunsettings_theme_primary_or_ffaa00%%player_name%'
+  lore:
+  - ''

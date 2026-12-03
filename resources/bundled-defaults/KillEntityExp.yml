@@ -1,0 +1,188 @@
+blacklist-worlds:
+- ExampleWorld
+- TwoExample
+entities:
+  ELDER_GUARDIAN:
+    kill-exp: 15
+  WITHER_SKELETON:
+    kill-exp: 15
+  STRAY:
+    kill-exp: 15
+  HUSK:
+    kill-exp: 15
+  ZOMBIE_VILLAGER:
+    kill-exp: 15
+  SKELETON_HORSE:
+    kill-exp: 15
+  ZOMBIE_HORSE:
+    kill-exp: 15
+  ARMOR_STAND:
+    kill-exp: 15
+  DONKEY:
+    kill-exp: 15
+  MULE:
+    kill-exp: 15
+  EVOKER:
+    kill-exp: 15
+  VEX:
+    kill-exp: 15
+  VINDICATOR:
+    kill-exp: 15
+  ILLUSIONER:
+    kill-exp: 15
+  CREEPER:
+    kill-exp: 15
+  SKELETON:
+    kill-exp: 15
+  SPIDER:
+    kill-exp: 15
+  GIANT:
+    kill-exp: 15
+  ZOMBIE:
+    kill-exp: 15
+  SLIME:
+    kill-exp: 15
+  GHAST:
+    kill-exp: 15
+  ZOMBIFIED_PIGLIN:
+    kill-exp: 15
+  ENDERMAN:
+    kill-exp: 15
+  CAVE_SPIDER:
+    kill-exp: 15
+  SILVERFISH:
+    kill-exp: 15
+  BLAZE:
+    kill-exp: 15
+  MAGMA_CUBE:
+    kill-exp: 15
+  ENDER_DRAGON:
+    kill-exp: 15
+  WITHER:
+    kill-exp: 15
+  BAT:
+    kill-exp: 15
+  WITCH:
+    kill-exp: 15
+  ENDERMITE:
+    kill-exp: 15
+  GUARDIAN:
+    kill-exp: 15
+  SHULKER:
+    kill-exp: 15
+  PIG:
+    kill-exp: 15
+  SHEEP:
+    kill-exp: 15
+  COW:
+    kill-exp: 15
+  CHICKEN:
+    kill-exp: 15
+  SQUID:
+    kill-exp: 15
+  WOLF:
+    kill-exp: 15
+  OCELOT:
+    kill-exp: 15
+  IRON_GOLEM:
+    kill-exp: 15
+  HORSE:
+    kill-exp: 15
+  RABBIT:
+    kill-exp: 15
+  POLAR_BEAR:
+    kill-exp: 15
+  LLAMA:
+    kill-exp: 15
+  PARROT:
+    kill-exp: 15
+  VILLAGER:
+    kill-exp: 15
+  TURTLE:
+    kill-exp: 15
+  PHANTOM:
+    kill-exp: 15
+  COD:
+    kill-exp: 15
+  SALMON:
+    kill-exp: 15
+  PUFFERFISH:
+    kill-exp: 15
+  TROPICAL_FISH:
+    kill-exp: 15
+  DROWNED:
+    kill-exp: 15
+  DOLPHIN:
+    kill-exp: 15
+  CAT:
+    kill-exp: 15
+  PANDA:
+    kill-exp: 15
+  PILLAGER:
+    kill-exp: 15
+  RAVAGER:
+    kill-exp: 15
+  TRADER_LLAMA:
+    kill-exp: 15
+  WANDERING_TRADER:
+    kill-exp: 15
+  FOX:
+    kill-exp: 15
+  BEE:
+    kill-exp: 15
+  HOGLIN:
+    kill-exp: 15
+  PIGLIN:
+    kill-exp: 15
+  STRIDER:
+    kill-exp: 15
+  ZOGLIN:
+    kill-exp: 15
+  PIGLIN_BRUTE:
+    kill-exp: 15
+  PLAYER:
+    kill-exp: 15
+  MOOSHROOM:
+    kill-exp: 15
+  SNOW_GOLEM:
+    kill-exp: 15
+  AXOLOTL:
+    kill-exp: 15
+  GLOW_SQUID:
+    kill-exp: 15
+  GOAT:
+    kill-exp: 15
+  ALLAY:
+    kill-exp: 15
+  FROG:
+    kill-exp: 15
+  TADPOLE:
+    kill-exp: 15
+  WARDEN:
+    kill-exp: 15
+  CAMEL:
+    kill-exp: 15
+  SNIFFER:
+    kill-exp: 15
+  BREEZE:
+    kill-exp: 15
+  ARMADILLO:
+    kill-exp: 15
+  BOGGED:
+    kill-exp: 15
+  CREAKING:
+    kill-exp: 15
+  CAMEL_HUSK:
+    kill-exp: 15
+  COPPER_GOLEM:
+    kill-exp: 15
+  HAPPY_GHAST:
+    kill-exp: 15
+  MANNEQUIN:
+    kill-exp: 15
+  NAUTILUS:
+    kill-exp: 15
+  PARCHED:
+    kill-exp: 15
+  ZOMBIE_NAUTILUS:
+    kill-exp: 15

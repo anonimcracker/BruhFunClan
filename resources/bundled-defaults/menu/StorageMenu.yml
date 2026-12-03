@@ -1,0 +1,25 @@
+inventory-items:
+  X:
+    material: RED_STAINED_GLASS_PANE
+    name: ' '
+    click-sound: UI_BUTTON_CLICK
+    action: NONE
+  R:
+    material: TIPPED_ARROW
+    name: Вернуться
+    click-sound: UI_BUTTON_CLICK
+    action: RETURN
+menu-title: 'Клан: хранилище'
+block-slot-item:
+  material: RED_DYE
+  name: '&cСлот заблокирован'
+inventory:
+- X X X X X X X X X
+- X O O O O O O O X
+- X O O O O O O O X
+- X O O O O O O O X
+- X O O O O O O O X
+- X X X X R X X X X
+banned-material-name-patterns:
+- SHULKER_BOX
+- BUNDLE

@@ -1,0 +1,80 @@
+inventory-items:
+  X:
+    material: RED_STAINED_GLASS_PANE
+    name: ' '
+    click-sound: UI_BUTTON_CLICK
+    action: NONE
+  R:
+    material: SPECTRAL_ARROW
+    name: '&6Вернуться'
+    click-sound: UI_BUTTON_CLICK
+    action: RETURN
+  N:
+    material: AIR
+    action: NEXT
+  B:
+    material: AIR
+    action: BACK
+pages:
+  next:
+    exist:
+      material: ARROW
+      name: '&6Следующая страница'
+      click-sound: UI_BUTTON_CLICK
+    not-exist:
+      material: RED_STAINED_GLASS_PANE
+      name: ' '
+      click-sound: UI_BUTTON_CLICK
+  previous:
+    exist:
+      material: ARROW
+      name: '&6Предыдущая страницы'
+      click-sound: UI_BUTTON_CLICK
+    not-exist:
+      material: RED_STAINED_GLASS_PANE
+      name: ' '
+      click-sound: UI_BUTTON_CLICK
+permission-name:
+  CHECK_BALANCE: '&7Просматривать баланс'
+  WITHDRAW_MONEY: '&7Снимать деньги'
+  DEPOSIT_MONEY: '&7Вкладывать деньги'
+  INVITE_MEMBERS: '&7Приглашать участников'
+  KICK_MEMBERS: '&7Кикать участников'
+  TOGGLE_PVP_MODE: '&7Переключать режим пвп'
+  CHANGE_CLAN_NAME: '&7Менять название клана'
+  ADD_HOME_POINT: '&7Добавлять сетхом базы'
+  REMOVE_HOME_POINT: '&7Удалять сетхом базы'
+  USE_INVENTORY: '&7Пользоваться хранилищем'
+  TOGGLE_MEMBER_PERMISSION: '&7Менять права участников'
+  CHANGE_PREFIX: '&7Менять префикс участникам'
+  CLAN_CHAT_MESSAGE: '&7Писать в клановый чат'
+  CLAN_CHAT_VIEW: '&7Видеть клановый чат'
+permission-state:
+  'yes': '&aДа'
+  'no': '&cНет'
+permission-state-selected:
+  'yes': '&f[&aДа&f]'
+  'no': '&f[&cНет&f]'
+permission-line:
+  base: '&7➜ %permission_name%: %permission_state%'
+  selected: '&a➜ &n%permission_name%&f: %permission_state%'
+home-line-name: '&7➜ телепорт на дом %home_name%: %permission_state%'
+home-line-name-selected: '&a➜ &nтелепорт на дом %home_name%&f: %permission_state%'
+member-item:
+  name: '&7[%player_prefix%&7]&f %player_name%'
+  lore:
+  - '&7&m                              '
+  - '&fПКМ &7- Листать вниз'
+  - '&fЛКМ &7- менять значения'
+  - '&fЛКМ+Shift &7- Изменять все права'
+  - '&7&m                              '
+  lore-owner:
+  - '&cЛидер клана имеет полный'
+  - '&cдоступ!'
+menu-title: 'Клан: %clan_name%'
+inventory:
+- X X X X R X X X X
+- X O O O O O O O X
+- B O O O O O O O N
+- X O O O O O O O X
+- X X X X X X X X X

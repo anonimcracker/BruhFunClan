@@ -1,0 +1,44 @@
+inventory-items:
+  X:
+    material: AIR
+    click-sound: UI_BUTTON_CLICK
+    action: NONE
+  R:
+    material: PAPER
+    cmd: 371
+    name: '%bruhfunsettings_theme_danger_or_ff0000%[⟲]%bruhfunsettings_theme_accent_or_ff6600%
+      Вернуться...'
+    click-sound: UI_BUTTON_CLICK
+    action: RETURN
+  B:
+    material: AIR
+    action: BACK
+  N:
+    material: AIR
+    action: NEXT
+pages:
+  next:
+    exist:
+      material: AIR
+    not-exist:
+      material: AIR
+  previous:
+    exist:
+      material: AIR
+    not-exist:
+      material: AIR
+menu-title: '%bruhfunsettings_theme_primary_or_ffaa00%Выберите участника'
+inventory:
+- X X X X X X X X X
+- X X X X X X X X X
+- X X O O O O O X X
+- X X O O O O O X X
+- X X X X X X X X X
+- X X X X R X X X X
+player-item:
+  name: '%bruhfunsettings_theme_danger_or_ff0000%[⛨]%bruhfunsettings_theme_accent_or_ff6600%
+    %player_name%'
+  lore:
+  - ''
+  - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%,
+    чтобы выбрать цвет'

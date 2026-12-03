@@ -1,0 +1,3508 @@
+blacklist-worlds:
+- ExampleWorld
+- TwoExample
+blocks:
+  AIR:
+    exp-on-place: 5
+    exp-on-break: 5
+  STONE:
+    exp-on-place: 5
+    exp-on-break: 5
+  GRANITE:
+    exp-on-place: 5
+    exp-on-break: 5
+  POLISHED_GRANITE:
+    exp-on-place: 5
+    exp-on-break: 5
+  DIORITE:
+    exp-on-place: 5
+    exp-on-break: 5
+  POLISHED_DIORITE:
+    exp-on-place: 5
+    exp-on-break: 5
+  ANDESITE:
+    exp-on-place: 5
+    exp-on-break: 5
+  POLISHED_ANDESITE:
+    exp-on-place: 5
+    exp-on-break: 5
+  GRASS_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  DIRT:
+    exp-on-place: 5
+    exp-on-break: 5
+  COARSE_DIRT:
+    exp-on-place: 5
+    exp-on-break: 5
+  PODZOL:
+    exp-on-place: 5
+    exp-on-break: 5
+  CRIMSON_NYLIUM:
+    exp-on-place: 5
+    exp-on-break: 5
+  WARPED_NYLIUM:
+    exp-on-place: 5
+    exp-on-break: 5
+  COBBLESTONE:
+    exp-on-place: 5
+    exp-on-break: 5
+  OAK_PLANKS:
+    exp-on-place: 5
+    exp-on-break: 5
+  SPRUCE_PLANKS:
+    exp-on-place: 5
+    exp-on-break: 5
+  BIRCH_PLANKS:
+    exp-on-place: 5
+    exp-on-break: 5
+  JUNGLE_PLANKS:
+    exp-on-place: 5
+    exp-on-break: 5
+  ACACIA_PLANKS:
+    exp-on-place: 5
+    exp-on-break: 5
+  DARK_OAK_PLANKS:
+    exp-on-place: 5
+    exp-on-break: 5
+  CRIMSON_PLANKS:
+    exp-on-place: 5
+    exp-on-break: 5
+  WARPED_PLANKS:
+    exp-on-place: 5
+    exp-on-break: 5
+  OAK_SAPLING:
+    exp-on-place: 5
+    exp-on-break: 5
+  SPRUCE_SAPLING:
+    exp-on-place: 5
+    exp-on-break: 5
+  BIRCH_SAPLING:
+    exp-on-place: 5
+    exp-on-break: 5
+  JUNGLE_SAPLING:
+    exp-on-place: 5
+    exp-on-break: 5
+  ACACIA_SAPLING:
+    exp-on-place: 5
+    exp-on-break: 5
+  DARK_OAK_SAPLING:
+    exp-on-place: 5
+    exp-on-break: 5
+  BEDROCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  SAND:
+    exp-on-place: 5
+    exp-on-break: 5
+  RED_SAND:
+    exp-on-place: 5
+    exp-on-break: 5
+  GRAVEL:
+    exp-on-place: 5
+    exp-on-break: 5
+  GOLD_ORE:
+    exp-on-place: 5
+    exp-on-break: 5
+  IRON_ORE:
+    exp-on-place: 5
+    exp-on-break: 5
+  COAL_ORE:
+    exp-on-place: 5
+    exp-on-break: 5
+  NETHER_GOLD_ORE:
+    exp-on-place: 5
+    exp-on-break: 5
+  OAK_LOG:
+    exp-on-place: 5
+    exp-on-break: 5
+  SPRUCE_LOG:
+    exp-on-place: 5
+    exp-on-break: 5
+  BIRCH_LOG:
+    exp-on-place: 5
+    exp-on-break: 5
+  JUNGLE_LOG:
+    exp-on-place: 5
+    exp-on-break: 5
+  ACACIA_LOG:
+    exp-on-place: 5
+    exp-on-break: 5
+  DARK_OAK_LOG:
+    exp-on-place: 5
+    exp-on-break: 5
+  CRIMSON_STEM:
+    exp-on-place: 5
+    exp-on-break: 5
+  WARPED_STEM:
+    exp-on-place: 5
+    exp-on-break: 5
+  STRIPPED_OAK_LOG:
+    exp-on-place: 5
+    exp-on-break: 5
+  STRIPPED_SPRUCE_LOG:
+    exp-on-place: 5
+    exp-on-break: 5
+  STRIPPED_BIRCH_LOG:
+    exp-on-place: 5
+    exp-on-break: 5
+  STRIPPED_JUNGLE_LOG:
+    exp-on-place: 5
+    exp-on-break: 5
+  STRIPPED_ACACIA_LOG:
+    exp-on-place: 5
+    exp-on-break: 5
+  STRIPPED_DARK_OAK_LOG:
+    exp-on-place: 5
+    exp-on-break: 5
+  STRIPPED_CRIMSON_STEM:
+    exp-on-place: 5
+    exp-on-break: 5
+  STRIPPED_WARPED_STEM:
+    exp-on-place: 5
+    exp-on-break: 5
+  STRIPPED_OAK_WOOD:
+    exp-on-place: 5
+    exp-on-break: 5
+  STRIPPED_SPRUCE_WOOD:
+    exp-on-place: 5
+    exp-on-break: 5
+  STRIPPED_BIRCH_WOOD:
+    exp-on-place: 5
+    exp-on-break: 5
+  STRIPPED_JUNGLE_WOOD:
+    exp-on-place: 5
+    exp-on-break: 5
+  STRIPPED_ACACIA_WOOD:
+    exp-on-place: 5
+    exp-on-break: 5
+  STRIPPED_DARK_OAK_WOOD:
+    exp-on-place: 5
+    exp-on-break: 5
+  STRIPPED_CRIMSON_HYPHAE:
+    exp-on-place: 5
+    exp-on-break: 5
+  STRIPPED_WARPED_HYPHAE:
+    exp-on-place: 5
+    exp-on-break: 5
+  OAK_WOOD:
+    exp-on-place: 5
+    exp-on-break: 5
+  SPRUCE_WOOD:
+    exp-on-place: 5
+    exp-on-break: 5
+  BIRCH_WOOD:
+    exp-on-place: 5
+    exp-on-break: 5
+  JUNGLE_WOOD:
+    exp-on-place: 5
+    exp-on-break: 5
+  ACACIA_WOOD:
+    exp-on-place: 5
+    exp-on-break: 5
+  DARK_OAK_WOOD:
+    exp-on-place: 5
+    exp-on-break: 5
+  CRIMSON_HYPHAE:
+    exp-on-place: 5
+    exp-on-break: 5
+  WARPED_HYPHAE:
+    exp-on-place: 5
+    exp-on-break: 5
+  OAK_LEAVES:
+    exp-on-place: 5
+    exp-on-break: 5
+  SPRUCE_LEAVES:
+    exp-on-place: 5
+    exp-on-break: 5
+  BIRCH_LEAVES:
+    exp-on-place: 5
+    exp-on-break: 5
+  JUNGLE_LEAVES:
+    exp-on-place: 5
+    exp-on-break: 5
+  ACACIA_LEAVES:
+    exp-on-place: 5
+    exp-on-break: 5
+  DARK_OAK_LEAVES:
+    exp-on-place: 5
+    exp-on-break: 5
+  SPONGE:
+    exp-on-place: 5
+    exp-on-break: 5
+  WET_SPONGE:
+    exp-on-place: 5
+    exp-on-break: 5
+  GLASS:
+    exp-on-place: 5
+    exp-on-break: 5
+  LAPIS_ORE:
+    exp-on-place: 5
+    exp-on-break: 5
+  LAPIS_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  DISPENSER:
+    exp-on-place: 5
+    exp-on-break: 5
+  SANDSTONE:
+    exp-on-place: 5
+    exp-on-break: 5
+  CHISELED_SANDSTONE:
+    exp-on-place: 5
+    exp-on-break: 5
+  CUT_SANDSTONE:
+    exp-on-place: 5
+    exp-on-break: 5
+  NOTE_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  POWERED_RAIL:
+    exp-on-place: 5
+    exp-on-break: 5
+  DETECTOR_RAIL:
+    exp-on-place: 5
+    exp-on-break: 5
+  STICKY_PISTON:
+    exp-on-place: 5
+    exp-on-break: 5
+  COBWEB:
+    exp-on-place: 5
+    exp-on-break: 5
+  GRASS:
+    exp-on-place: 5
+    exp-on-break: 5
+  FERN:
+    exp-on-place: 5
+    exp-on-break: 5
+  DEAD_BUSH:
+    exp-on-place: 5
+    exp-on-break: 5
+  SEAGRASS:
+    exp-on-place: 5
+    exp-on-break: 5
+  SEA_PICKLE:
+    exp-on-place: 5
+    exp-on-break: 5
+  PISTON:
+    exp-on-place: 5
+    exp-on-break: 5
+  WHITE_WOOL:
+    exp-on-place: 5
+    exp-on-break: 5
+  ORANGE_WOOL:
+    exp-on-place: 5
+    exp-on-break: 5
+  MAGENTA_WOOL:
+    exp-on-place: 5
+    exp-on-break: 5
+  LIGHT_BLUE_WOOL:
+    exp-on-place: 5
+    exp-on-break: 5
+  YELLOW_WOOL:
+    exp-on-place: 5
+    exp-on-break: 5
+  LIME_WOOL:
+    exp-on-place: 5
+    exp-on-break: 5
+  PINK_WOOL:
+    exp-on-place: 5
+    exp-on-break: 5
+  GRAY_WOOL:
+    exp-on-place: 5
+    exp-on-break: 5
+  LIGHT_GRAY_WOOL:
+    exp-on-place: 5
+    exp-on-break: 5
+  CYAN_WOOL:
+    exp-on-place: 5
+    exp-on-break: 5
+  PURPLE_WOOL:
+    exp-on-place: 5
+    exp-on-break: 5
+  BLUE_WOOL:
+    exp-on-place: 5
+    exp-on-break: 5
+  BROWN_WOOL:
+    exp-on-place: 5
+    exp-on-break: 5
+  GREEN_WOOL:
+    exp-on-place: 5
+    exp-on-break: 5
+  RED_WOOL:
+    exp-on-place: 5
+    exp-on-break: 5
+  BLACK_WOOL:
+    exp-on-place: 5
+    exp-on-break: 5
+  DANDELION:
+    exp-on-place: 5
+    exp-on-break: 5
+  POPPY:
+    exp-on-place: 5
+    exp-on-break: 5
+  BLUE_ORCHID:
+    exp-on-place: 5
+    exp-on-break: 5
+  ALLIUM:
+    exp-on-place: 5
+    exp-on-break: 5
+  AZURE_BLUET:
+    exp-on-place: 5
+    exp-on-break: 5
+  RED_TULIP:
+    exp-on-place: 5
+    exp-on-break: 5
+  ORANGE_TULIP:
+    exp-on-place: 5
+    exp-on-break: 5
+  WHITE_TULIP:
+    exp-on-place: 5
+    exp-on-break: 5
+  PINK_TULIP:
+    exp-on-place: 5
+    exp-on-break: 5
+  OXEYE_DAISY:
+    exp-on-place: 5
+    exp-on-break: 5
+  CORNFLOWER:
+    exp-on-place: 5
+    exp-on-break: 5
+  LILY_OF_THE_VALLEY:
+    exp-on-place: 5
+    exp-on-break: 5
+  WITHER_ROSE:
+    exp-on-place: 5
+    exp-on-break: 5
+  BROWN_MUSHROOM:
+    exp-on-place: 5
+    exp-on-break: 5
+  RED_MUSHROOM:
+    exp-on-place: 5
+    exp-on-break: 5
+  CRIMSON_FUNGUS:
+    exp-on-place: 5
+    exp-on-break: 5
+  WARPED_FUNGUS:
+    exp-on-place: 5
+    exp-on-break: 5
+  CRIMSON_ROOTS:
+    exp-on-place: 5
+    exp-on-break: 5
+  WARPED_ROOTS:
+    exp-on-place: 5
+    exp-on-break: 5
+  NETHER_SPROUTS:
+    exp-on-place: 5
+    exp-on-break: 5
+  WEEPING_VINES:
+    exp-on-place: 5
+    exp-on-break: 5
+  TWISTING_VINES:
+    exp-on-place: 5
+    exp-on-break: 5
+  SUGAR_CANE:
+    exp-on-place: 5
+    exp-on-break: 5
+  KELP:
+    exp-on-place: 5
+    exp-on-break: 5
+  BAMBOO:
+    exp-on-place: 5
+    exp-on-break: 5
+  GOLD_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  IRON_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  OAK_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  SPRUCE_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  BIRCH_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  JUNGLE_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  ACACIA_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  DARK_OAK_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  CRIMSON_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  WARPED_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  STONE_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  SMOOTH_STONE_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  SANDSTONE_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  CUT_SANDSTONE_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  PETRIFIED_OAK_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  COBBLESTONE_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  BRICK_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  STONE_BRICK_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  NETHER_BRICK_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  QUARTZ_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  RED_SANDSTONE_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  CUT_RED_SANDSTONE_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  PURPUR_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  PRISMARINE_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  PRISMARINE_BRICK_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  DARK_PRISMARINE_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  SMOOTH_QUARTZ:
+    exp-on-place: 5
+    exp-on-break: 5
+  SMOOTH_RED_SANDSTONE:
+    exp-on-place: 5
+    exp-on-break: 5
+  SMOOTH_SANDSTONE:
+    exp-on-place: 5
+    exp-on-break: 5
+  SMOOTH_STONE:
+    exp-on-place: 5
+    exp-on-break: 5
+  BRICKS:
+    exp-on-place: 5
+    exp-on-break: 5
+  TNT:
+    exp-on-place: 5
+    exp-on-break: 5
+  BOOKSHELF:
+    exp-on-place: 5
+    exp-on-break: 5
+  MOSSY_COBBLESTONE:
+    exp-on-place: 5
+    exp-on-break: 5
+  OBSIDIAN:
+    exp-on-place: 5
+    exp-on-break: 5
+  TORCH:
+    exp-on-place: 5
+    exp-on-break: 5
+  END_ROD:
+    exp-on-place: 5
+    exp-on-break: 5
+  CHORUS_PLANT:
+    exp-on-place: 5
+    exp-on-break: 5
+  CHORUS_FLOWER:
+    exp-on-place: 5
+    exp-on-break: 5
+  PURPUR_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  PURPUR_PILLAR:
+    exp-on-place: 5
+    exp-on-break: 5
+  PURPUR_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  SPAWNER:
+    exp-on-place: 5
+    exp-on-break: 5
+  OAK_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  CHEST:
+    exp-on-place: 5
+    exp-on-break: 5
+  DIAMOND_ORE:
+    exp-on-place: 5
+    exp-on-break: 5
+  DIAMOND_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  CRAFTING_TABLE:
+    exp-on-place: 5
+    exp-on-break: 5
+  FARMLAND:
+    exp-on-place: 5
+    exp-on-break: 5
+  FURNACE:
+    exp-on-place: 5
+    exp-on-break: 5
+  LADDER:
+    exp-on-place: 5
+    exp-on-break: 5
+  RAIL:
+    exp-on-place: 5
+    exp-on-break: 5
+  COBBLESTONE_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  LEVER:
+    exp-on-place: 5
+    exp-on-break: 5
+  STONE_PRESSURE_PLATE:
+    exp-on-place: 5
+    exp-on-break: 5
+  OAK_PRESSURE_PLATE:
+    exp-on-place: 5
+    exp-on-break: 5
+  SPRUCE_PRESSURE_PLATE:
+    exp-on-place: 5
+    exp-on-break: 5
+  BIRCH_PRESSURE_PLATE:
+    exp-on-place: 5
+    exp-on-break: 5
+  JUNGLE_PRESSURE_PLATE:
+    exp-on-place: 5
+    exp-on-break: 5
+  ACACIA_PRESSURE_PLATE:
+    exp-on-place: 5
+    exp-on-break: 5
+  DARK_OAK_PRESSURE_PLATE:
+    exp-on-place: 5
+    exp-on-break: 5
+  CRIMSON_PRESSURE_PLATE:
+    exp-on-place: 5
+    exp-on-break: 5
+  WARPED_PRESSURE_PLATE:
+    exp-on-place: 5
+    exp-on-break: 5
+  POLISHED_BLACKSTONE_PRESSURE_PLATE:
+    exp-on-place: 5
+    exp-on-break: 5
+  REDSTONE_ORE:
+    exp-on-place: 5
+    exp-on-break: 5
+  REDSTONE_TORCH:
+    exp-on-place: 5
+    exp-on-break: 5
+  SNOW:
+    exp-on-place: 5
+    exp-on-break: 5
+  ICE:
+    exp-on-place: 5
+    exp-on-break: 5
+  SNOW_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  CACTUS:
+    exp-on-place: 5
+    exp-on-break: 5
+  CLAY:
+    exp-on-place: 5
+    exp-on-break: 5
+  JUKEBOX:
+    exp-on-place: 5
+    exp-on-break: 5
+  OAK_FENCE:
+    exp-on-place: 5
+    exp-on-break: 5
+  SPRUCE_FENCE:
+    exp-on-place: 5
+    exp-on-break: 5
+  BIRCH_FENCE:
+    exp-on-place: 5
+    exp-on-break: 5
+  JUNGLE_FENCE:
+    exp-on-place: 5
+    exp-on-break: 5
+  ACACIA_FENCE:
+    exp-on-place: 5
+    exp-on-break: 5
+  DARK_OAK_FENCE:
+    exp-on-place: 5
+    exp-on-break: 5
+  CRIMSON_FENCE:
+    exp-on-place: 5
+    exp-on-break: 5
+  WARPED_FENCE:
+    exp-on-place: 5
+    exp-on-break: 5
+  PUMPKIN:
+    exp-on-place: 5
+    exp-on-break: 5
+  CARVED_PUMPKIN:
+    exp-on-place: 5
+    exp-on-break: 5
+  NETHERRACK:
+    exp-on-place: 5
+    exp-on-break: 5
+  SOUL_SAND:
+    exp-on-place: 5
+    exp-on-break: 5
+  SOUL_SOIL:
+    exp-on-place: 5
+    exp-on-break: 5
+  BASALT:
+    exp-on-place: 5
+    exp-on-break: 5
+  POLISHED_BASALT:
+    exp-on-place: 5
+    exp-on-break: 5
+  SOUL_TORCH:
+    exp-on-place: 5
+    exp-on-break: 5
+  GLOWSTONE:
+    exp-on-place: 5
+    exp-on-break: 5
+  JACK_O_LANTERN:
+    exp-on-place: 5
+    exp-on-break: 5
+  OAK_TRAPDOOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  SPRUCE_TRAPDOOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  BIRCH_TRAPDOOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  JUNGLE_TRAPDOOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  ACACIA_TRAPDOOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  DARK_OAK_TRAPDOOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  CRIMSON_TRAPDOOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  WARPED_TRAPDOOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  INFESTED_STONE:
+    exp-on-place: 5
+    exp-on-break: 5
+  INFESTED_COBBLESTONE:
+    exp-on-place: 5
+    exp-on-break: 5
+  INFESTED_STONE_BRICKS:
+    exp-on-place: 5
+    exp-on-break: 5
+  INFESTED_MOSSY_STONE_BRICKS:
+    exp-on-place: 5
+    exp-on-break: 5
+  INFESTED_CRACKED_STONE_BRICKS:
+    exp-on-place: 5
+    exp-on-break: 5
+  INFESTED_CHISELED_STONE_BRICKS:
+    exp-on-place: 5
+    exp-on-break: 5
+  STONE_BRICKS:
+    exp-on-place: 5
+    exp-on-break: 5
+  MOSSY_STONE_BRICKS:
+    exp-on-place: 5
+    exp-on-break: 5
+  CRACKED_STONE_BRICKS:
+    exp-on-place: 5
+    exp-on-break: 5
+  CHISELED_STONE_BRICKS:
+    exp-on-place: 5
+    exp-on-break: 5
+  BROWN_MUSHROOM_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  RED_MUSHROOM_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  MUSHROOM_STEM:
+    exp-on-place: 5
+    exp-on-break: 5
+  IRON_BARS:
+    exp-on-place: 5
+    exp-on-break: 5
+  GLASS_PANE:
+    exp-on-place: 5
+    exp-on-break: 5
+  MELON:
+    exp-on-place: 5
+    exp-on-break: 5
+  VINE:
+    exp-on-place: 5
+    exp-on-break: 5
+  OAK_FENCE_GATE:
+    exp-on-place: 5
+    exp-on-break: 5
+  SPRUCE_FENCE_GATE:
+    exp-on-place: 5
+    exp-on-break: 5
+  BIRCH_FENCE_GATE:
+    exp-on-place: 5
+    exp-on-break: 5
+  JUNGLE_FENCE_GATE:
+    exp-on-place: 5
+    exp-on-break: 5
+  ACACIA_FENCE_GATE:
+    exp-on-place: 5
+    exp-on-break: 5
+  DARK_OAK_FENCE_GATE:
+    exp-on-place: 5
+    exp-on-break: 5
+  CRIMSON_FENCE_GATE:
+    exp-on-place: 5
+    exp-on-break: 5
+  WARPED_FENCE_GATE:
+    exp-on-place: 5
+    exp-on-break: 5
+  BRICK_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  STONE_BRICK_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  MYCELIUM:
+    exp-on-place: 5
+    exp-on-break: 5
+  LILY_PAD:
+    exp-on-place: 5
+    exp-on-break: 5
+  NETHER_BRICKS:
+    exp-on-place: 5
+    exp-on-break: 5
+  CRACKED_NETHER_BRICKS:
+    exp-on-place: 5
+    exp-on-break: 5
+  CHISELED_NETHER_BRICKS:
+    exp-on-place: 5
+    exp-on-break: 5
+  NETHER_BRICK_FENCE:
+    exp-on-place: 5
+    exp-on-break: 5
+  NETHER_BRICK_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  ENCHANTING_TABLE:
+    exp-on-place: 5
+    exp-on-break: 5
+  END_PORTAL_FRAME:
+    exp-on-place: 5
+    exp-on-break: 5
+  END_STONE:
+    exp-on-place: 5
+    exp-on-break: 5
+  END_STONE_BRICKS:
+    exp-on-place: 5
+    exp-on-break: 5
+  DRAGON_EGG:
+    exp-on-place: 5
+    exp-on-break: 5
+  REDSTONE_LAMP:
+    exp-on-place: 5
+    exp-on-break: 5
+  SANDSTONE_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  EMERALD_ORE:
+    exp-on-place: 5
+    exp-on-break: 5
+  ENDER_CHEST:
+    exp-on-place: 5
+    exp-on-break: 5
+  TRIPWIRE_HOOK:
+    exp-on-place: 5
+    exp-on-break: 5
+  EMERALD_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  SPRUCE_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  BIRCH_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  JUNGLE_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  CRIMSON_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  WARPED_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  COMMAND_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  BEACON:
+    exp-on-place: 5
+    exp-on-break: 5
+  COBBLESTONE_WALL:
+    exp-on-place: 5
+    exp-on-break: 5
+  MOSSY_COBBLESTONE_WALL:
+    exp-on-place: 5
+    exp-on-break: 5
+  BRICK_WALL:
+    exp-on-place: 5
+    exp-on-break: 5
+  PRISMARINE_WALL:
+    exp-on-place: 5
+    exp-on-break: 5
+  RED_SANDSTONE_WALL:
+    exp-on-place: 5
+    exp-on-break: 5
+  MOSSY_STONE_BRICK_WALL:
+    exp-on-place: 5
+    exp-on-break: 5
+  GRANITE_WALL:
+    exp-on-place: 5
+    exp-on-break: 5
+  STONE_BRICK_WALL:
+    exp-on-place: 5
+    exp-on-break: 5
+  NETHER_BRICK_WALL:
+    exp-on-place: 5
+    exp-on-break: 5
+  ANDESITE_WALL:
+    exp-on-place: 5
+    exp-on-break: 5
+  RED_NETHER_BRICK_WALL:
+    exp-on-place: 5
+    exp-on-break: 5
+  SANDSTONE_WALL:
+    exp-on-place: 5
+    exp-on-break: 5
+  END_STONE_BRICK_WALL:
+    exp-on-place: 5
+    exp-on-break: 5
+  DIORITE_WALL:
+    exp-on-place: 5
+    exp-on-break: 5
+  BLACKSTONE_WALL:
+    exp-on-place: 5
+    exp-on-break: 5
+  POLISHED_BLACKSTONE_WALL:
+    exp-on-place: 5
+    exp-on-break: 5
+  POLISHED_BLACKSTONE_BRICK_WALL:
+    exp-on-place: 5
+    exp-on-break: 5
+  STONE_BUTTON:
+    exp-on-place: 5
+    exp-on-break: 5
+  OAK_BUTTON:
+    exp-on-place: 5
+    exp-on-break: 5
+  SPRUCE_BUTTON:
+    exp-on-place: 5
+    exp-on-break: 5
+  BIRCH_BUTTON:
+    exp-on-place: 5
+    exp-on-break: 5
+  JUNGLE_BUTTON:
+    exp-on-place: 5
+    exp-on-break: 5
+  ACACIA_BUTTON:
+    exp-on-place: 5
+    exp-on-break: 5
+  DARK_OAK_BUTTON:
+    exp-on-place: 5
+    exp-on-break: 5
+  CRIMSON_BUTTON:
+    exp-on-place: 5
+    exp-on-break: 5
+  WARPED_BUTTON:
+    exp-on-place: 5
+    exp-on-break: 5
+  POLISHED_BLACKSTONE_BUTTON:
+    exp-on-place: 5
+    exp-on-break: 5
+  ANVIL:
+    exp-on-place: 5
+    exp-on-break: 5
+  CHIPPED_ANVIL:
+    exp-on-place: 5
+    exp-on-break: 5
+  DAMAGED_ANVIL:
+    exp-on-place: 5
+    exp-on-break: 5
+  TRAPPED_CHEST:
+    exp-on-place: 5
+    exp-on-break: 5
+  LIGHT_WEIGHTED_PRESSURE_PLATE:
+    exp-on-place: 5
+    exp-on-break: 5
+  HEAVY_WEIGHTED_PRESSURE_PLATE:
+    exp-on-place: 5
+    exp-on-break: 5
+  DAYLIGHT_DETECTOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  REDSTONE_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  NETHER_QUARTZ_ORE:
+    exp-on-place: 5
+    exp-on-break: 5
+  HOPPER:
+    exp-on-place: 5
+    exp-on-break: 5
+  CHISELED_QUARTZ_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  QUARTZ_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  QUARTZ_BRICKS:
+    exp-on-place: 5
+    exp-on-break: 5
+  QUARTZ_PILLAR:
+    exp-on-place: 5
+    exp-on-break: 5
+  QUARTZ_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  ACTIVATOR_RAIL:
+    exp-on-place: 5
+    exp-on-break: 5
+  DROPPER:
+    exp-on-place: 5
+    exp-on-break: 5
+  WHITE_TERRACOTTA:
+    exp-on-place: 5
+    exp-on-break: 5
+  ORANGE_TERRACOTTA:
+    exp-on-place: 5
+    exp-on-break: 5
+  MAGENTA_TERRACOTTA:
+    exp-on-place: 5
+    exp-on-break: 5
+  LIGHT_BLUE_TERRACOTTA:
+    exp-on-place: 5
+    exp-on-break: 5
+  YELLOW_TERRACOTTA:
+    exp-on-place: 5
+    exp-on-break: 5
+  LIME_TERRACOTTA:
+    exp-on-place: 5
+    exp-on-break: 5
+  PINK_TERRACOTTA:
+    exp-on-place: 5
+    exp-on-break: 5
+  GRAY_TERRACOTTA:
+    exp-on-place: 5
+    exp-on-break: 5
+  LIGHT_GRAY_TERRACOTTA:
+    exp-on-place: 5
+    exp-on-break: 5
+  CYAN_TERRACOTTA:
+    exp-on-place: 5
+    exp-on-break: 5
+  PURPLE_TERRACOTTA:
+    exp-on-place: 5
+    exp-on-break: 5
+  BLUE_TERRACOTTA:
+    exp-on-place: 5
+    exp-on-break: 5
+  BROWN_TERRACOTTA:
+    exp-on-place: 5
+    exp-on-break: 5
+  GREEN_TERRACOTTA:
+    exp-on-place: 5
+    exp-on-break: 5
+  RED_TERRACOTTA:
+    exp-on-place: 5
+    exp-on-break: 5
+  BLACK_TERRACOTTA:
+    exp-on-place: 5
+    exp-on-break: 5
+  BARRIER:
+    exp-on-place: 5
+    exp-on-break: 5
+  IRON_TRAPDOOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  HAY_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  WHITE_CARPET:
+    exp-on-place: 5
+    exp-on-break: 5
+  ORANGE_CARPET:
+    exp-on-place: 5
+    exp-on-break: 5
+  MAGENTA_CARPET:
+    exp-on-place: 5
+    exp-on-break: 5
+  LIGHT_BLUE_CARPET:
+    exp-on-place: 5
+    exp-on-break: 5
+  YELLOW_CARPET:
+    exp-on-place: 5
+    exp-on-break: 5
+  LIME_CARPET:
+    exp-on-place: 5
+    exp-on-break: 5
+  PINK_CARPET:
+    exp-on-place: 5
+    exp-on-break: 5
+  GRAY_CARPET:
+    exp-on-place: 5
+    exp-on-break: 5
+  LIGHT_GRAY_CARPET:
+    exp-on-place: 5
+    exp-on-break: 5
+  CYAN_CARPET:
+    exp-on-place: 5
+    exp-on-break: 5
+  PURPLE_CARPET:
+    exp-on-place: 5
+    exp-on-break: 5
+  BLUE_CARPET:
+    exp-on-place: 5
+    exp-on-break: 5
+  BROWN_CARPET:
+    exp-on-place: 5
+    exp-on-break: 5
+  GREEN_CARPET:
+    exp-on-place: 5
+    exp-on-break: 5
+  RED_CARPET:
+    exp-on-place: 5
+    exp-on-break: 5
+  BLACK_CARPET:
+    exp-on-place: 5
+    exp-on-break: 5
+  TERRACOTTA:
+    exp-on-place: 5
+    exp-on-break: 5
+  COAL_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  PACKED_ICE:
+    exp-on-place: 5
+    exp-on-break: 5
+  ACACIA_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  DARK_OAK_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  SLIME_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  GRASS_PATH:
+    exp-on-place: 5
+    exp-on-break: 5
+  SUNFLOWER:
+    exp-on-place: 5
+    exp-on-break: 5
+  LILAC:
+    exp-on-place: 5
+    exp-on-break: 5
+  ROSE_BUSH:
+    exp-on-place: 5
+    exp-on-break: 5
+  PEONY:
+    exp-on-place: 5
+    exp-on-break: 5
+  TALL_GRASS:
+    exp-on-place: 5
+    exp-on-break: 5
+  LARGE_FERN:
+    exp-on-place: 5
+    exp-on-break: 5
+  WHITE_STAINED_GLASS:
+    exp-on-place: 5
+    exp-on-break: 5
+  ORANGE_STAINED_GLASS:
+    exp-on-place: 5
+    exp-on-break: 5
+  MAGENTA_STAINED_GLASS:
+    exp-on-place: 5
+    exp-on-break: 5
+  LIGHT_BLUE_STAINED_GLASS:
+    exp-on-place: 5
+    exp-on-break: 5
+  YELLOW_STAINED_GLASS:
+    exp-on-place: 5
+    exp-on-break: 5
+  LIME_STAINED_GLASS:
+    exp-on-place: 5
+    exp-on-break: 5
+  PINK_STAINED_GLASS:
+    exp-on-place: 5
+    exp-on-break: 5
+  GRAY_STAINED_GLASS:
+    exp-on-place: 5
+    exp-on-break: 5
+  LIGHT_GRAY_STAINED_GLASS:
+    exp-on-place: 5
+    exp-on-break: 5
+  CYAN_STAINED_GLASS:
+    exp-on-place: 5
+    exp-on-break: 5
+  PURPLE_STAINED_GLASS:
+    exp-on-place: 5
+    exp-on-break: 5
+  BLUE_STAINED_GLASS:
+    exp-on-place: 5
+    exp-on-break: 5
+  BROWN_STAINED_GLASS:
+    exp-on-place: 5
+    exp-on-break: 5
+  GREEN_STAINED_GLASS:
+    exp-on-place: 5
+    exp-on-break: 5
+  RED_STAINED_GLASS:
+    exp-on-place: 5
+    exp-on-break: 5
+  BLACK_STAINED_GLASS:
+    exp-on-place: 5
+    exp-on-break: 5
+  WHITE_STAINED_GLASS_PANE:
+    exp-on-place: 5
+    exp-on-break: 5
+  ORANGE_STAINED_GLASS_PANE:
+    exp-on-place: 5
+    exp-on-break: 5
+  MAGENTA_STAINED_GLASS_PANE:
+    exp-on-place: 5
+    exp-on-break: 5
+  LIGHT_BLUE_STAINED_GLASS_PANE:
+    exp-on-place: 5
+    exp-on-break: 5
+  YELLOW_STAINED_GLASS_PANE:
+    exp-on-place: 5
+    exp-on-break: 5
+  LIME_STAINED_GLASS_PANE:
+    exp-on-place: 5
+    exp-on-break: 5
+  PINK_STAINED_GLASS_PANE:
+    exp-on-place: 5
+    exp-on-break: 5
+  GRAY_STAINED_GLASS_PANE:
+    exp-on-place: 5
+    exp-on-break: 5
+  LIGHT_GRAY_STAINED_GLASS_PANE:
+    exp-on-place: 5
+    exp-on-break: 5
+  CYAN_STAINED_GLASS_PANE:
+    exp-on-place: 5
+    exp-on-break: 5
+  PURPLE_STAINED_GLASS_PANE:
+    exp-on-place: 5
+    exp-on-break: 5
+  BLUE_STAINED_GLASS_PANE:
+    exp-on-place: 5
+    exp-on-break: 5
+  BROWN_STAINED_GLASS_PANE:
+    exp-on-place: 5
+    exp-on-break: 5
+  GREEN_STAINED_GLASS_PANE:
+    exp-on-place: 5
+    exp-on-break: 5
+  RED_STAINED_GLASS_PANE:
+    exp-on-place: 5
+    exp-on-break: 5
+  BLACK_STAINED_GLASS_PANE:
+    exp-on-place: 5
+    exp-on-break: 5
+  PRISMARINE:
+    exp-on-place: 5
+    exp-on-break: 5
+  PRISMARINE_BRICKS:
+    exp-on-place: 5
+    exp-on-break: 5
+  DARK_PRISMARINE:
+    exp-on-place: 5
+    exp-on-break: 5
+  PRISMARINE_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  PRISMARINE_BRICK_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  DARK_PRISMARINE_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  SEA_LANTERN:
+    exp-on-place: 5
+    exp-on-break: 5
+  RED_SANDSTONE:
+    exp-on-place: 5
+    exp-on-break: 5
+  CHISELED_RED_SANDSTONE:
+    exp-on-place: 5
+    exp-on-break: 5
+  CUT_RED_SANDSTONE:
+    exp-on-place: 5
+    exp-on-break: 5
+  RED_SANDSTONE_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  REPEATING_COMMAND_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  CHAIN_COMMAND_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  MAGMA_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  NETHER_WART_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  WARPED_WART_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  RED_NETHER_BRICKS:
+    exp-on-place: 5
+    exp-on-break: 5
+  BONE_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  STRUCTURE_VOID:
+    exp-on-place: 5
+    exp-on-break: 5
+  OBSERVER:
+    exp-on-place: 5
+    exp-on-break: 5
+  SHULKER_BOX:
+    exp-on-place: 5
+    exp-on-break: 5
+  WHITE_SHULKER_BOX:
+    exp-on-place: 5
+    exp-on-break: 5
+  ORANGE_SHULKER_BOX:
+    exp-on-place: 5
+    exp-on-break: 5
+  MAGENTA_SHULKER_BOX:
+    exp-on-place: 5
+    exp-on-break: 5
+  LIGHT_BLUE_SHULKER_BOX:
+    exp-on-place: 5
+    exp-on-break: 5
+  YELLOW_SHULKER_BOX:
+    exp-on-place: 5
+    exp-on-break: 5
+  LIME_SHULKER_BOX:
+    exp-on-place: 5
+    exp-on-break: 5
+  PINK_SHULKER_BOX:
+    exp-on-place: 5
+    exp-on-break: 5
+  GRAY_SHULKER_BOX:
+    exp-on-place: 5
+    exp-on-break: 5
+  LIGHT_GRAY_SHULKER_BOX:
+    exp-on-place: 5
+    exp-on-break: 5
+  CYAN_SHULKER_BOX:
+    exp-on-place: 5
+    exp-on-break: 5
+  PURPLE_SHULKER_BOX:
+    exp-on-place: 5
+    exp-on-break: 5
+  BLUE_SHULKER_BOX:
+    exp-on-place: 5
+    exp-on-break: 5
+  BROWN_SHULKER_BOX:
+    exp-on-place: 5
+    exp-on-break: 5
+  GREEN_SHULKER_BOX:
+    exp-on-place: 5
+    exp-on-break: 5
+  RED_SHULKER_BOX:
+    exp-on-place: 5
+    exp-on-break: 5
+  BLACK_SHULKER_BOX:
+    exp-on-place: 5
+    exp-on-break: 5
+  WHITE_GLAZED_TERRACOTTA:
+    exp-on-place: 5
+    exp-on-break: 5
+  ORANGE_GLAZED_TERRACOTTA:
+    exp-on-place: 5
+    exp-on-break: 5
+  MAGENTA_GLAZED_TERRACOTTA:
+    exp-on-place: 5
+    exp-on-break: 5
+  LIGHT_BLUE_GLAZED_TERRACOTTA:
+    exp-on-place: 5
+    exp-on-break: 5
+  YELLOW_GLAZED_TERRACOTTA:
+    exp-on-place: 5
+    exp-on-break: 5
+  LIME_GLAZED_TERRACOTTA:
+    exp-on-place: 5
+    exp-on-break: 5
+  PINK_GLAZED_TERRACOTTA:
+    exp-on-place: 5
+    exp-on-break: 5
+  GRAY_GLAZED_TERRACOTTA:
+    exp-on-place: 5
+    exp-on-break: 5
+  LIGHT_GRAY_GLAZED_TERRACOTTA:
+    exp-on-place: 5
+    exp-on-break: 5
+  CYAN_GLAZED_TERRACOTTA:
+    exp-on-place: 5
+    exp-on-break: 5
+  PURPLE_GLAZED_TERRACOTTA:
+    exp-on-place: 5
+    exp-on-break: 5
+  BLUE_GLAZED_TERRACOTTA:
+    exp-on-place: 5
+    exp-on-break: 5
+  BROWN_GLAZED_TERRACOTTA:
+    exp-on-place: 5
+    exp-on-break: 5
+  GREEN_GLAZED_TERRACOTTA:
+    exp-on-place: 5
+    exp-on-break: 5
+  RED_GLAZED_TERRACOTTA:
+    exp-on-place: 5
+    exp-on-break: 5
+  BLACK_GLAZED_TERRACOTTA:
+    exp-on-place: 5
+    exp-on-break: 5
+  WHITE_CONCRETE:
+    exp-on-place: 5
+    exp-on-break: 5
+  ORANGE_CONCRETE:
+    exp-on-place: 5
+    exp-on-break: 5
+  MAGENTA_CONCRETE:
+    exp-on-place: 5
+    exp-on-break: 5
+  LIGHT_BLUE_CONCRETE:
+    exp-on-place: 5
+    exp-on-break: 5
+  YELLOW_CONCRETE:
+    exp-on-place: 5
+    exp-on-break: 5
+  LIME_CONCRETE:
+    exp-on-place: 5
+    exp-on-break: 5
+  PINK_CONCRETE:
+    exp-on-place: 5
+    exp-on-break: 5
+  GRAY_CONCRETE:
+    exp-on-place: 5
+    exp-on-break: 5
+  LIGHT_GRAY_CONCRETE:
+    exp-on-place: 5
+    exp-on-break: 5
+  CYAN_CONCRETE:
+    exp-on-place: 5
+    exp-on-break: 5
+  PURPLE_CONCRETE:
+    exp-on-place: 5
+    exp-on-break: 5
+  BLUE_CONCRETE:
+    exp-on-place: 5
+    exp-on-break: 5
+  BROWN_CONCRETE:
+    exp-on-place: 5
+    exp-on-break: 5
+  GREEN_CONCRETE:
+    exp-on-place: 5
+    exp-on-break: 5
+  RED_CONCRETE:
+    exp-on-place: 5
+    exp-on-break: 5
+  BLACK_CONCRETE:
+    exp-on-place: 5
+    exp-on-break: 5
+  WHITE_CONCRETE_POWDER:
+    exp-on-place: 5
+    exp-on-break: 5
+  ORANGE_CONCRETE_POWDER:
+    exp-on-place: 5
+    exp-on-break: 5
+  MAGENTA_CONCRETE_POWDER:
+    exp-on-place: 5
+    exp-on-break: 5
+  LIGHT_BLUE_CONCRETE_POWDER:
+    exp-on-place: 5
+    exp-on-break: 5
+  YELLOW_CONCRETE_POWDER:
+    exp-on-place: 5
+    exp-on-break: 5
+  LIME_CONCRETE_POWDER:
+    exp-on-place: 5
+    exp-on-break: 5
+  PINK_CONCRETE_POWDER:
+    exp-on-place: 5
+    exp-on-break: 5
+  GRAY_CONCRETE_POWDER:
+    exp-on-place: 5
+    exp-on-break: 5
+  LIGHT_GRAY_CONCRETE_POWDER:
+    exp-on-place: 5
+    exp-on-break: 5
+  CYAN_CONCRETE_POWDER:
+    exp-on-place: 5
+    exp-on-break: 5
+  PURPLE_CONCRETE_POWDER:
+    exp-on-place: 5
+    exp-on-break: 5
+  BLUE_CONCRETE_POWDER:
+    exp-on-place: 5
+    exp-on-break: 5
+  BROWN_CONCRETE_POWDER:
+    exp-on-place: 5
+    exp-on-break: 5
+  GREEN_CONCRETE_POWDER:
+    exp-on-place: 5
+    exp-on-break: 5
+  RED_CONCRETE_POWDER:
+    exp-on-place: 5
+    exp-on-break: 5
+  BLACK_CONCRETE_POWDER:
+    exp-on-place: 5
+    exp-on-break: 5
+  TURTLE_EGG:
+    exp-on-place: 5
+    exp-on-break: 5
+  DEAD_TUBE_CORAL_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  DEAD_BRAIN_CORAL_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  DEAD_BUBBLE_CORAL_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  DEAD_FIRE_CORAL_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  DEAD_HORN_CORAL_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  TUBE_CORAL_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  BRAIN_CORAL_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  BUBBLE_CORAL_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  FIRE_CORAL_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  HORN_CORAL_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  TUBE_CORAL:
+    exp-on-place: 5
+    exp-on-break: 5
+  BRAIN_CORAL:
+    exp-on-place: 5
+    exp-on-break: 5
+  BUBBLE_CORAL:
+    exp-on-place: 5
+    exp-on-break: 5
+  FIRE_CORAL:
+    exp-on-place: 5
+    exp-on-break: 5
+  HORN_CORAL:
+    exp-on-place: 5
+    exp-on-break: 5
+  DEAD_BRAIN_CORAL:
+    exp-on-place: 5
+    exp-on-break: 5
+  DEAD_BUBBLE_CORAL:
+    exp-on-place: 5
+    exp-on-break: 5
+  DEAD_FIRE_CORAL:
+    exp-on-place: 5
+    exp-on-break: 5
+  DEAD_HORN_CORAL:
+    exp-on-place: 5
+    exp-on-break: 5
+  DEAD_TUBE_CORAL:
+    exp-on-place: 5
+    exp-on-break: 5
+  TUBE_CORAL_FAN:
+    exp-on-place: 5
+    exp-on-break: 5
+  BRAIN_CORAL_FAN:
+    exp-on-place: 5
+    exp-on-break: 5
+  BUBBLE_CORAL_FAN:
+    exp-on-place: 5
+    exp-on-break: 5
+  FIRE_CORAL_FAN:
+    exp-on-place: 5
+    exp-on-break: 5
+  HORN_CORAL_FAN:
+    exp-on-place: 5
+    exp-on-break: 5
+  DEAD_TUBE_CORAL_FAN:
+    exp-on-place: 5
+    exp-on-break: 5
+  DEAD_BRAIN_CORAL_FAN:
+    exp-on-place: 5
+    exp-on-break: 5
+  DEAD_BUBBLE_CORAL_FAN:
+    exp-on-place: 5
+    exp-on-break: 5
+  DEAD_FIRE_CORAL_FAN:
+    exp-on-place: 5
+    exp-on-break: 5
+  DEAD_HORN_CORAL_FAN:
+    exp-on-place: 5
+    exp-on-break: 5
+  BLUE_ICE:
+    exp-on-place: 5
+    exp-on-break: 5
+  CONDUIT:
+    exp-on-place: 5
+    exp-on-break: 5
+  POLISHED_GRANITE_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  SMOOTH_RED_SANDSTONE_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  MOSSY_STONE_BRICK_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  POLISHED_DIORITE_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  MOSSY_COBBLESTONE_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  END_STONE_BRICK_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  STONE_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  SMOOTH_SANDSTONE_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  SMOOTH_QUARTZ_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  GRANITE_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  ANDESITE_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  RED_NETHER_BRICK_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  POLISHED_ANDESITE_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  DIORITE_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  POLISHED_GRANITE_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  SMOOTH_RED_SANDSTONE_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  MOSSY_STONE_BRICK_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  POLISHED_DIORITE_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  MOSSY_COBBLESTONE_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  END_STONE_BRICK_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  SMOOTH_SANDSTONE_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  SMOOTH_QUARTZ_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  GRANITE_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  ANDESITE_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  RED_NETHER_BRICK_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  POLISHED_ANDESITE_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  DIORITE_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  SCAFFOLDING:
+    exp-on-place: 5
+    exp-on-break: 5
+  IRON_DOOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  OAK_DOOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  SPRUCE_DOOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  BIRCH_DOOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  JUNGLE_DOOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  ACACIA_DOOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  DARK_OAK_DOOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  CRIMSON_DOOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  WARPED_DOOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  REPEATER:
+    exp-on-place: 5
+    exp-on-break: 5
+  COMPARATOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  STRUCTURE_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  JIGSAW:
+    exp-on-place: 5
+    exp-on-break: 5
+  WHEAT:
+    exp-on-place: 5
+    exp-on-break: 5
+  OAK_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  SPRUCE_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  BIRCH_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  JUNGLE_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  ACACIA_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  DARK_OAK_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  CRIMSON_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  WARPED_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  DRIED_KELP_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  CAKE:
+    exp-on-place: 5
+    exp-on-break: 5
+  WHITE_BED:
+    exp-on-place: 5
+    exp-on-break: 5
+  ORANGE_BED:
+    exp-on-place: 5
+    exp-on-break: 5
+  MAGENTA_BED:
+    exp-on-place: 5
+    exp-on-break: 5
+  LIGHT_BLUE_BED:
+    exp-on-place: 5
+    exp-on-break: 5
+  YELLOW_BED:
+    exp-on-place: 5
+    exp-on-break: 5
+  LIME_BED:
+    exp-on-place: 5
+    exp-on-break: 5
+  PINK_BED:
+    exp-on-place: 5
+    exp-on-break: 5
+  GRAY_BED:
+    exp-on-place: 5
+    exp-on-break: 5
+  LIGHT_GRAY_BED:
+    exp-on-place: 5
+    exp-on-break: 5
+  CYAN_BED:
+    exp-on-place: 5
+    exp-on-break: 5
+  PURPLE_BED:
+    exp-on-place: 5
+    exp-on-break: 5
+  BLUE_BED:
+    exp-on-place: 5
+    exp-on-break: 5
+  BROWN_BED:
+    exp-on-place: 5
+    exp-on-break: 5
+  GREEN_BED:
+    exp-on-place: 5
+    exp-on-break: 5
+  RED_BED:
+    exp-on-place: 5
+    exp-on-break: 5
+  BLACK_BED:
+    exp-on-place: 5
+    exp-on-break: 5
+  NETHER_WART:
+    exp-on-place: 5
+    exp-on-break: 5
+  BREWING_STAND:
+    exp-on-place: 5
+    exp-on-break: 5
+  CAULDRON:
+    exp-on-place: 5
+    exp-on-break: 5
+  FLOWER_POT:
+    exp-on-place: 5
+    exp-on-break: 5
+  SKELETON_SKULL:
+    exp-on-place: 5
+    exp-on-break: 5
+  WITHER_SKELETON_SKULL:
+    exp-on-place: 5
+    exp-on-break: 5
+  PLAYER_HEAD:
+    exp-on-place: 5
+    exp-on-break: 5
+  ZOMBIE_HEAD:
+    exp-on-place: 5
+    exp-on-break: 5
+  CREEPER_HEAD:
+    exp-on-place: 5
+    exp-on-break: 5
+  DRAGON_HEAD:
+    exp-on-place: 5
+    exp-on-break: 5
+  WHITE_BANNER:
+    exp-on-place: 5
+    exp-on-break: 5
+  ORANGE_BANNER:
+    exp-on-place: 5
+    exp-on-break: 5
+  MAGENTA_BANNER:
+    exp-on-place: 5
+    exp-on-break: 5
+  LIGHT_BLUE_BANNER:
+    exp-on-place: 5
+    exp-on-break: 5
+  YELLOW_BANNER:
+    exp-on-place: 5
+    exp-on-break: 5
+  LIME_BANNER:
+    exp-on-place: 5
+    exp-on-break: 5
+  PINK_BANNER:
+    exp-on-place: 5
+    exp-on-break: 5
+  GRAY_BANNER:
+    exp-on-place: 5
+    exp-on-break: 5
+  LIGHT_GRAY_BANNER:
+    exp-on-place: 5
+    exp-on-break: 5
+  CYAN_BANNER:
+    exp-on-place: 5
+    exp-on-break: 5
+  PURPLE_BANNER:
+    exp-on-place: 5
+    exp-on-break: 5
+  BLUE_BANNER:
+    exp-on-place: 5
+    exp-on-break: 5
+  BROWN_BANNER:
+    exp-on-place: 5
+    exp-on-break: 5
+  GREEN_BANNER:
+    exp-on-place: 5
+    exp-on-break: 5
+  RED_BANNER:
+    exp-on-place: 5
+    exp-on-break: 5
+  BLACK_BANNER:
+    exp-on-place: 5
+    exp-on-break: 5
+  LOOM:
+    exp-on-place: 5
+    exp-on-break: 5
+  COMPOSTER:
+    exp-on-place: 5
+    exp-on-break: 5
+  BARREL:
+    exp-on-place: 5
+    exp-on-break: 5
+  SMOKER:
+    exp-on-place: 5
+    exp-on-break: 5
+  BLAST_FURNACE:
+    exp-on-place: 5
+    exp-on-break: 5
+  CARTOGRAPHY_TABLE:
+    exp-on-place: 5
+    exp-on-break: 5
+  FLETCHING_TABLE:
+    exp-on-place: 5
+    exp-on-break: 5
+  GRINDSTONE:
+    exp-on-place: 5
+    exp-on-break: 5
+  LECTERN:
+    exp-on-place: 5
+    exp-on-break: 5
+  SMITHING_TABLE:
+    exp-on-place: 5
+    exp-on-break: 5
+  STONECUTTER:
+    exp-on-place: 5
+    exp-on-break: 5
+  BELL:
+    exp-on-place: 5
+    exp-on-break: 5
+  LANTERN:
+    exp-on-place: 5
+    exp-on-break: 5
+  SOUL_LANTERN:
+    exp-on-place: 5
+    exp-on-break: 5
+  CAMPFIRE:
+    exp-on-place: 5
+    exp-on-break: 5
+  SOUL_CAMPFIRE:
+    exp-on-place: 5
+    exp-on-break: 5
+  SHROOMLIGHT:
+    exp-on-place: 5
+    exp-on-break: 5
+  BEE_NEST:
+    exp-on-place: 5
+    exp-on-break: 5
+  BEEHIVE:
+    exp-on-place: 5
+    exp-on-break: 5
+  HONEY_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  HONEYCOMB_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  LODESTONE:
+    exp-on-place: 5
+    exp-on-break: 5
+  NETHERITE_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  ANCIENT_DEBRIS:
+    exp-on-place: 5
+    exp-on-break: 5
+  TARGET:
+    exp-on-place: 5
+    exp-on-break: 5
+  CRYING_OBSIDIAN:
+    exp-on-place: 5
+    exp-on-break: 5
+  BLACKSTONE:
+    exp-on-place: 5
+    exp-on-break: 5
+  BLACKSTONE_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  BLACKSTONE_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  GILDED_BLACKSTONE:
+    exp-on-place: 5
+    exp-on-break: 5
+  POLISHED_BLACKSTONE:
+    exp-on-place: 5
+    exp-on-break: 5
+  POLISHED_BLACKSTONE_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  POLISHED_BLACKSTONE_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  CHISELED_POLISHED_BLACKSTONE:
+    exp-on-place: 5
+    exp-on-break: 5
+  POLISHED_BLACKSTONE_BRICKS:
+    exp-on-place: 5
+    exp-on-break: 5
+  POLISHED_BLACKSTONE_BRICK_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  POLISHED_BLACKSTONE_BRICK_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  CRACKED_POLISHED_BLACKSTONE_BRICKS:
+    exp-on-place: 5
+    exp-on-break: 5
+  RESPAWN_ANCHOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  WATER:
+    exp-on-place: 5
+    exp-on-break: 5
+  LAVA:
+    exp-on-place: 5
+    exp-on-break: 5
+  TALL_SEAGRASS:
+    exp-on-place: 5
+    exp-on-break: 5
+  PISTON_HEAD:
+    exp-on-place: 5
+    exp-on-break: 5
+  MOVING_PISTON:
+    exp-on-place: 5
+    exp-on-break: 5
+  WALL_TORCH:
+    exp-on-place: 5
+    exp-on-break: 5
+  FIRE:
+    exp-on-place: 5
+    exp-on-break: 5
+  SOUL_FIRE:
+    exp-on-place: 5
+    exp-on-break: 5
+  REDSTONE_WIRE:
+    exp-on-place: 5
+    exp-on-break: 5
+  OAK_WALL_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  SPRUCE_WALL_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  BIRCH_WALL_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  ACACIA_WALL_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  JUNGLE_WALL_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  DARK_OAK_WALL_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  REDSTONE_WALL_TORCH:
+    exp-on-place: 5
+    exp-on-break: 5
+  SOUL_WALL_TORCH:
+    exp-on-place: 5
+    exp-on-break: 5
+  NETHER_PORTAL:
+    exp-on-place: 5
+    exp-on-break: 5
+  ATTACHED_PUMPKIN_STEM:
+    exp-on-place: 5
+    exp-on-break: 5
+  ATTACHED_MELON_STEM:
+    exp-on-place: 5
+    exp-on-break: 5
+  PUMPKIN_STEM:
+    exp-on-place: 5
+    exp-on-break: 5
+  MELON_STEM:
+    exp-on-place: 5
+    exp-on-break: 5
+  END_PORTAL:
+    exp-on-place: 5
+    exp-on-break: 5
+  COCOA:
+    exp-on-place: 5
+    exp-on-break: 5
+  TRIPWIRE:
+    exp-on-place: 5
+    exp-on-break: 5
+  POTTED_OAK_SAPLING:
+    exp-on-place: 5
+    exp-on-break: 5
+  POTTED_SPRUCE_SAPLING:
+    exp-on-place: 5
+    exp-on-break: 5
+  POTTED_BIRCH_SAPLING:
+    exp-on-place: 5
+    exp-on-break: 5
+  POTTED_JUNGLE_SAPLING:
+    exp-on-place: 5
+    exp-on-break: 5
+  POTTED_ACACIA_SAPLING:
+    exp-on-place: 5
+    exp-on-break: 5
+  POTTED_DARK_OAK_SAPLING:
+    exp-on-place: 5
+    exp-on-break: 5
+  POTTED_FERN:
+    exp-on-place: 5
+    exp-on-break: 5
+  POTTED_DANDELION:
+    exp-on-place: 5
+    exp-on-break: 5
+  POTTED_POPPY:
+    exp-on-place: 5
+    exp-on-break: 5
+  POTTED_BLUE_ORCHID:
+    exp-on-place: 5
+    exp-on-break: 5
+  POTTED_ALLIUM:
+    exp-on-place: 5
+    exp-on-break: 5
+  POTTED_AZURE_BLUET:
+    exp-on-place: 5
+    exp-on-break: 5
+  POTTED_RED_TULIP:
+    exp-on-place: 5
+    exp-on-break: 5
+  POTTED_ORANGE_TULIP:
+    exp-on-place: 5
+    exp-on-break: 5
+  POTTED_WHITE_TULIP:
+    exp-on-place: 5
+    exp-on-break: 5
+  POTTED_PINK_TULIP:
+    exp-on-place: 5
+    exp-on-break: 5
+  POTTED_OXEYE_DAISY:
+    exp-on-place: 5
+    exp-on-break: 5
+  POTTED_CORNFLOWER:
+    exp-on-place: 5
+    exp-on-break: 5
+  POTTED_LILY_OF_THE_VALLEY:
+    exp-on-place: 5
+    exp-on-break: 5
+  POTTED_WITHER_ROSE:
+    exp-on-place: 5
+    exp-on-break: 5
+  POTTED_RED_MUSHROOM:
+    exp-on-place: 5
+    exp-on-break: 5
+  POTTED_BROWN_MUSHROOM:
+    exp-on-place: 5
+    exp-on-break: 5
+  POTTED_DEAD_BUSH:
+    exp-on-place: 5
+    exp-on-break: 5
+  POTTED_CACTUS:
+    exp-on-place: 5
+    exp-on-break: 5
+  CARROTS:
+    exp-on-place: 5
+    exp-on-break: 5
+  POTATOES:
+    exp-on-place: 5
+    exp-on-break: 5
+  SKELETON_WALL_SKULL:
+    exp-on-place: 5
+    exp-on-break: 5
+  WITHER_SKELETON_WALL_SKULL:
+    exp-on-place: 5
+    exp-on-break: 5
+  ZOMBIE_WALL_HEAD:
+    exp-on-place: 5
+    exp-on-break: 5
+  PLAYER_WALL_HEAD:
+    exp-on-place: 5
+    exp-on-break: 5
+  CREEPER_WALL_HEAD:
+    exp-on-place: 5
+    exp-on-break: 5
+  DRAGON_WALL_HEAD:
+    exp-on-place: 5
+    exp-on-break: 5
+  WHITE_WALL_BANNER:
+    exp-on-place: 5
+    exp-on-break: 5
+  ORANGE_WALL_BANNER:
+    exp-on-place: 5
+    exp-on-break: 5
+  MAGENTA_WALL_BANNER:
+    exp-on-place: 5
+    exp-on-break: 5
+  LIGHT_BLUE_WALL_BANNER:
+    exp-on-place: 5
+    exp-on-break: 5
+  YELLOW_WALL_BANNER:
+    exp-on-place: 5
+    exp-on-break: 5
+  LIME_WALL_BANNER:
+    exp-on-place: 5
+    exp-on-break: 5
+  PINK_WALL_BANNER:
+    exp-on-place: 5
+    exp-on-break: 5
+  GRAY_WALL_BANNER:
+    exp-on-place: 5
+    exp-on-break: 5
+  LIGHT_GRAY_WALL_BANNER:
+    exp-on-place: 5
+    exp-on-break: 5
+  CYAN_WALL_BANNER:
+    exp-on-place: 5
+    exp-on-break: 5
+  PURPLE_WALL_BANNER:
+    exp-on-place: 5
+    exp-on-break: 5
+  BLUE_WALL_BANNER:
+    exp-on-place: 5
+    exp-on-break: 5
+  BROWN_WALL_BANNER:
+    exp-on-place: 5
+    exp-on-break: 5
+  GREEN_WALL_BANNER:
+    exp-on-place: 5
+    exp-on-break: 5
+  RED_WALL_BANNER:
+    exp-on-place: 5
+    exp-on-break: 5
+  BLACK_WALL_BANNER:
+    exp-on-place: 5
+    exp-on-break: 5
+  BEETROOTS:
+    exp-on-place: 5
+    exp-on-break: 5
+  END_GATEWAY:
+    exp-on-place: 5
+    exp-on-break: 5
+  FROSTED_ICE:
+    exp-on-place: 5
+    exp-on-break: 5
+  KELP_PLANT:
+    exp-on-place: 5
+    exp-on-break: 5
+  DEAD_TUBE_CORAL_WALL_FAN:
+    exp-on-place: 5
+    exp-on-break: 5
+  DEAD_BRAIN_CORAL_WALL_FAN:
+    exp-on-place: 5
+    exp-on-break: 5
+  DEAD_BUBBLE_CORAL_WALL_FAN:
+    exp-on-place: 5
+    exp-on-break: 5
+  DEAD_FIRE_CORAL_WALL_FAN:
+    exp-on-place: 5
+    exp-on-break: 5
+  DEAD_HORN_CORAL_WALL_FAN:
+    exp-on-place: 5
+    exp-on-break: 5
+  TUBE_CORAL_WALL_FAN:
+    exp-on-place: 5
+    exp-on-break: 5
+  BRAIN_CORAL_WALL_FAN:
+    exp-on-place: 5
+    exp-on-break: 5
+  BUBBLE_CORAL_WALL_FAN:
+    exp-on-place: 5
+    exp-on-break: 5
+  FIRE_CORAL_WALL_FAN:
+    exp-on-place: 5
+    exp-on-break: 5
+  HORN_CORAL_WALL_FAN:
+    exp-on-place: 5
+    exp-on-break: 5
+  BAMBOO_SAPLING:
+    exp-on-place: 5
+    exp-on-break: 5
+  POTTED_BAMBOO:
+    exp-on-place: 5
+    exp-on-break: 5
+  VOID_AIR:
+    exp-on-place: 5
+    exp-on-break: 5
+  CAVE_AIR:
+    exp-on-place: 5
+    exp-on-break: 5
+  BUBBLE_COLUMN:
+    exp-on-place: 5
+    exp-on-break: 5
+  SWEET_BERRY_BUSH:
+    exp-on-place: 5
+    exp-on-break: 5
+  WEEPING_VINES_PLANT:
+    exp-on-place: 5
+    exp-on-break: 5
+  TWISTING_VINES_PLANT:
+    exp-on-place: 5
+    exp-on-break: 5
+  CRIMSON_WALL_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  WARPED_WALL_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  POTTED_CRIMSON_FUNGUS:
+    exp-on-place: 5
+    exp-on-break: 5
+  POTTED_WARPED_FUNGUS:
+    exp-on-place: 5
+    exp-on-break: 5
+  POTTED_CRIMSON_ROOTS:
+    exp-on-place: 5
+    exp-on-break: 5
+  POTTED_WARPED_ROOTS:
+    exp-on-place: 5
+    exp-on-break: 5
+  DEEPSLATE:
+    exp-on-place: 5
+    exp-on-break: 5
+  COBBLED_DEEPSLATE:
+    exp-on-place: 5
+    exp-on-break: 5
+  POLISHED_DEEPSLATE:
+    exp-on-place: 5
+    exp-on-break: 5
+  CALCITE:
+    exp-on-place: 5
+    exp-on-break: 5
+  TUFF:
+    exp-on-place: 5
+    exp-on-break: 5
+  TUFF_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  TUFF_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  TUFF_WALL:
+    exp-on-place: 5
+    exp-on-break: 5
+  CHISELED_TUFF:
+    exp-on-place: 5
+    exp-on-break: 5
+  POLISHED_TUFF:
+    exp-on-place: 5
+    exp-on-break: 5
+  POLISHED_TUFF_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  POLISHED_TUFF_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  POLISHED_TUFF_WALL:
+    exp-on-place: 5
+    exp-on-break: 5
+  TUFF_BRICKS:
+    exp-on-place: 5
+    exp-on-break: 5
+  TUFF_BRICK_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  TUFF_BRICK_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  TUFF_BRICK_WALL:
+    exp-on-place: 5
+    exp-on-break: 5
+  CHISELED_TUFF_BRICKS:
+    exp-on-place: 5
+    exp-on-break: 5
+  DRIPSTONE_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  ROOTED_DIRT:
+    exp-on-place: 5
+    exp-on-break: 5
+  MUD:
+    exp-on-place: 5
+    exp-on-break: 5
+  CHERRY_PLANKS:
+    exp-on-place: 5
+    exp-on-break: 5
+  PALE_OAK_PLANKS:
+    exp-on-place: 5
+    exp-on-break: 5
+  MANGROVE_PLANKS:
+    exp-on-place: 5
+    exp-on-break: 5
+  BAMBOO_PLANKS:
+    exp-on-place: 5
+    exp-on-break: 5
+  BAMBOO_MOSAIC:
+    exp-on-place: 5
+    exp-on-break: 5
+  CHERRY_SAPLING:
+    exp-on-place: 5
+    exp-on-break: 5
+  PALE_OAK_SAPLING:
+    exp-on-place: 5
+    exp-on-break: 5
+  MANGROVE_PROPAGULE:
+    exp-on-place: 5
+    exp-on-break: 5
+  SUSPICIOUS_SAND:
+    exp-on-place: 5
+    exp-on-break: 5
+  SUSPICIOUS_GRAVEL:
+    exp-on-place: 5
+    exp-on-break: 5
+  DEEPSLATE_COAL_ORE:
+    exp-on-place: 5
+    exp-on-break: 5
+  DEEPSLATE_IRON_ORE:
+    exp-on-place: 5
+    exp-on-break: 5
+  COPPER_ORE:
+    exp-on-place: 5
+    exp-on-break: 5
+  DEEPSLATE_COPPER_ORE:
+    exp-on-place: 5
+    exp-on-break: 5
+  DEEPSLATE_GOLD_ORE:
+    exp-on-place: 5
+    exp-on-break: 5
+  DEEPSLATE_REDSTONE_ORE:
+    exp-on-place: 5
+    exp-on-break: 5
+  DEEPSLATE_EMERALD_ORE:
+    exp-on-place: 5
+    exp-on-break: 5
+  DEEPSLATE_LAPIS_ORE:
+    exp-on-place: 5
+    exp-on-break: 5
+  DEEPSLATE_DIAMOND_ORE:
+    exp-on-place: 5
+    exp-on-break: 5
+  RAW_IRON_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  RAW_COPPER_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  RAW_GOLD_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  HEAVY_CORE:
+    exp-on-place: 5
+    exp-on-break: 5
+  AMETHYST_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  BUDDING_AMETHYST:
+    exp-on-place: 5
+    exp-on-break: 5
+  COPPER_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  EXPOSED_COPPER:
+    exp-on-place: 5
+    exp-on-break: 5
+  WEATHERED_COPPER:
+    exp-on-place: 5
+    exp-on-break: 5
+  OXIDIZED_COPPER:
+    exp-on-place: 5
+    exp-on-break: 5
+  CHISELED_COPPER:
+    exp-on-place: 5
+    exp-on-break: 5
+  EXPOSED_CHISELED_COPPER:
+    exp-on-place: 5
+    exp-on-break: 5
+  WEATHERED_CHISELED_COPPER:
+    exp-on-place: 5
+    exp-on-break: 5
+  OXIDIZED_CHISELED_COPPER:
+    exp-on-place: 5
+    exp-on-break: 5
+  CUT_COPPER:
+    exp-on-place: 5
+    exp-on-break: 5
+  EXPOSED_CUT_COPPER:
+    exp-on-place: 5
+    exp-on-break: 5
+  WEATHERED_CUT_COPPER:
+    exp-on-place: 5
+    exp-on-break: 5
+  OXIDIZED_CUT_COPPER:
+    exp-on-place: 5
+    exp-on-break: 5
+  CUT_COPPER_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  EXPOSED_CUT_COPPER_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  WEATHERED_CUT_COPPER_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  OXIDIZED_CUT_COPPER_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  CUT_COPPER_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  EXPOSED_CUT_COPPER_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  WEATHERED_CUT_COPPER_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  OXIDIZED_CUT_COPPER_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_COPPER_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_EXPOSED_COPPER:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_WEATHERED_COPPER:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_OXIDIZED_COPPER:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_CHISELED_COPPER:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_EXPOSED_CHISELED_COPPER:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_WEATHERED_CHISELED_COPPER:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_OXIDIZED_CHISELED_COPPER:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_CUT_COPPER:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_EXPOSED_CUT_COPPER:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_WEATHERED_CUT_COPPER:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_OXIDIZED_CUT_COPPER:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_CUT_COPPER_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_EXPOSED_CUT_COPPER_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_WEATHERED_CUT_COPPER_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_OXIDIZED_CUT_COPPER_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_CUT_COPPER_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_EXPOSED_CUT_COPPER_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_WEATHERED_CUT_COPPER_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_OXIDIZED_CUT_COPPER_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  CHERRY_LOG:
+    exp-on-place: 5
+    exp-on-break: 5
+  PALE_OAK_LOG:
+    exp-on-place: 5
+    exp-on-break: 5
+  MANGROVE_LOG:
+    exp-on-place: 5
+    exp-on-break: 5
+  MANGROVE_ROOTS:
+    exp-on-place: 5
+    exp-on-break: 5
+  MUDDY_MANGROVE_ROOTS:
+    exp-on-place: 5
+    exp-on-break: 5
+  BAMBOO_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  STRIPPED_CHERRY_LOG:
+    exp-on-place: 5
+    exp-on-break: 5
+  STRIPPED_PALE_OAK_LOG:
+    exp-on-place: 5
+    exp-on-break: 5
+  STRIPPED_MANGROVE_LOG:
+    exp-on-place: 5
+    exp-on-break: 5
+  STRIPPED_CHERRY_WOOD:
+    exp-on-place: 5
+    exp-on-break: 5
+  STRIPPED_PALE_OAK_WOOD:
+    exp-on-place: 5
+    exp-on-break: 5
+  STRIPPED_MANGROVE_WOOD:
+    exp-on-place: 5
+    exp-on-break: 5
+  STRIPPED_BAMBOO_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  CHERRY_WOOD:
+    exp-on-place: 5
+    exp-on-break: 5
+  PALE_OAK_WOOD:
+    exp-on-place: 5
+    exp-on-break: 5
+  MANGROVE_WOOD:
+    exp-on-place: 5
+    exp-on-break: 5
+  CHERRY_LEAVES:
+    exp-on-place: 5
+    exp-on-break: 5
+  PALE_OAK_LEAVES:
+    exp-on-place: 5
+    exp-on-break: 5
+  MANGROVE_LEAVES:
+    exp-on-place: 5
+    exp-on-break: 5
+  AZALEA_LEAVES:
+    exp-on-place: 5
+    exp-on-break: 5
+  FLOWERING_AZALEA_LEAVES:
+    exp-on-place: 5
+    exp-on-break: 5
+  TINTED_GLASS:
+    exp-on-place: 5
+    exp-on-break: 5
+  SHORT_GRASS:
+    exp-on-place: 5
+    exp-on-break: 5
+  AZALEA:
+    exp-on-place: 5
+    exp-on-break: 5
+  FLOWERING_AZALEA:
+    exp-on-place: 5
+    exp-on-break: 5
+  OPEN_EYEBLOSSOM:
+    exp-on-place: 5
+    exp-on-break: 5
+  CLOSED_EYEBLOSSOM:
+    exp-on-place: 5
+    exp-on-break: 5
+  TORCHFLOWER:
+    exp-on-place: 5
+    exp-on-break: 5
+  PITCHER_PLANT:
+    exp-on-place: 5
+    exp-on-break: 5
+  SPORE_BLOSSOM:
+    exp-on-place: 5
+    exp-on-break: 5
+  PINK_PETALS:
+    exp-on-place: 5
+    exp-on-break: 5
+  MOSS_CARPET:
+    exp-on-place: 5
+    exp-on-break: 5
+  MOSS_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  PALE_MOSS_CARPET:
+    exp-on-place: 5
+    exp-on-break: 5
+  PALE_HANGING_MOSS:
+    exp-on-place: 5
+    exp-on-break: 5
+  PALE_MOSS_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  HANGING_ROOTS:
+    exp-on-place: 5
+    exp-on-break: 5
+  BIG_DRIPLEAF:
+    exp-on-place: 5
+    exp-on-break: 5
+  SMALL_DRIPLEAF:
+    exp-on-place: 5
+    exp-on-break: 5
+  CHERRY_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  PALE_OAK_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  MANGROVE_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  BAMBOO_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  BAMBOO_MOSAIC_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  MUD_BRICK_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  CHISELED_BOOKSHELF:
+    exp-on-place: 5
+    exp-on-break: 5
+  DECORATED_POT:
+    exp-on-place: 5
+    exp-on-break: 5
+  CREAKING_HEART:
+    exp-on-place: 5
+    exp-on-break: 5
+  CHERRY_FENCE:
+    exp-on-place: 5
+    exp-on-break: 5
+  PALE_OAK_FENCE:
+    exp-on-place: 5
+    exp-on-break: 5
+  MANGROVE_FENCE:
+    exp-on-place: 5
+    exp-on-break: 5
+  BAMBOO_FENCE:
+    exp-on-place: 5
+    exp-on-break: 5
+  SMOOTH_BASALT:
+    exp-on-place: 5
+    exp-on-break: 5
+  INFESTED_DEEPSLATE:
+    exp-on-place: 5
+    exp-on-break: 5
+  PACKED_MUD:
+    exp-on-place: 5
+    exp-on-break: 5
+  MUD_BRICKS:
+    exp-on-place: 5
+    exp-on-break: 5
+  DEEPSLATE_BRICKS:
+    exp-on-place: 5
+    exp-on-break: 5
+  CRACKED_DEEPSLATE_BRICKS:
+    exp-on-place: 5
+    exp-on-break: 5
+  DEEPSLATE_TILES:
+    exp-on-place: 5
+    exp-on-break: 5
+  CRACKED_DEEPSLATE_TILES:
+    exp-on-place: 5
+    exp-on-break: 5
+  CHISELED_DEEPSLATE:
+    exp-on-place: 5
+    exp-on-break: 5
+  REINFORCED_DEEPSLATE:
+    exp-on-place: 5
+    exp-on-break: 5
+  GLOW_LICHEN:
+    exp-on-place: 5
+    exp-on-break: 5
+  RESIN_CLUMP:
+    exp-on-place: 5
+    exp-on-break: 5
+  RESIN_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  RESIN_BRICKS:
+    exp-on-place: 5
+    exp-on-break: 5
+  RESIN_BRICK_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  RESIN_BRICK_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  RESIN_BRICK_WALL:
+    exp-on-place: 5
+    exp-on-break: 5
+  CHISELED_RESIN_BRICKS:
+    exp-on-place: 5
+    exp-on-break: 5
+  MUD_BRICK_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  SCULK:
+    exp-on-place: 5
+    exp-on-break: 5
+  SCULK_VEIN:
+    exp-on-place: 5
+    exp-on-break: 5
+  SCULK_CATALYST:
+    exp-on-place: 5
+    exp-on-break: 5
+  SCULK_SHRIEKER:
+    exp-on-place: 5
+    exp-on-break: 5
+  CHERRY_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  PALE_OAK_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  MANGROVE_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  BAMBOO_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  BAMBOO_MOSAIC_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  MUD_BRICK_WALL:
+    exp-on-place: 5
+    exp-on-break: 5
+  COBBLED_DEEPSLATE_WALL:
+    exp-on-place: 5
+    exp-on-break: 5
+  POLISHED_DEEPSLATE_WALL:
+    exp-on-place: 5
+    exp-on-break: 5
+  DEEPSLATE_BRICK_WALL:
+    exp-on-place: 5
+    exp-on-break: 5
+  DEEPSLATE_TILE_WALL:
+    exp-on-place: 5
+    exp-on-break: 5
+  LIGHT:
+    exp-on-place: 5
+    exp-on-break: 5
+  DIRT_PATH:
+    exp-on-place: 5
+    exp-on-break: 5
+  SNIFFER_EGG:
+    exp-on-place: 5
+    exp-on-break: 5
+  COBBLED_DEEPSLATE_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  POLISHED_DEEPSLATE_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  DEEPSLATE_BRICK_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  DEEPSLATE_TILE_STAIRS:
+    exp-on-place: 5
+    exp-on-break: 5
+  COBBLED_DEEPSLATE_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  POLISHED_DEEPSLATE_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  DEEPSLATE_BRICK_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  DEEPSLATE_TILE_SLAB:
+    exp-on-place: 5
+    exp-on-break: 5
+  LIGHTNING_ROD:
+    exp-on-place: 5
+    exp-on-break: 5
+  SCULK_SENSOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  CALIBRATED_SCULK_SENSOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  CHERRY_BUTTON:
+    exp-on-place: 5
+    exp-on-break: 5
+  PALE_OAK_BUTTON:
+    exp-on-place: 5
+    exp-on-break: 5
+  MANGROVE_BUTTON:
+    exp-on-place: 5
+    exp-on-break: 5
+  BAMBOO_BUTTON:
+    exp-on-place: 5
+    exp-on-break: 5
+  CHERRY_PRESSURE_PLATE:
+    exp-on-place: 5
+    exp-on-break: 5
+  PALE_OAK_PRESSURE_PLATE:
+    exp-on-place: 5
+    exp-on-break: 5
+  MANGROVE_PRESSURE_PLATE:
+    exp-on-place: 5
+    exp-on-break: 5
+  BAMBOO_PRESSURE_PLATE:
+    exp-on-place: 5
+    exp-on-break: 5
+  CHERRY_DOOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  PALE_OAK_DOOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  MANGROVE_DOOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  BAMBOO_DOOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  COPPER_DOOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  EXPOSED_COPPER_DOOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  WEATHERED_COPPER_DOOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  OXIDIZED_COPPER_DOOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_COPPER_DOOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_EXPOSED_COPPER_DOOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_WEATHERED_COPPER_DOOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_OXIDIZED_COPPER_DOOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  CHERRY_TRAPDOOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  PALE_OAK_TRAPDOOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  MANGROVE_TRAPDOOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  BAMBOO_TRAPDOOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  COPPER_TRAPDOOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  EXPOSED_COPPER_TRAPDOOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  WEATHERED_COPPER_TRAPDOOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  OXIDIZED_COPPER_TRAPDOOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_COPPER_TRAPDOOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_EXPOSED_COPPER_TRAPDOOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_WEATHERED_COPPER_TRAPDOOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_OXIDIZED_COPPER_TRAPDOOR:
+    exp-on-place: 5
+    exp-on-break: 5
+  CHERRY_FENCE_GATE:
+    exp-on-place: 5
+    exp-on-break: 5
+  PALE_OAK_FENCE_GATE:
+    exp-on-place: 5
+    exp-on-break: 5
+  MANGROVE_FENCE_GATE:
+    exp-on-place: 5
+    exp-on-break: 5
+  BAMBOO_FENCE_GATE:
+    exp-on-place: 5
+    exp-on-break: 5
+  CHERRY_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  PALE_OAK_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  MANGROVE_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  BAMBOO_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  OAK_HANGING_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  SPRUCE_HANGING_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  BIRCH_HANGING_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  JUNGLE_HANGING_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  ACACIA_HANGING_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  CHERRY_HANGING_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  DARK_OAK_HANGING_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  PALE_OAK_HANGING_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  MANGROVE_HANGING_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  BAMBOO_HANGING_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  CRIMSON_HANGING_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  WARPED_HANGING_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  CRAFTER:
+    exp-on-place: 5
+    exp-on-break: 5
+  PIGLIN_HEAD:
+    exp-on-place: 5
+    exp-on-break: 5
+  CANDLE:
+    exp-on-place: 5
+    exp-on-break: 5
+  WHITE_CANDLE:
+    exp-on-place: 5
+    exp-on-break: 5
+  ORANGE_CANDLE:
+    exp-on-place: 5
+    exp-on-break: 5
+  MAGENTA_CANDLE:
+    exp-on-place: 5
+    exp-on-break: 5
+  LIGHT_BLUE_CANDLE:
+    exp-on-place: 5
+    exp-on-break: 5
+  YELLOW_CANDLE:
+    exp-on-place: 5
+    exp-on-break: 5
+  LIME_CANDLE:
+    exp-on-place: 5
+    exp-on-break: 5
+  PINK_CANDLE:
+    exp-on-place: 5
+    exp-on-break: 5
+  GRAY_CANDLE:
+    exp-on-place: 5
+    exp-on-break: 5
+  LIGHT_GRAY_CANDLE:
+    exp-on-place: 5
+    exp-on-break: 5
+  CYAN_CANDLE:
+    exp-on-place: 5
+    exp-on-break: 5
+  PURPLE_CANDLE:
+    exp-on-place: 5
+    exp-on-break: 5
+  BLUE_CANDLE:
+    exp-on-place: 5
+    exp-on-break: 5
+  BROWN_CANDLE:
+    exp-on-place: 5
+    exp-on-break: 5
+  GREEN_CANDLE:
+    exp-on-place: 5
+    exp-on-break: 5
+  RED_CANDLE:
+    exp-on-place: 5
+    exp-on-break: 5
+  BLACK_CANDLE:
+    exp-on-place: 5
+    exp-on-break: 5
+  SMALL_AMETHYST_BUD:
+    exp-on-place: 5
+    exp-on-break: 5
+  MEDIUM_AMETHYST_BUD:
+    exp-on-place: 5
+    exp-on-break: 5
+  LARGE_AMETHYST_BUD:
+    exp-on-place: 5
+    exp-on-break: 5
+  AMETHYST_CLUSTER:
+    exp-on-place: 5
+    exp-on-break: 5
+  POINTED_DRIPSTONE:
+    exp-on-place: 5
+    exp-on-break: 5
+  OCHRE_FROGLIGHT:
+    exp-on-place: 5
+    exp-on-break: 5
+  VERDANT_FROGLIGHT:
+    exp-on-place: 5
+    exp-on-break: 5
+  PEARLESCENT_FROGLIGHT:
+    exp-on-place: 5
+    exp-on-break: 5
+  FROGSPAWN:
+    exp-on-place: 5
+    exp-on-break: 5
+  COPPER_GRATE:
+    exp-on-place: 5
+    exp-on-break: 5
+  EXPOSED_COPPER_GRATE:
+    exp-on-place: 5
+    exp-on-break: 5
+  WEATHERED_COPPER_GRATE:
+    exp-on-place: 5
+    exp-on-break: 5
+  OXIDIZED_COPPER_GRATE:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_COPPER_GRATE:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_EXPOSED_COPPER_GRATE:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_WEATHERED_COPPER_GRATE:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_OXIDIZED_COPPER_GRATE:
+    exp-on-place: 5
+    exp-on-break: 5
+  COPPER_BULB:
+    exp-on-place: 5
+    exp-on-break: 5
+  EXPOSED_COPPER_BULB:
+    exp-on-place: 5
+    exp-on-break: 5
+  WEATHERED_COPPER_BULB:
+    exp-on-place: 5
+    exp-on-break: 5
+  OXIDIZED_COPPER_BULB:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_COPPER_BULB:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_EXPOSED_COPPER_BULB:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_WEATHERED_COPPER_BULB:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_OXIDIZED_COPPER_BULB:
+    exp-on-place: 5
+    exp-on-break: 5
+  TRIAL_SPAWNER:
+    exp-on-place: 5
+    exp-on-break: 5
+  VAULT:
+    exp-on-place: 5
+    exp-on-break: 5
+  CHERRY_WALL_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  PALE_OAK_WALL_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  MANGROVE_WALL_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  BAMBOO_WALL_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  OAK_WALL_HANGING_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  SPRUCE_WALL_HANGING_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  BIRCH_WALL_HANGING_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  ACACIA_WALL_HANGING_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  CHERRY_WALL_HANGING_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  JUNGLE_WALL_HANGING_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  DARK_OAK_WALL_HANGING_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  PALE_OAK_WALL_HANGING_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  MANGROVE_WALL_HANGING_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  CRIMSON_WALL_HANGING_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  WARPED_WALL_HANGING_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  BAMBOO_WALL_HANGING_SIGN:
+    exp-on-place: 5
+    exp-on-break: 5
+  WATER_CAULDRON:
+    exp-on-place: 5
+    exp-on-break: 5
+  LAVA_CAULDRON:
+    exp-on-place: 5
+    exp-on-break: 5
+  POWDER_SNOW_CAULDRON:
+    exp-on-place: 5
+    exp-on-break: 5
+  POTTED_TORCHFLOWER:
+    exp-on-place: 5
+    exp-on-break: 5
+  POTTED_CHERRY_SAPLING:
+    exp-on-place: 5
+    exp-on-break: 5
+  POTTED_PALE_OAK_SAPLING:
+    exp-on-place: 5
+    exp-on-break: 5
+  POTTED_MANGROVE_PROPAGULE:
+    exp-on-place: 5
+    exp-on-break: 5
+  PIGLIN_WALL_HEAD:
+    exp-on-place: 5
+    exp-on-break: 5
+  TORCHFLOWER_CROP:
+    exp-on-place: 5
+    exp-on-break: 5
+  PITCHER_CROP:
+    exp-on-place: 5
+    exp-on-break: 5
+  CANDLE_CAKE:
+    exp-on-place: 5
+    exp-on-break: 5
+  WHITE_CANDLE_CAKE:
+    exp-on-place: 5
+    exp-on-break: 5
+  ORANGE_CANDLE_CAKE:
+    exp-on-place: 5
+    exp-on-break: 5
+  MAGENTA_CANDLE_CAKE:
+    exp-on-place: 5
+    exp-on-break: 5
+  LIGHT_BLUE_CANDLE_CAKE:
+    exp-on-place: 5
+    exp-on-break: 5
+  YELLOW_CANDLE_CAKE:
+    exp-on-place: 5
+    exp-on-break: 5
+  LIME_CANDLE_CAKE:
+    exp-on-place: 5
+    exp-on-break: 5
+  PINK_CANDLE_CAKE:
+    exp-on-place: 5
+    exp-on-break: 5
+  GRAY_CANDLE_CAKE:
+    exp-on-place: 5
+    exp-on-break: 5
+  LIGHT_GRAY_CANDLE_CAKE:
+    exp-on-place: 5
+    exp-on-break: 5
+  CYAN_CANDLE_CAKE:
+    exp-on-place: 5
+    exp-on-break: 5
+  PURPLE_CANDLE_CAKE:
+    exp-on-place: 5
+    exp-on-break: 5
+  BLUE_CANDLE_CAKE:
+    exp-on-place: 5
+    exp-on-break: 5
+  BROWN_CANDLE_CAKE:
+    exp-on-place: 5
+    exp-on-break: 5
+  GREEN_CANDLE_CAKE:
+    exp-on-place: 5
+    exp-on-break: 5
+  RED_CANDLE_CAKE:
+    exp-on-place: 5
+    exp-on-break: 5
+  BLACK_CANDLE_CAKE:
+    exp-on-place: 5
+    exp-on-break: 5
+  POWDER_SNOW:
+    exp-on-place: 5
+    exp-on-break: 5
+  CAVE_VINES:
+    exp-on-place: 5
+    exp-on-break: 5
+  CAVE_VINES_PLANT:
+    exp-on-place: 5
+    exp-on-break: 5
+  BIG_DRIPLEAF_STEM:
+    exp-on-place: 5
+    exp-on-break: 5
+  POTTED_AZALEA_BUSH:
+    exp-on-place: 5
+    exp-on-break: 5
+  POTTED_FLOWERING_AZALEA_BUSH:
+    exp-on-place: 5
+    exp-on-break: 5
+  POTTED_OPEN_EYEBLOSSOM:
+    exp-on-place: 5
+    exp-on-break: 5
+  POTTED_CLOSED_EYEBLOSSOM:
+    exp-on-place: 5
+    exp-on-break: 5
+  ACACIA_SHELF:
+    exp-on-place: 5
+    exp-on-break: 5
+  BAMBOO_SHELF:
+    exp-on-place: 5
+    exp-on-break: 5
+  BIRCH_SHELF:
+    exp-on-place: 5
+    exp-on-break: 5
+  BUSH:
+    exp-on-place: 5
+    exp-on-break: 5
+  CACTUS_FLOWER:
+    exp-on-place: 5
+    exp-on-break: 5
+  CHERRY_SHELF:
+    exp-on-place: 5
+    exp-on-break: 5
+  COPPER_BARS:
+    exp-on-place: 5
+    exp-on-break: 5
+  COPPER_CHAIN:
+    exp-on-place: 5
+    exp-on-break: 5
+  COPPER_CHEST:
+    exp-on-place: 5
+    exp-on-break: 5
+  COPPER_GOLEM_STATUE:
+    exp-on-place: 5
+    exp-on-break: 5
+  COPPER_LANTERN:
+    exp-on-place: 5
+    exp-on-break: 5
+  COPPER_TORCH:
+    exp-on-place: 5
+    exp-on-break: 5
+  COPPER_WALL_TORCH:
+    exp-on-place: 5
+    exp-on-break: 5
+  CRIMSON_SHELF:
+    exp-on-place: 5
+    exp-on-break: 5
+  DARK_OAK_SHELF:
+    exp-on-place: 5
+    exp-on-break: 5
+  DRIED_GHAST:
+    exp-on-place: 5
+    exp-on-break: 5
+  EXPOSED_COPPER_BARS:
+    exp-on-place: 5
+    exp-on-break: 5
+  EXPOSED_COPPER_CHAIN:
+    exp-on-place: 5
+    exp-on-break: 5
+  EXPOSED_COPPER_CHEST:
+    exp-on-place: 5
+    exp-on-break: 5
+  EXPOSED_COPPER_GOLEM_STATUE:
+    exp-on-place: 5
+    exp-on-break: 5
+  EXPOSED_COPPER_LANTERN:
+    exp-on-place: 5
+    exp-on-break: 5
+  EXPOSED_LIGHTNING_ROD:
+    exp-on-place: 5
+    exp-on-break: 5
+  FIREFLY_BUSH:
+    exp-on-place: 5
+    exp-on-break: 5
+  IRON_CHAIN:
+    exp-on-place: 5
+    exp-on-break: 5
+  JUNGLE_SHELF:
+    exp-on-place: 5
+    exp-on-break: 5
+  LEAF_LITTER:
+    exp-on-place: 5
+    exp-on-break: 5
+  MANGROVE_SHELF:
+    exp-on-place: 5
+    exp-on-break: 5
+  OAK_SHELF:
+    exp-on-place: 5
+    exp-on-break: 5
+  OXIDIZED_COPPER_BARS:
+    exp-on-place: 5
+    exp-on-break: 5
+  OXIDIZED_COPPER_CHAIN:
+    exp-on-place: 5
+    exp-on-break: 5
+  OXIDIZED_COPPER_CHEST:
+    exp-on-place: 5
+    exp-on-break: 5
+  OXIDIZED_COPPER_GOLEM_STATUE:
+    exp-on-place: 5
+    exp-on-break: 5
+  OXIDIZED_COPPER_LANTERN:
+    exp-on-place: 5
+    exp-on-break: 5
+  OXIDIZED_LIGHTNING_ROD:
+    exp-on-place: 5
+    exp-on-break: 5
+  PALE_OAK_SHELF:
+    exp-on-place: 5
+    exp-on-break: 5
+  SHORT_DRY_GRASS:
+    exp-on-place: 5
+    exp-on-break: 5
+  SPRUCE_SHELF:
+    exp-on-place: 5
+    exp-on-break: 5
+  TALL_DRY_GRASS:
+    exp-on-place: 5
+    exp-on-break: 5
+  TEST_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  TEST_INSTANCE_BLOCK:
+    exp-on-place: 5
+    exp-on-break: 5
+  WARPED_SHELF:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_COPPER_BARS:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_COPPER_CHAIN:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_COPPER_CHEST:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_COPPER_GOLEM_STATUE:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_COPPER_LANTERN:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_EXPOSED_COPPER_BARS:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_EXPOSED_COPPER_CHAIN:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_EXPOSED_COPPER_CHEST:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_EXPOSED_COPPER_GOLEM_STATUE:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_EXPOSED_COPPER_LANTERN:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_EXPOSED_LIGHTNING_ROD:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_LIGHTNING_ROD:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_OXIDIZED_COPPER_BARS:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_OXIDIZED_COPPER_CHAIN:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_OXIDIZED_COPPER_CHEST:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_OXIDIZED_COPPER_GOLEM_STATUE:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_OXIDIZED_COPPER_LANTERN:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_OXIDIZED_LIGHTNING_ROD:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_WEATHERED_COPPER_BARS:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_WEATHERED_COPPER_CHAIN:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_WEATHERED_COPPER_CHEST:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_WEATHERED_COPPER_GOLEM_STATUE:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_WEATHERED_COPPER_LANTERN:
+    exp-on-place: 5
+    exp-on-break: 5
+  WAXED_WEATHERED_LIGHTNING_ROD:
+    exp-on-place: 5
+    exp-on-break: 5
+  WEATHERED_COPPER_BARS:
+    exp-on-place: 5
+    exp-on-break: 5
+  WEATHERED_COPPER_CHAIN:
+    exp-on-place: 5
+    exp-on-break: 5
+  WEATHERED_COPPER_CHEST:
+    exp-on-place: 5
+    exp-on-break: 5
+  WEATHERED_COPPER_GOLEM_STATUE:
+    exp-on-place: 5
+    exp-on-break: 5
+  WEATHERED_COPPER_LANTERN:
+    exp-on-place: 5
+    exp-on-break: 5
+  WEATHERED_LIGHTNING_ROD:
+    exp-on-place: 5
+    exp-on-break: 5
+  WILDFLOWERS:
+    exp-on-place: 5
+    exp-on-break: 5

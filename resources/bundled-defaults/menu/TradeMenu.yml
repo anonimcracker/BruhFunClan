@@ -1,0 +1,56 @@
+inventory-items:
+  X:
+    material: RED_STAINED_GLASS_PANE
+    name: ' '
+    click-sound: UI_BUTTON_CLICK
+    action: NONE
+  R:
+    material: SPECTRAL_ARROW
+    name: '&6Вернуться'
+    click-sound: UI_BUTTON_CLICK
+    action: RETURN
+  '1':
+    material: DIAMOND
+    name: Алмаз
+    lore:
+    - '&7+ &c15 &6XP'
+    click-sound: UI_BUTTON_CLICK
+    action: TRADE
+    price: 15
+  '2':
+    material: GUNPOWDER
+    name: Порох
+    lore:
+    - '&7+ &c35 &6XP'
+    click-sound: UI_BUTTON_CLICK
+    action: TRADE
+    price: 35
+  '3':
+    material: ENCHANTED_GOLDEN_APPLE
+    name: Золотое яблоко
+    lore:
+    - '&7+ &c250 &6XP'
+    click-sound: UI_BUTTON_CLICK
+    action: TRADE
+    price: 250
+  '4':
+    material: NETHER_STAR
+    name: Звезда ада
+    lore:
+    - '&7+ &c650 &6XP'
+    click-sound: UI_BUTTON_CLICK
+    action: TRADE
+    price: 650
+  '5':
+    material: BLAZE_ROD
+    name: Огненный стержень
+    lore:
+    - '&7+ &c15 &6XP'
+    click-sound: UI_BUTTON_CLICK
+    action: TRADE
+    price: 15
+menu-title: Клановый скупщик
+inventory:
+- X X X X R X X X X
+- X X 1 2 3 4 5 X X
+- X X X X X X X X X
