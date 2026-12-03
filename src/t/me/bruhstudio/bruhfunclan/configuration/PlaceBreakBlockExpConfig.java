@@ -78,10 +78,12 @@ public class PlaceBreakBlockExpConfig extends Config {
       );
    }
 
+   @Override
    protected void onFirstLoad() {
       this._native_api_12();
    }
 
+   @Override
    protected void checkDefault() {
       this._native_api_13();
    }

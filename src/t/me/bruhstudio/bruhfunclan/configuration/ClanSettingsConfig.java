@@ -75,10 +75,12 @@ public class ClanSettingsConfig extends Config {
       );
    }
 
+   @Override
    protected void onFirstLoad() {
       this._native_api_35();
    }
 
+   @Override
    protected void checkDefault() {
       this._native_api_36();
    }

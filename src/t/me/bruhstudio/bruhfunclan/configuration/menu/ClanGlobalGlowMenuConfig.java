@@ -83,6 +83,7 @@ public class ClanGlobalGlowMenuConfig extends Config {
       );
    }
 
+   @Override
    protected void onFirstLoad() {
       this._native_api_28();
    }
@@ -91,6 +92,7 @@ public class ClanGlobalGlowMenuConfig extends Config {
       _native_api_29(var0);
    }
 
+   @Override
    protected void checkDefault() {
       this._native_api_30();
    }

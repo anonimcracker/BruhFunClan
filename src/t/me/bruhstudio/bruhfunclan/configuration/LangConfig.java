@@ -55,10 +55,12 @@ public class LangConfig extends Config {
       super(var1, new String(new char[]{(char)('雁' ^ '隍'), (char)('쟟' ^ '잾'), (char)('\ud81f' ^ '\ud871'), (char)(12721 ^ 12758)}));
    }
 
+   @Override
    protected void onFirstLoad() {
       this._native_api_90();
    }
 
+   @Override
    protected void checkDefault() {
       this._native_api_91();
    }

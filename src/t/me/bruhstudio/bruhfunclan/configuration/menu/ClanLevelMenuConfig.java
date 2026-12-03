@@ -87,6 +87,7 @@ public class ClanLevelMenuConfig extends Config {
       this.save();
    }
 
+   @Override
    protected void onFirstLoad() {
       this._native_api_36();
    }
@@ -107,6 +108,7 @@ public class ClanLevelMenuConfig extends Config {
       return this._native_api_40();
    }
 
+   @Override
    protected void checkDefault() {
       this._native_api_41();
    }

@@ -80,10 +80,12 @@ public class ClanStorageMenuConfig extends Config {
       );
    }
 
+   @Override
    protected void onFirstLoad() {
       this._native_api_15();
    }
 
+   @Override
    protected void checkDefault() {
       this._native_api_16();
    }

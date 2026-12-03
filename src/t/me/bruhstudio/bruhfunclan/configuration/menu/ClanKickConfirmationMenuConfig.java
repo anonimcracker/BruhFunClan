@@ -87,10 +87,12 @@ public class ClanKickConfirmationMenuConfig extends Config {
       );
    }
 
+   @Override
    protected void onFirstLoad() {
       this._native_api_13();
    }
 
+   @Override
    protected void checkDefault() {
       this._native_api_14();
    }

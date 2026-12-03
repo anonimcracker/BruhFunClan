@@ -69,10 +69,12 @@ public class kolbasa0823647195 extends Config {
       );
    }
 
+   @Override
    protected void onFirstLoad() {
       this._native_api_10();
    }
 
+   @Override
    protected void checkDefault() {
       this._native_api_11();
    }

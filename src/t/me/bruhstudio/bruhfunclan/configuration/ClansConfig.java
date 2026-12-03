@@ -86,18 +86,22 @@ public class ClansConfig extends Config {
       this.clanManager = var3;
    }
 
+   @Override
    protected void onFirstLoad() {
       this._native_api_49();
    }
 
+   @Override
    protected void checkDefault() {
       this._native_api_50();
    }
 
+   @Override
    public void reload() {
       this._native_api_51();
    }
 
+   @Override
    public boolean reload(byte[] var1) {
       return this._native_api_52(var1);
    }

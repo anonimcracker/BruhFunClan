@@ -83,10 +83,12 @@ public class ClanMemberMenuConfig extends Config {
       );
    }
 
+   @Override
    protected void onFirstLoad() {
       this._native_api_32();
    }
 
+   @Override
    protected void checkDefault() {
       this._native_api_33();
    }
